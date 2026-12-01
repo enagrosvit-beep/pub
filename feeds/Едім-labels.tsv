@@ -623,7 +623,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 11998	dup:Тиква				chempion		1171	
 11999	dup:Тиква			khvist			1171	
 12-001	c040		Shopping_ads	ne_v_rynku			1300	
-12-002	c040		Shopping_ads	ne_v_rynku			1300	
+12-002	c050		Shopping_ads	ne_v_rynku			1300	
 12-003	c050		Shopping_ads	ne_v_rynku			1300	
 12-004	c120			khvist			1300	
 12-005	dup:Гарбуз		Shopping_ads	ne_v_rynku			1300	
@@ -656,7 +656,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 13-43-004	dup:Тиква			khvist			503730	
 13-62-002	c030			khvist			503730	
 13-63-002	dup:Тиква		Shopping_ads,Display_ads	pid_zamovlennya			503730	2026-12-15T09:00+0300
-1315	c100			khvist			2802	
+1315	c120			khvist			2802	
 1316	c120			khvist			2802	
 1319	dup:Тиква			khvist			503743	
 132-k	dup:Тиква		Shopping_ads	ne_v_rynku			1193	
@@ -687,7 +687,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 140-36	dup:Тиква		Shopping_ads,Display_ads	pid_zamovlennya			499860	2026-12-15T09:00+0300
 140-360	dup:Тиква				rozvidka		499860	
 140-400	dup:Тиква			khvist			499860	
-140-60	dup:Тиква				chempion		499860	
+140-60	dup:Тиква		Shopping_ads,Display_ads	ne_v_nayavnosti			499860	
 140-600	dup:Тиква			khvist			499860	
 140-80	dup:Гарбуз			khvist			499860	
 1401	dup:Тиква	prybutok			konv_google			
@@ -1344,7 +1344,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3052	c040				chempion		1832	
 3053	c100	prybutok			chempion		1832	
 3056	dup:Гарбуз			khvist			1202	
-3058	c120		Shopping_ads,Display_ads	pid_zamovlennya			2181	2026-12-15T09:00+0300
+3058	c100		Shopping_ads,Display_ads	pid_zamovlennya			2181	2026-12-15T09:00+0300
 306	c030		Shopping_ads,Display_ads	pid_zamovlennya			505831	2026-12-15T09:00+0300
 3060	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya			2951	2026-12-15T09:00+0300
 3062	dup:Гарбуз				rozvidka		2181	
@@ -1877,7 +1877,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 482019124	dup:Тиква			khvist			42	
 482019267	c080			khvist			2878	
 482019271	c080		Shopping_ads,Display_ads	pid_zamovlennya			503740	2026-12-15T09:00+0300
-482019277	c120	prybutok			chempion		630	
+482019277	c150	prybutok			chempion		630	
 482019278	dup:Тиква		Shopping_ads,Display_ads	ne_v_nayavnosti			2713	
 482019320	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			4975	
 482019323	dup:Тиква	stop	Shopping_ads,Display_ads	ne_v_nayavnosti			4975	
@@ -2110,7 +2110,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 5468	dup:Гарбуз		Shopping_ads,Display_ads				2181	
 55-001	dup:Тиква			khvist			8276	
 55-002	dup:Тиква						8276	
-55-003	dup:Тиква		Shopping_ads	ne_v_rynku			1632	
+55-003	dup:Тиква			khvist			1632	
 5501	dup:Тиква			khvist			5927	
 5502	dup:Гарбуз			khvist			5927	
 550203	c030		Shopping_ads	ne_v_rynku			689	
@@ -2499,7 +2499,7 @@ PLX-10-002	c060			khvist			1300
 PLX-10-003	dup:Гарбуз			khvist			1300	
 PLX-10-004	c080			khvist			1300	
 PLX-10-005	dup:Гарбуз			khvist			1300	
-PLX-10-006	c060			khvist			1300	
+PLX-10-006	c080			khvist			1300	
 PLX-10-01	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			1974	
 PLX-10-02-001	c080				chempion		1974	
 PLX-10-03-001	dup:Гарбуз			khvist			1167	
@@ -2655,7 +2655,7 @@ PLX-100-072	dup:Гарбуз			khvist			3944
 PLX-100-073	c030		Shopping_ads,Display_ads	ne_v_prajsi			7112	
 PLX-100-074	c060	prybutok			chempion		7112	
 PLX-100-077	c040			khvist			7112	
-PLX-100-078	c030			khvist			7112	
+PLX-100-078	c040			khvist			7112	
 PLX-100-082	dup:Гарбуз			khvist			3944	
 PLX-100-088	c050				chempion		6549	
 PLX-100-090	dup:Гарбуз			khvist			3944	
@@ -2663,9 +2663,9 @@ PLX-100-095с	dup:Гарбуз			khvist			3944
 PLX-100-096	c040		Shopping_ads	ne_v_rynku			7112	
 PLX-100-098	c030		Shopping_ads	ne_v_rynku			7112	
 PLX-100-098с	dup:Гарбуз			khvist			3944	
-PLX-100-099	c080				chempion		7112	
-PLX-100-100	c040		Shopping_ads	ne_v_rynku			7112	
-PLX-100-101	c080				chempion		7112	
+PLX-100-099	c060				chempion		7112	
+PLX-100-100	c030		Shopping_ads	ne_v_rynku			7112	
+PLX-100-101	c060				chempion		7112	
 PLX-100-102	c060				chempion		1540	2026-12-15T09:00+0300
 PLX-100-103	m4_new		Shopping_ads,Display_ads	ne_v_nayavnosti			7112	
 PLX-100-105	dup:Гарбуз			khvist			7112	
@@ -2706,7 +2706,7 @@ PLX-100-433	dup:Гарбуз		Shopping_ads	ne_v_rynku			2047
 PLX-100-435	dup:Гарбуз				chempion		7112	
 PLX-100-440	c080			khvist			1305	
 PLX-100-441	c060			khvist			1774	
-PLX-100-443	c020			khvist			1774	
+PLX-100-443	c010		Shopping_ads	ne_v_rynku			1774	
 PLX-100-445	m5_new		Shopping_ads,Display_ads	ne_v_nayavnosti			2047	
 PLX-100-455	dup:Гарбуз		Shopping_ads	ne_v_rynku			7112	
 PLX-100-463	c020		Shopping_ads	ne_v_rynku			3944	
@@ -2792,7 +2792,7 @@ PLX-101-053	dup:Гарбуз		Shopping_ads	ne_v_rynku			2878
 PLX-101-054	dup:Гарбуз		Shopping_ads	ne_v_rynku			2878	
 PLX-101-068	dup:Гарбуз				rozvidka		2878	
 PLX-101-069	c060						2212	
-PLX-101-070	c020		Shopping_ads	ne_v_rynku			2212	
+PLX-101-070	c030		Shopping_ads	ne_v_rynku			2212	
 PLX-101-071	dup:Гарбуз		Shopping_ads	ne_v_rynku			2878	
 PLX-101-072	dup:Гарбуз		Shopping_ads	ne_v_rynku			2878	
 PLX-101-073	dup:Гарбуз		Shopping_ads	ne_v_rynku			2878	
@@ -2954,8 +2954,8 @@ PLX-1016	m4_new		Shopping_ads,Display_ads	ne_v_nayavnosti			1356
 PLX-101611	dup:Гарбуз			season_off				
 PLX-101662	dup:Гарбуз			season_off				
 PLX-101676	c080		Shopping_ads,Display_ads	ne_v_prajsi			503742	
-PLX-101677	c100				chempion		503742	
-PLX-101678	c100			khvist			503742	
+PLX-101677	c080				chempion		503742	
+PLX-101678	c080			khvist			503742	
 PLX-101687	dup:Гарбуз	ads_zero	Shopping_ads	khvist			2878	
 PLX-101688	dup:Гарбуз			khvist			2878	
 PLX-101690	dup:Гарбуз			khvist			2878	
@@ -3185,7 +3185,7 @@ PLX-122098	c040			khvist			6343
 PLX-122104	dup:Гарбуз			khvist			6343	
 PLX-1234	c020			khvist			499860	
 PLX-125	c080			khvist			6343	
-PLX-1262	c050			khvist			3053	
+PLX-1262	c060			khvist			3053	
 PLX-1276	c060			khvist			2181	
 PLX-127649	dup:Гарбуз			khvist			6343	
 PLX-127660	dup:Гарбуз			khvist			6343	
@@ -3544,7 +3544,7 @@ PLX-17-007	dup:Гарбуз			khvist			1774
 PLX-17-008	dup:Гарбуз			khvist			1774	
 PLX-17-019	dup:Гарбуз		Shopping_ads	ne_v_rynku			1774	
 PLX-1724	c100				chempion		2181	
-PLX-1726	c040	ads_zero	Shopping_ads	khvist			1300	
+PLX-1726	c050	ads_zero	Shopping_ads	khvist			1300	
 PLX-1744	c100				chempion		2181	
 PLX-1748	c060				rozvidka		2181	
 PLX-1777	c080			khvist			7557	
@@ -3713,7 +3713,7 @@ PLX-20454	dup:Гарбуз		Shopping_ads	ne_v_rynku			503730
 PLX-205-110	dup:Гарбуз			khvist			3944	
 PLX-20509	dup:Гарбуз			khvist			1974	
 PLX-2051	c020			khvist			3240	
-PLX-20510	c020		Shopping_ads,Display_ads	ne_v_prajsi			503730	
+PLX-20510	c030		Shopping_ads,Display_ads	ne_v_prajsi			503730	
 PLX-20513	dup:Гарбуз				chempion		1974	
 PLX-20515	dup:Гарбуз			khvist			1974	
 PLX-20516	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974	
@@ -3814,7 +3814,7 @@ PLX-22-022	c060		Shopping_ads,Display_ads	ne_v_prajsi			2835
 PLX-220	dup:Гарбуз			khvist			1974	
 PLX-220-310	dup:Гарбуз			khvist			3944	
 PLX-220-600	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_prajsi			3944	
-PLX-2200	c050			khvist			1300	
+PLX-2200	c060			khvist			1300	
 PLX-2202	c100			khvist			1300	
 PLX-2203	c080			khvist			1300	
 PLX-2204	c060			khvist			1300	
@@ -4050,7 +4050,7 @@ PLX-2740	c100			khvist			2481
 PLX-27408	dup:Гарбуз			khvist			6343	
 PLX-2742	c100			khvist			2481	
 PLX-2746	c100			khvist			6806	
-PLX-2747	c120			khvist			6806	
+PLX-2747	c100			khvist			6806	
 PLX-2748	c100			khvist			6806	
 PLX-2750	c060		Shopping_ads,Display_ads	ne_v_prajsi				
 PLX-27963	dup:Гарбуз			khvist			6343	
@@ -4085,7 +4085,7 @@ PLX-29-014	c030		Shopping_ads	ne_v_rynku			2202
 PLX-29-015	c080			khvist			2202	
 PLX-29-016	c050		Shopping_ads	ne_v_rynku			2202	
 PLX-29-017	dup:Гарбуз			khvist			1305	
-PLX-29124	c060			khvist			503730	
+PLX-29124	c030		Shopping_ads	ne_v_rynku			503730	
 PLX-29125	dup:Гарбуз			khvist			1974	
 PLX-2926	m4_new		Shopping_ads,Display_ads	ne_v_nayavnosti			2181	
 PLX-2931	c120		Shopping_ads,Display_ads	pid_zamovlennya			499961	2026-12-15T09:00+0300
@@ -4186,7 +4186,7 @@ PLX-30176	dup:Гарбуз		Shopping_ads	ne_v_rynku			6343
 PLX-30197	dup:Гарбуз			khvist			1974	
 PLX-3020	c080		Shopping_ads,Display_ads	pid_zamovlennya			1540	2026-12-15T09:00+0300
 PLX-3021	c060			khvist			1540	
-PLX-3026	c080			khvist			1300	
+PLX-3026	c100			khvist			1300	
 PLX-3027	c100			khvist			1300	
 PLX-3028	c120			khvist			1300	
 PLX-3029	c120			khvist			1300	
@@ -4272,7 +4272,7 @@ PLX-3119	dup:Гарбуз			khvist			7112
 PLX-3120	dup:Гарбуз			khvist			7112	
 PLX-3121	dup:Гарбуз			khvist			7112	
 PLX-3122	dup:Гарбуз			khvist			7112	
-PLX-3123	c100			khvist			2181	
+PLX-3123	c080			khvist			2181	
 PLX-31238	dup:Гарбуз			khvist			1974	
 PLX-31239	dup:Гарбуз			khvist			1974	
 PLX-3124	c060			khvist			6343	
@@ -4456,7 +4456,7 @@ PLX-33318	c020			khvist			1974
 PLX-33319	c010		Shopping_ads	ne_v_rynku				
 PLX-33321	c030			khvist			1974	
 PLX-33322	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974	
-PLX-33324	dup:Гарбуз			khvist			1974	
+PLX-33324	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974	
 PLX-33325	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974	
 PLX-33326	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974	
 PLX-33327	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974	
@@ -4475,7 +4475,7 @@ PLX-33353	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974
 PLX-33359	c010			khvist			1027	
 PLX-33361	dup:Гарбуз		Shopping_ads	ne_v_rynku			1027	
 PLX-33363	dup:Гарбуз		Shopping_ads	ne_v_rynku			1027	
-PLX-33364	c020			khvist			1027	
+PLX-33364	c010		Shopping_ads	ne_v_rynku			1027	
 PLX-33365	c010		Shopping_ads	ne_v_rynku			1027	
 PLX-33368	c010		Shopping_ads	ne_v_rynku			1027	
 PLX-3337	dup:Гарбуз			khvist			3944	
@@ -4543,12 +4543,12 @@ PLX-35-025	c050				chempion		1958
 PLX-35-026	c020		Shopping_ads	ne_v_rynku			1958	
 PLX-35-027	dup:Гарбуз		Shopping_ads	ne_v_rynku			1167	
 PLX-35-030	c030		Shopping_ads	ne_v_rynku			1958	
-PLX-35-031	c020						1958	
+PLX-35-031	c030						1958	
 PLX-35-032	c020		Shopping_ads	ne_v_rynku			1958	
 PLX-35-033	c020		Shopping_ads	ne_v_rynku			1958	
 PLX-35-034	c020		Shopping_ads	ne_v_rynku			1958	
 PLX-35-035	c020		Shopping_ads	ne_v_rynku			1958	
-PLX-350	c040	ads_zero		khvist			1300	
+PLX-350	c050	ads_zero		khvist			1300	
 PLX-350/10	dup:Гарбуз			khvist			7112	
 PLX-350/6	dup:Гарбуз				chempion		7112	
 PLX-350/8	dup:Гарбуз			khvist			7112	
@@ -4558,7 +4558,7 @@ PLX-3501-5P	dup:Гарбуз			khvist			4487
 PLX-3501-6P	dup:Гарбуз			khvist			4487	
 PLX-35026	dup:Гарбуз			khvist			1974	
 PLX-35027	dup:Гарбуз			khvist			1974	
-PLX-35028	dup:Гарбуз			khvist			1974	
+PLX-35028	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974	
 PLX-35029	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974	
 PLX-35030	dup:Гарбуз		Shopping_ads	ne_v_rynku			1974	
 PLX-35031	dup:Гарбуз				chempion		1974	
@@ -4751,7 +4751,7 @@ PLX-37-130	c080			khvist			500054
 PLX-37-131	c080			khvist			500054	
 PLX-37-132	c100			khvist			500054	
 PLX-37-133	c080			khvist			500054	
-PLX-37-134	c040			khvist			500054	
+PLX-37-134	c050			khvist			500054	
 PLX-37-135	c060				chempion		3053	
 PLX-37-136	c060			khvist			5119	
 PLX-37-137	dup:Гарбуз			khvist			3053	
@@ -4920,7 +4920,7 @@ PLX-402-040	dup:Гарбуз			khvist			3944
 PLX-402-050	dup:Гарбуз			khvist			3944	
 PLX-403802	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			500054	
 PLX-41-001	dup:Тиква			khvist			3210	
-PLX-41-002	c120			khvist			3210	
+PLX-41-002	c100			khvist			3210	
 PLX-41-003	c100			khvist			3210	
 PLX-41-004	dup:Гарбуз			khvist			3210	
 PLX-41-005	dup:Гарбуз			khvist			3210	
@@ -5095,7 +5095,7 @@ PLX-51-060	c020				chempion		1203
 PLX-51-061	c030		Shopping_ads	ne_v_rynku			1203	
 PLX-51-062	c040			khvist			1203	
 PLX-51-063	dup:Тиква		Shopping_ads	ne_v_rynku			1167	
-PLX-51-064	c010						1203	
+PLX-51-064	c030						1203	
 PLX-51-082	m5_new		Shopping_ads,Display_ads	ne_v_nayavnosti			1203	
 PLX-51-091	c050			khvist			1167	
 PLX-51-092	c060			khvist			1167	
@@ -5359,8 +5359,8 @@ PLX-56-005	dup:Гарбуз		Shopping_ads	ne_v_rynku			1774
 PLX-56-006	dup:Гарбуз			khvist			1774	
 PLX-56-007	c030			khvist			1774	
 PLX-56-008	c030			khvist			1774	
-PLX-56-010	c030			khvist			1774	
-PLX-57-004	dup:Гарбуз			khvist			1774	
+PLX-56-010	c040			khvist			1774	
+PLX-57-004	dup:Гарбуз		Shopping_ads	ne_v_rynku			1774	
 PLX-57553	dup:Гарбуз	prybutok			konv_google		2878	
 PLX-57555	dup:Гарбуз		Shopping_ads	khvist			2878	
 PLX-57556	dup:Гарбуз	ads_zero		khvist			2878	
@@ -5466,7 +5466,7 @@ PLX-70-078	c030			season_off
 PLX-70-079	c010		Shopping_ads	season_off				
 PLX-70-080	c020		Shopping_ads	season_off				
 PLX-70-082	c040			season_off				
-PLX-70-083	c010			season_off				
+PLX-70-083	c010		Shopping_ads	season_off				
 PLX-70-084	c040			season_off				
 PLX-70-085	c040			season_off				
 PLX-70-086	c040			season_off				
@@ -5483,7 +5483,7 @@ PLX-70-103	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			4988
 PLX-70-106	dup:Гарбуз		Shopping_ads	ne_v_rynku			4988	
 PLX-70-117	dup:Гарбуз		Shopping_ads	ne_v_rynku			4988	
 PLX-70-118	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			4988	
-PLX-70-125	dup:Гарбуз			khvist			4988	
+PLX-70-125	dup:Гарбуз		Shopping_ads	ne_v_rynku			4988	
 PLX-70-127	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya			4988	2026-12-15T09:00+0300
 PLX-70-129	dup:Гарбуз		Shopping_ads	pid_zamovlennya				2026-12-15T09:00+0300
 PLX-70-130	dup:Гарбуз	ads_zero	Shopping_ads,Display_ads	pid_zamovlennya				2026-12-15T09:00+0300
@@ -6747,7 +6747,7 @@ PLX-НФ-00001219	dup:Гарбуз			khvist			3944
 PLX-НФ-00001220	dup:Гарбуз			khvist			3944	
 PLX-НФ-00001221	dup:Гарбуз			khvist			3944	
 PLX-НФ-00001222	dup:Гарбуз			khvist			3944	
-PLX-НФ-00001223	c030			khvist			1540	
+PLX-НФ-00001223	c100			khvist			1540	
 PLX-НФ-00001224	dup:Гарбуз			khvist			3944	
 PLX-НФ-00001225	dup:Гарбуз			khvist			3944	
 PLX-НФ-00001227	dup:Гарбуз			khvist			3944	
@@ -7683,10 +7683,10 @@ amt-140937	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 amt-140938	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-140941	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-146515	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-147268	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-147268	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-147269	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-148412	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-148464	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-148412	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-148464	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-148468	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-148492	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-148493	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -7714,9 +7714,9 @@ amt-148876	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5
 amt-148881	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-148882	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-148888	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-148890	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-148890	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-148892	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-148893	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-148893	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-149018	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-149332	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-149666	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
@@ -7879,7 +7879,7 @@ amt-174517	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 amt-174518	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-174520	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-174521	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-177323	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-177323	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-179509	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-179510	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-179512	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
@@ -7974,8 +7974,8 @@ amt-181819	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 amt-181821	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-182167	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-182168	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-183818	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-183820	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-183818	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-183820	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-183838	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-184220	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-184221	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8232,7 +8232,7 @@ amt-191546	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 amt-191547	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-191549	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-191550	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-191761	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-191761	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-192584	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-192585	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-192926	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
@@ -8265,10 +8265,10 @@ amt-193945	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 amt-193946	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-193947	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-194409	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-194837	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-194839	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-194840	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-194841	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-194837	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-194839	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-194840	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-194841	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-194842	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-195155	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-195699	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8307,8 +8307,8 @@ amt-196034	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 amt-196036	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-196037	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-196038	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-196079	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-196080	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-196079	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-196080	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-196081	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-196146	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-199281	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8323,7 +8323,7 @@ amt-199297	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5
 amt-201476	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-203069	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-203070	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-203274	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-203274	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-204107	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-206560	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-208214	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
@@ -8375,34 +8375,34 @@ amt-227356	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 amt-230485	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-233904	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-233905	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-235286	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-235287	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-235288	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-235289	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-235286	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-235287	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-235288	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-235289	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-235290	dup:Гарбуз		Shopping_ads,Display_ads	drop_t3				
 amt-235297	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-235893	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-235894	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-235899	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-235900	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-236401	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-235899	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-235900	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-236401	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-236403	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-236404	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-236405	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-236406	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-237011	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-237011	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-237149	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-237444	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-237592	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-237651	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-237652	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-237653	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-237654	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-237651	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-237652	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-237653	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-237654	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-238651	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-239946	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-240471	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-240472	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-240473	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-240472	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-240473	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-241129	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-241130	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha		Vitals		
 amt-241178	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8421,10 +8421,10 @@ amt-241930	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5
 amt-241931	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-241945	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-241947	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-242175	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha		Vitals		
+amt-242175	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5		Vitals		
 amt-242553	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-242980	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243061	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-243061	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243062	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243063	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243064	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8439,19 +8439,19 @@ amt-243446	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 amt-243447	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-243451	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243452	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-243496	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243497	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243498	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-243496	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-243497	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-243498	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243541	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-243545	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243548	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243550	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243551	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243552	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243553	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243554	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243555	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-243556	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-243550	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-243551	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-243552	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-243553	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-243554	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-243555	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-243556	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243557	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243558	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243561	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8465,28 +8465,28 @@ amt-243907	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5
 amt-243908	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-243909	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-243910	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-244052	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-244053	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-244054	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-244055	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-244052	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-244053	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-244054	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-244055	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-244056	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-244163	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-244164	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-244166	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-244167	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-244168	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-244163	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-244164	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-244166	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-244167	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-244168	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-244802	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-244803	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-244884	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-244885	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-244885	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-244886	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-244922	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-244922	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-244923	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-244924	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-244924	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-245083	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-245340	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-245341	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-245342	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-245341	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-245342	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-245912	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-246296	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-246607	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8504,9 +8504,9 @@ amt-246646	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 amt-246648	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-246649	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-246650	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-247218	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-247218	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-247219	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-247220	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-247220	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-247940	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-247941	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-247942	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8519,12 +8519,12 @@ amt-248243	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5
 amt-248244	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-248245	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-248246	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-248247	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-248247	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-248248	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-248249	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-248250	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-248251	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-248253	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-248251	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+amt-248253	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-248254	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-248258	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-248455	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8546,11 +8546,11 @@ amt-258195	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5
 amt-260521	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-260531	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-260533	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
-amt-41715	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-41715	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-42509	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-43926	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-43931	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-45767Р	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-45767Р	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-47607	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-47608	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-47610	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -8558,7 +8558,7 @@ amt-48642	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5
 amt-51863	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-53983P	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-54015	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-54828R	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-54828R	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-54830R	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-54831	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-55303	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
@@ -8605,7 +8605,7 @@ amt-77317	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5
 amt-80475	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-81230	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-81231	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-amt-83137	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
+amt-83137	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-83367	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 amt-87778T	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 amt-88738	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -9140,7 +9140,7 @@ lp-LP23871	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5
 lp-LP24064	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 lp-LP24066	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 lp-LP24131	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-lp-LP2436	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+lp-LP2436	c200		Shopping_ads,Display_ads	drop_marzha				
 lp-LP2444	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 lp-LP2446	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 lp-LP24516	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
@@ -9270,7 +9270,7 @@ lp-LP5466	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha
 lp-LP5516	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 lp-LP6550	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
 lp-LP6552	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
-lp-LP6553	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
+lp-LP6553	c120		Shopping_ads,Display_ads	drop_marzha				
 lp-LP6556	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 lp-LP6557	dup:Гарбуз		Shopping_ads,Display_ads	drop_marzha				
 lp-LP6558	dup:Гарбуз		Shopping_ads,Display_ads	drop_t5				
