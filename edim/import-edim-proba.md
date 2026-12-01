@@ -6,5 +6,5 @@
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
 | 01-45-003 | Ручка для металопластикових вікон CGZS036-CD | https://edimik.com.ua/ruchka-dlia-metaloplastykovykh-vikon-cgzs036-cd/ | 209 / є | 229 / немає | 2639817174 229.0 |
-| 00001396 | Сікатор для щеплення, RapidE R9004 | https://edimik.com.ua/sikator-dlia-shcheplennia-rapide-r9004/ | 789 / є | 919 / є | PLX-НФ-00001396 919.0 |
-| 00001399 | Дискова пила Basic Series по дереву, 125*22.23*24T | https://edimik.com.ua/dyskova-pyla-basic-series-po-derevu-12522.2324t-saw-blade/ | 189 / є | 269 / є | PLX-НФ-00001399 269.0 |
+| PLX-101829 | Склосітка лугостійка фасадна біла PREMIUM Drogo, 4 | https://edimik.com.ua/cklositka-luhostiika-fasadna-bila-premium-drogo-4kh4mm-160h-50m2/ | 2049 / немає | 2089 / є | PLX-101829 2089.0 |
+| PLX-AW-17014800 | Сокира, ручка з фібергласу 800г ALLOID PRO (24/6) | https://edimik.com.ua/sokyra-ruchka-z-fiberhlasu-800h-alloid-pro-24-6/ | 779 / немає | 779 / є | PLX-AW-17014800 779.0 |
