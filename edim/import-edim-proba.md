@@ -6,5 +6,5 @@
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
 | 01-45-003 | Ручка для металопластикових вікон CGZS036-CD | https://edimik.com.ua/ruchka-dlia-metaloplastykovykh-vikon-cgzs036-cd/ | 209 / є | 229 / немає | 2639817174 229.0 |
+| PLX-101-107 | Алюмінієва стрічка армована 50мм х 25м 1/30 | https://edimik.com.ua/aliuminiieva-strichka-armovana-50mm-kh-25m-1-30/ | 279 / немає | 279 / є | PLX-101-107 279.0 |
 | PLX-101829 | Склосітка лугостійка фасадна біла PREMIUM Drogo, 4 | https://edimik.com.ua/cklositka-luhostiika-fasadna-bila-premium-drogo-4kh4mm-160h-50m2/ | 2049 / немає | 2089 / є | PLX-101829 2089.0 |
-| PLX-AW-17014800 | Сокира, ручка з фібергласу 800г ALLOID PRO (24/6) | https://edimik.com.ua/sokyra-ruchka-z-fiberhlasu-800h-alloid-pro-24-6/ | 779 / немає | 779 / є | PLX-AW-17014800 779.0 |
