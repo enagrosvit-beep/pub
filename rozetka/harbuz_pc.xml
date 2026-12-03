@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-03 01:11">
+<yml_catalog date="2026-12-03 03:22">
 <shop>
 <name>Гарбуз</name>
 <company>Гарбуз</company>
@@ -400,6 +400,8 @@
 <category id="137014371" parentId="136819853">Скотч упаковочный</category>
 <category id="137015950" parentId="136819853">Ленты тефлоновые</category>
 <category id="137026335" parentId="119648570">Топоры и колуны</category>
+<category id="137041919" parentId="119648570">Ножовки и пилы</category>
+<category id="137041943" parentId="137041919">Ножовки по дереву</category>
 <category id="137047374" parentId="137041919">Ножовки по металлу</category>
 <category id="137060476" parentId="119648570">Ножницы по металлу</category>
 <category id="137119129" parentId="119648570">Плоскогубцы, бокорезы, длинногубцы</category>
@@ -420,11 +422,13 @@
 <category id="137229788" parentId="137199642">Валики прижимные</category>
 <category id="137229933" parentId="137199642">Ручки для валиков</category>
 <category id="137265270" parentId="137199642">Валики для самовыравнивающихся поверхностей</category>
+<category id="137266758" parentId="137199642">Валики структурные</category>
 <category id="137272181" parentId="137199642">Валики для поклейки обоев</category>
 <category id="137274948" parentId="137161849">Нить капроновая</category>
 <category id="137278306" parentId="136630686">Круги отрезные и шлифовальные</category>
 <category id="137278313" parentId="137278306">Круги отрезные</category>
 <category id="137287428" parentId="136630686">Круги зачистные нетканые</category>
+<category id="137325625" parentId="136630686">Диски пильные</category>
 <category id="137331677" parentId="136630686">Диски алмазные</category>
 <category id="137333815" parentId="119648570">Крепежный инструмент</category>
 <category id="137333820" parentId="137333815">Дюбели</category>
@@ -432,17 +436,31 @@
 <category id="137341185" parentId="137333815">Клипсы для проводов</category>
 <category id="137368207" parentId="137333815">Клипсы для гофротруб</category>
 <category id="137368892" parentId="137333815">Обойма для труб и кабелей</category>
+<category id="137370373" parentId="137333815">Крепёж - ремешковый</category>
 <category id="137374617" parentId="119648570">Измерительный инструмент</category>
 <category id="137374619" parentId="137374617">Рулетки</category>
 <category id="137375015" parentId="137374617">Уровни</category>
 <category id="137388206" parentId="137374617">Гидроуровни</category>
 <category id="137395653" parentId="137374617">Угольники</category>
+<category id="137395749" parentId="137374617">Линейки</category>
+<category id="137417207" parentId="119648570">Инструмент для отделочных работ</category>
+<category id="137417215" parentId="137417207">Строительные миксеры</category>
+<category id="137530029" parentId="137417207">Правила</category>
 <category id="137532715" parentId="119648570">Разметочный инструмент</category>
 <category id="137532724" parentId="137532715">Шнуры и лески</category>
 <category id="137538587" parentId="119648570">Тиски слесарные</category>
 <category id="137538908" parentId="119648570">Паяльники, припой</category>
 <category id="137539024" parentId="137199642">Кисти</category>
 <category id="137545933" parentId="137333815">Пистолеты для пены</category>
+<category id="137546037" parentId="137333815">Заклепочники и заклепки</category>
+<category id="137546038" parentId="137546037">Заклепочники</category>
+<category id="137546901" parentId="137546037">Заклепки алюминиевые</category>
+<category id="137576057" parentId="137333815">Клеевые пистолеты и стержни</category>
+<category id="137579536" parentId="137333815">Степлеры и скобы</category>
+<category id="137579900" parentId="137333815">Хомуты</category>
+<category id="137591152" parentId="137417207">Шпатели</category>
+<category id="137629125" parentId="137417207">Система для укладки плитки</category>
+<category id="137630051" parentId="137417207">Кельмы и ковши штукатурные</category>
 <category id="137643909" parentId="119648570">Стамески</category>
 <category id="137645451" parentId="119648570">Отвертки</category>
 <category id="137663806" parentId="119648570">Зубила</category>
@@ -454,6 +472,7 @@
 <category id="137699525" parentId="119648570">Стусло</category>
 <category id="137703684" parentId="137417207">Терки и затирки для штукатурки</category>
 <category id="137720730" parentId="119648570">Труборезы</category>
+<category id="137721937" parentId="119648570">Фрезы по дереву и гипсокартону</category>
 <category id="137722310" parentId="137417207">Рубанки по гипсокартону</category>
 <category id="137722443" parentId="136630686">Щетки к болгарке, дрели</category>
 <category id="137733648" parentId="119648570">Ключи, удлинители, переходники</category>
@@ -467,6 +486,22 @@
 <category id="137818850" parentId="59749377">Баклажан</category>
 <category id="137818854" parentId="59749377">Свекла столовая</category>
 <category id="137824884" parentId="59749377">Тыква</category>
+<category id="137827936" parentId="59749377">Горох</category>
+<category id="137844112" parentId="59749377">Дыня</category>
+<category id="137844510" parentId="59749377">Кабачок</category>
+<category id="137849157" parentId="59749377">Арбуз</category>
+<category id="137849594" parentId="59749377">Патисон</category>
+<category id="137851635" parentId="59749377">Капуста белокочанная</category>
+<category id="137852618" parentId="59749377">Капуста брюссельская</category>
+<category id="137876614" parentId="59749377">Капуста цветная</category>
+<category id="137876940" parentId="59749377">Другая капуста</category>
+<category id="137878562" parentId="59749377">Огурец</category>
+<category id="137929212" parentId="59749377">Редис</category>
+<category id="137931622" parentId="59749377">Фасоль зерновая</category>
+<category id="137933285" parentId="59749377">Кукуруза сахарная</category>
+<category id="137951258" parentId="59749377">Морковь</category>
+<category id="137955722" parentId="59749377">Перец сладкий</category>
+<category id="137958093" parentId="59749377">Перец острый</category>
 <category id="137958227" parentId="59749377">Редька</category>
 <category id="137958872" parentId="59749377">Репа</category>
 <category id="137958913" parentId="59749377">Томат</category>
@@ -491,6 +526,31 @@
 <category id="138709394" parentId="137998188">Пеларгонія</category>
 <category id="138709398" parentId="137998188">Подсолнечник декоративный</category>
 <category id="138709401" parentId="137998188">Циния</category>
+<category id="138724737" parentId="137998188">Комнатные</category>
+<category id="138806020" parentId="137998188">Аквилегия</category>
+<category id="138806027" parentId="137998188">Виола</category>
+<category id="138806365" parentId="137998188">Эустома</category>
+<category id="138806423" parentId="137998188">Целозия</category>
+<category id="138806465" parentId="137998188">Флокс</category>
+<category id="138806471" parentId="137998188">Брахикома</category>
+<category id="138806484" parentId="137998188">Дельфиниум</category>
+<category id="138806885" parentId="137998188">Газания</category>
+<category id="138806889" parentId="137998188">Гайлардия</category>
+<category id="138806897" parentId="137998188">Годеция</category>
+<category id="138806899" parentId="137998188">Кобея</category>
+<category id="138806916" parentId="137998188">Лобелия</category>
+<category id="138806921" parentId="137998188">Мак</category>
+<category id="138806934" parentId="137998188">Рудбекия</category>
+<category id="138806939" parentId="137998188">Лобулярия</category>
+<category id="138922099" parentId="119648570">Сверло</category>
+<category id="138973157" parentId="137278306">Круги шлифовальные</category>
+<category id="139093832" parentId="137417207">Губки</category>
+<category id="139098050" parentId="136630686">Губки шлифовальные</category>
+<category id="139346273" parentId="52270210">Профессиональный пакет</category>
+<category id="139346343" parentId="139346273">Баклажан</category>
+<category id="139371471" parentId="139346273">Свекла столовая</category>
+<category id="139374397" parentId="139346273">Тыква</category>
+<category id="139374700" parentId="139346273">Дыня</category>
 <category id="139375061" parentId="139346273">Кукуруза сладкая</category>
 <category id="139387589" parentId="139346273">Горох</category>
 <category id="139387809" parentId="139346273">Кабачок</category>
@@ -517,11 +577,15 @@
 <category id="142703972" parentId="119648570">Буры по бетону</category>
 <category id="142751818" parentId="119648570">Фиксаторы для сварки</category>
 <category id="142798794" parentId="136673919">Аэрозольные краски</category>
+<category id="142893903" parentId="136673919">Герметики</category>
 <category id="142940724" parentId="136673919">Монтажная пена</category>
 <category id="142940726" parentId="136673919">Клеи</category>
 <category id="143213920" parentId="119653643">Замки накладные</category>
 <category id="143237716" parentId="119653643">Корпус замка</category>
 <category id="143313838" parentId="119653643">Замки почтовые</category>
+<category id="143324967" parentId="119653643">Корпус защелки</category>
+<category id="143479339" parentId="119653643">Защелки</category>
+<category id="143521131" parentId="119653643">Накладки для ручек</category>
 <category id="143538418" parentId="119653643">Ручки на розете</category>
 <category id="143574823" parentId="119653643">Мебельный замок</category>
 <category id="143575104" parentId="119653643">Цилиндровый механизм</category>
@@ -532,15 +596,23 @@
 <category id="143828897" parentId="143828892">Направляющие для ящиков</category>
 <category id="143829780" parentId="143828892">Колесо для мебели</category>
 <category id="143901930" parentId="143828892">Опора колесная</category>
+<category id="143987431" parentId="143828892">Мебельные петли</category>
+<category id="143987573" parentId="143828892">Полкодержатели, стеклодержатели</category>
+<category id="143991793" parentId="143828892">Мебельные ручки</category>
+<category id="144028833" parentId="143828892">Мебельные ножки</category>
+<category id="144030314" parentId="119653643">Номерки</category>
 <category id="144030590" parentId="143828892">Подкладки для мебели</category>
 <category id="144032529" parentId="143828892">Мебельные крючки и подвесы</category>
 <category id="148568708" parentId="115868135">Вазоны для рассады, дренажные системы.</category>
 <category id="150379629" parentId="115868135">Горшки для цветов</category>
+<category id="150814394" parentId="119649252">Кухонные доски</category>
 <category id="150814424" parentId="119649252">Дуршлаги</category>
 <category id="150814436" parentId="119649252">Колпаки для СВЧ-печей</category>
 <category id="150827444" parentId="119649252">Контейнер для сыпучих продуктов</category>
+<category id="150860719" parentId="119649252">Контейнеры пищевые</category>
 <category id="151114145" parentId="119649252">Лотки для яиц</category>
 <category id="151114159" parentId="115868135">Товары для барбекю</category>
+<category id="151133276" parentId="115868135">Сушки для белья</category>
 <category id="151375391" parentId="115868135">Контейнеры и лотки хозяйственные</category>
 <category id="151375571" parentId="115868135">Биотуалеты</category>
 <category id="151378119" parentId="115868135">Дозаторы для жидкого мыла и геля</category>
@@ -555,204 +627,6 @@
 <category id="151853004" parentId="115868135">Стаканы и футляры для зубных щеток</category>
 <category id="151856256" parentId="115868135">Держатели для туалетной бумаги</category>
 <category id="151856547" parentId="115868135">Этажерки, комоды и стеллажи</category>
-<category id="155763958">Стаканы и футляры для зубных щеток</category>
-<category id="155763959">Полочки для ванной комнаты</category>
-<category id="155763960">Мыльницы</category>
-<category id="155763988">Ковши кухонные</category>
-<category id="155763989">Корневая группа</category>
-<category id="155763990">Детские игрушки и товары для детей</category>
-<category id="155763991">Средства борьбы с насекомыми</category>
-<category id="155763992">Средства борьбы с грызунами</category>
-<category id="155763993">Инсектициды</category>
-<category id="155763994">Кокосовые изделия</category>
-<category id="155763995">Коврики и органайзеры для ванной комнаты</category>
-<category id="155763996">Фунгициды</category>
-<category id="155763997">Серветки для обслуживания</category>
-<category id="155763998">Дозаторы для жидкого мыла и геля</category>
-<category id="155431611" parentId="115868135">Тарелки</category>
-<category id="155431790" parentId="115868135">Блюда</category>
-<category id="155431793" parentId="115868135">Стаканы</category>
-<category id="155431794" parentId="115868135">Бокалы</category>
-<category id="155431795" parentId="115868135">Столовые приборы</category>
-<category id="155713772">Солнечные панели</category>
-<category id="158237093" parentId="59749377">Капуста білокачанна</category>
-<category id="158237085" parentId="59749377">Буряк кормовий</category>
-<category id="158237112">Корми та комбікорми для тварин</category>
-<category id="158237119" parentId="119654261">Бетонозмішувачі</category>
-<category id="158237118" parentId="119654261">Аератори та скарифікатори</category>
-<category id="158237143">Посуд та кухня</category>
-<category id="158237125" parentId="119654261">Культиватори та мінітрактори</category>
-<category id="158237127" parentId="119654261">Мийки високого тиску</category>
-<category id="158237128" parentId="119654261">Мотоблоки</category>
-<category id="158237130" parentId="119654261">Мотопомпи</category>
-<category id="156253214">LED-сумки и рюкзаки</category>
-<category id="115893746">Сода, техническая и таблетированная соль</category>
-<category id="158962119">Молотки</category>
-<category id="158962120">Клеї</category>
-<category id="158962121">Корми та комбікорми для тварин</category>
-<category id="158962122">Гілкорізи та садові ножівки</category>
-<category id="158962123">Герметики</category>
-<category id="158962124">Дитячі іграшки</category>
-<category id="158962125">Добавки до ґрунтів</category>
-<category id="158962126">Засоби захисту</category>
-<category id="158962127">Замки та фурнітура</category>
-<category id="158962136">Насоси</category>
-<category id="158962137">Автотовари</category>
-<category id="158962138">Будівельні міксери</category>
-<category id="158962139">Захисні плівки</category>
-<category id="158962140">Ізоляційні стрічки</category>
-<category id="158962141">Інструмент для оздоблювальних робіт</category>
-<category id="158962146">Шпателі</category>
-<category id="158962147">Меблева фурнітура</category>
-<category id="158962148">Викрутки</category>
-<category id="158962149">Малий садовий інструмент</category>
-<category id="158962150">Посуд та кухня</category>
-<category id="158962151">Насіння зернових культур</category>
-<category id="158962152">Насіння газонних трав</category>
-<category id="158962153">Насіння сидератів, трав та кормових культур</category>
-<category id="158962154">Капуста цвітна</category>
-<category id="158962155">Квасоля спаржева</category>
-<category id="158962156">Насіння зеленних культур</category>
-<category id="158962157">Томат</category>
-<category id="158962158">Баклажан</category>
-<category id="158962159">Огірок</category>
-<category id="158962160">Гарбуз</category>
-<category id="158962161">Кабачок</category>
-<category id="158962162">Годеція</category>
-<category id="158962163">Інша капуста</category>
-<category id="158962164">Редиска</category>
-<category id="159043923">Засоби захисту рослин</category>
-<category id="158237121" parentId="119654261">Газонокосарки та тримери</category>
-<category id="158237133" parentId="119654261">Пили та висоторізи</category>
-<category id="158237071" parentId="52270210">Насіння квітів</category>
-<category id="158962060">Новогодние товары</category>
-<category id="158237138" parentId="158962060">Новорічні світлодіодні гірлянди</category>
-<category id="158237141" parentId="158962060">Штучні ялинки та сосни</category>
-<category id="158237139" parentId="158962060">Скандинавські гноми та новорічний декор</category>
-<category id="158237142" parentId="158962060">Ялинкові іграшки</category>
-<category id="158237140" parentId="158962060">Хвойні гірлянди, гілки та віночки</category>
-<category id="158237105" parentId="59749377">Цибуля та часник</category>
-<category id="158237098" parentId="59749377">Патісон</category>
-<category id="158237079" parentId="137998188">Фіалка</category>
-<category id="158237076" parentId="137998188">Наперстянка</category>
-<category id="158237068" parentId="52270210">Насіння зеленних культур</category>
-<category id="158962062">Мішки для овочів</category>
-<category id="158962063">Інструменти</category>
-<category id="158962064">Обприскувачі та лійки</category>
-<category id="158237065" parentId="52265624">Родентициди (від гризунів)</category>
-<category id="158237061" parentId="52265624">Гербіциди (від бур'янів)</category>
-<category id="158237062" parentId="52265624">Побілка та замазка</category>
-<category id="158237058" parentId="52632102">Добрива для саду та городу</category>
-<category id="158237057" parentId="52632102">Добрива для кімнатних рослин і квітів</category>
-<category id="158237056" parentId="52632102">Добрива для газону та хвої</category>
-<category id="158237108" parentId="52632102">Біопрепарати та біодеструктори</category>
-<category id="158237059" parentId="52632102">Регулятори та стимулятори росту</category>
-<category id="158237129" parentId="119654261">Мотобури</category>
-<category id="158237131" parentId="119654261">Навісне обладнання</category>
-<category id="158237122" parentId="119654261">Двигуни для техніки</category>
-<category id="158237126" parentId="119654261">Кущорізи</category>
-<category id="158237132" parentId="119654261">Насоси</category>
-<category id="158237124" parentId="119654261">Компресори</category>
-<category id="158237120" parentId="119654261">Віброплити та віброрейки</category>
-<category id="158237116" parentId="115868135">Садові ножиці та секатори</category>
-<category id="158237115" parentId="115868135">Обприскувачі та лійки</category>
-<category id="158237109" parentId="115868135">Гілкорізи та садові ножівки</category>
-<category id="158237107" parentId="115868135">Агроволокно та шпалерна сітка</category>
-<category id="158237110" parentId="115868135">Декоративна тріска (соснова кора)</category>
-<category id="158962074">Фунгіциди (від хвороб)</category>
-<category id="158962075">Родентициди (від гризунів)</category>
-<category id="158962076">Засоби від кротів та гризунів</category>
-<category id="158962077">Добрива для саду та городу</category>
-<category id="158962078">Господарський інвентар</category>
-<category id="158962079">Побутова хімія та гігієна</category>
-<category id="158962080">Скотч пакувальний</category>
-<category id="158962081">Засоби боротьби з комахами</category>
-<category id="158962082">Агроволокно та шпалерна сітка</category>
-<category id="158962083">Шпагат джутовий</category>
-<category id="158962084">Продукти харчування</category>
-<category id="158962085">Акумулятори</category>
-<category id="158962086">Добрива для газону та хвої</category>
-<category id="158962087">Лампи та ліхтарики</category>
-<category id="158962088">Регулятори та стимулятори росту</category>
-<category id="158962089">Кокосові вироби</category>
-<category id="158962090">Гербіциди (від бур'янів)</category>
-<category id="158962091">Інсектициди (від шкідників)</category>
-<category id="158962092">Добрива для кімнатних рослин і квітів</category>
-<category id="158962093">Прилипачі та ад'юванти</category>
-<category id="158962094">Побілка та замазка</category>
-<category id="158962095">Будівельна хімія</category>
-<category id="137041919" parentId="119648570">Ножовки и пилы</category>
-<category id="137041943" parentId="137041919">Ножовки по дереву</category>
-<category id="137266758" parentId="137199642">Валики структурные</category>
-<category id="137325625" parentId="136630686">Диски пильные</category>
-<category id="137370373" parentId="137333815">Крепёж - ремешковый</category>
-<category id="137395749" parentId="137374617">Линейки</category>
-<category id="137417207" parentId="119648570">Инструмент для отделочных работ</category>
-<category id="137417215" parentId="137417207">Строительные миксеры</category>
-<category id="137530029" parentId="137417207">Правила</category>
-<category id="137546037" parentId="137333815">Заклепочники и заклепки</category>
-<category id="137546038" parentId="137546037">Заклепочники</category>
-<category id="137546901" parentId="137546037">Заклепки алюминиевые</category>
-<category id="137576057" parentId="137333815">Клеевые пистолеты и стержни</category>
-<category id="137579536" parentId="137333815">Степлеры и скобы</category>
-<category id="137579900" parentId="137333815">Хомуты</category>
-<category id="137591152" parentId="137417207">Шпатели</category>
-<category id="137629125" parentId="137417207">Система для укладки плитки</category>
-<category id="137630051" parentId="137417207">Кельмы и ковши штукатурные</category>
-<category id="137721937" parentId="119648570">Фрезы по дереву и гипсокартону</category>
-<category id="137827936" parentId="59749377">Горох</category>
-<category id="137844112" parentId="59749377">Дыня</category>
-<category id="137844510" parentId="59749377">Кабачок</category>
-<category id="137849157" parentId="59749377">Арбуз</category>
-<category id="137849594" parentId="59749377">Патисон</category>
-<category id="137851635" parentId="59749377">Капуста белокочанная</category>
-<category id="137852618" parentId="59749377">Капуста брюссельская</category>
-<category id="137876614" parentId="59749377">Капуста цветная</category>
-<category id="137876940" parentId="59749377">Другая капуста</category>
-<category id="137878562" parentId="59749377">Огурец</category>
-<category id="137929212" parentId="59749377">Редис</category>
-<category id="137931622" parentId="59749377">Фасоль зерновая</category>
-<category id="137933285" parentId="59749377">Кукуруза сахарная</category>
-<category id="137951258" parentId="59749377">Морковь</category>
-<category id="137955722" parentId="59749377">Перец сладкий</category>
-<category id="137958093" parentId="59749377">Перец острый</category>
-<category id="138724737" parentId="137998188">Комнатные</category>
-<category id="138806020" parentId="137998188">Аквилегия</category>
-<category id="138806027" parentId="137998188">Виола</category>
-<category id="138806365" parentId="137998188">Эустома</category>
-<category id="138806423" parentId="137998188">Целозия</category>
-<category id="138806465" parentId="137998188">Флокс</category>
-<category id="138806471" parentId="137998188">Брахикома</category>
-<category id="138806484" parentId="137998188">Дельфиниум</category>
-<category id="138806885" parentId="137998188">Газания</category>
-<category id="138806889" parentId="137998188">Гайлардия</category>
-<category id="138806897" parentId="137998188">Годеция</category>
-<category id="138806899" parentId="137998188">Кобея</category>
-<category id="138806916" parentId="137998188">Лобелия</category>
-<category id="138806921" parentId="137998188">Мак</category>
-<category id="138806934" parentId="137998188">Рудбекия</category>
-<category id="138806939" parentId="137998188">Лобулярия</category>
-<category id="138922099" parentId="119648570">Сверло</category>
-<category id="138973157" parentId="137278306">Круги шлифовальные</category>
-<category id="139093832" parentId="137417207">Губки</category>
-<category id="139098050" parentId="136630686">Губки шлифовальные</category>
-<category id="139346273" parentId="52270210">Профессиональный пакет</category>
-<category id="139346343" parentId="139346273">Баклажан</category>
-<category id="139371471" parentId="139346273">Свекла столовая</category>
-<category id="139374397" parentId="139346273">Тыква</category>
-<category id="139374700" parentId="139346273">Дыня</category>
-<category id="142893903" parentId="136673919">Герметики</category>
-<category id="143324967" parentId="119653643">Корпус защелки</category>
-<category id="143479339" parentId="119653643">Защелки</category>
-<category id="143521131" parentId="119653643">Накладки для ручек</category>
-<category id="143987431" parentId="143828892">Мебельные петли</category>
-<category id="143987573" parentId="143828892">Полкодержатели, стеклодержатели</category>
-<category id="143991793" parentId="143828892">Мебельные ручки</category>
-<category id="144028833" parentId="143828892">Мебельные ножки</category>
-<category id="144030314" parentId="119653643">Номерки</category>
-<category id="150814394" parentId="119649252">Кухонные доски</category>
-<category id="150860719" parentId="119649252">Контейнеры пищевые</category>
-<category id="151133276" parentId="115868135">Сушки для белья</category>
 <category id="152092936" parentId="115868135">Гладильные доски</category>
 <category id="152093558" parentId="115868135">Ведра и корзины для мусора</category>
 <category id="152351703" parentId="115868135">Тазы</category>
@@ -827,6 +701,20 @@
 <category id="155763955">Гладильные доски</category>
 <category id="155763956">Этажерки, комоды и стеллажи</category>
 <category id="155763957">Держатели для туалетной бумаги</category>
+<category id="155763958">Стаканы и футляры для зубных щеток</category>
+<category id="155763959">Полочки для ванной комнаты</category>
+<category id="155763960">Мыльницы</category>
+<category id="155763988">Ковши кухонные</category>
+<category id="155763989">Корневая группа</category>
+<category id="155763990">Детские игрушки и товары для детей</category>
+<category id="155763991">Средства борьбы с насекомыми</category>
+<category id="155763992">Средства борьбы с грызунами</category>
+<category id="155763993">Инсектициды</category>
+<category id="155763994">Кокосовые изделия</category>
+<category id="155763995">Коврики и органайзеры для ванной комнаты</category>
+<category id="155763996">Фунгициды</category>
+<category id="155763997">Серветки для обслуживания</category>
+<category id="155763998">Дозаторы для жидкого мыла и геля</category>
 <category id="155763564">Салатницы</category>
 <category id="155764080">Корзины для белья</category>
 <category id="155764081">Семена масличных культур</category>
@@ -841,16 +729,128 @@
 <category id="155764090">Прилипатели и адъюванты</category>
 <category id="155764091">Удобрения</category>
 <category id="155764092">Лотки для яиц</category>
+<category id="155431611" parentId="115868135">Тарелки</category>
+<category id="155431790" parentId="115868135">Блюда</category>
+<category id="155431793" parentId="115868135">Стаканы</category>
+<category id="155431794" parentId="115868135">Бокалы</category>
+<category id="155431795" parentId="115868135">Столовые приборы</category>
 <category id="158487848">Сальвія</category>
+<category id="155713772">Солнечные панели</category>
+<category id="158237093" parentId="59749377">Капуста білокачанна</category>
+<category id="158237085" parentId="59749377">Буряк кормовий</category>
+<category id="158237112">Корми та комбікорми для тварин</category>
+<category id="158237119" parentId="119654261">Бетонозмішувачі</category>
+<category id="158237118" parentId="119654261">Аератори та скарифікатори</category>
+<category id="158237143">Посуд та кухня</category>
+<category id="158237125" parentId="119654261">Культиватори та мінітрактори</category>
+<category id="158237127" parentId="119654261">Мийки високого тиску</category>
+<category id="158237128" parentId="119654261">Мотоблоки</category>
+<category id="158237130" parentId="119654261">Мотопомпи</category>
+<category id="156253214">LED-сумки и рюкзаки</category>
+<category id="115893746">Сода, техническая и таблетированная соль</category>
+<category id="158962119">Молотки</category>
+<category id="158962120">Клеї</category>
+<category id="158962121">Корми та комбікорми для тварин</category>
+<category id="158962122">Гілкорізи та садові ножівки</category>
+<category id="158962123">Герметики</category>
+<category id="158962124">Дитячі іграшки</category>
+<category id="158962125">Добавки до ґрунтів</category>
+<category id="158962126">Засоби захисту</category>
+<category id="158962127">Замки та фурнітура</category>
+<category id="158962136">Насоси</category>
+<category id="158962137">Автотовари</category>
+<category id="158962138">Будівельні міксери</category>
+<category id="158962139">Захисні плівки</category>
+<category id="158962140">Ізоляційні стрічки</category>
+<category id="158962141">Інструмент для оздоблювальних робіт</category>
+<category id="158962146">Шпателі</category>
+<category id="158962147">Меблева фурнітура</category>
+<category id="158962148">Викрутки</category>
+<category id="158962149">Малий садовий інструмент</category>
+<category id="158962150">Посуд та кухня</category>
+<category id="158962151">Насіння зернових культур</category>
+<category id="158962152">Насіння газонних трав</category>
+<category id="158962153">Насіння сидератів, трав та кормових культур</category>
+<category id="158962154">Капуста цвітна</category>
+<category id="158962155">Квасоля спаржева</category>
+<category id="158962156">Насіння зеленних культур</category>
+<category id="158962157">Томат</category>
+<category id="158962158">Баклажан</category>
+<category id="158962159">Огірок</category>
+<category id="158962160">Гарбуз</category>
+<category id="158962161">Кабачок</category>
+<category id="158962162">Годеція</category>
+<category id="158962163">Інша капуста</category>
+<category id="158962164">Редиска</category>
+<category id="159043923">Засоби захисту рослин</category>
+<category id="158237121" parentId="119654261">Газонокосарки та тримери</category>
+<category id="158237133" parentId="119654261">Пили та висоторізи</category>
+<category id="158237071" parentId="52270210">Насіння квітів</category>
+<category id="158962060">Новогодние товары</category>
+<category id="158237138" parentId="158962060">Новорічні світлодіодні гірлянди</category>
+<category id="158237141" parentId="158962060">Штучні ялинки та сосни</category>
+<category id="158237139" parentId="158962060">Скандинавські гноми та новорічний декор</category>
+<category id="158237142" parentId="158962060">Ялинкові іграшки</category>
+<category id="158237140" parentId="158962060">Хвойні гірлянди, гілки та віночки</category>
+<category id="158237105" parentId="59749377">Цибуля та часник</category>
+<category id="158237098" parentId="59749377">Патісон</category>
+<category id="158237079" parentId="137998188">Фіалка</category>
+<category id="158237076" parentId="137998188">Наперстянка</category>
+<category id="158237068" parentId="52270210">Насіння зеленних культур</category>
+<category id="158962062">Мішки для овочів</category>
+<category id="158962063">Інструменти</category>
+<category id="158962064">Обприскувачі та лійки</category>
 <category id="158237106" parentId="52270210">Насіння сидератів, трав та кормових культур</category>
 <category id="158237070" parentId="52270210">Кукурудза</category>
 <category id="158237060" parentId="52265624">Інсектициди (від шкідників)</category>
 <category id="158237066" parentId="52265624">Фунгіциди (від хвороб)</category>
+<category id="158237065" parentId="52265624">Родентициди (від гризунів)</category>
+<category id="158237061" parentId="52265624">Гербіциди (від бур'янів)</category>
+<category id="158237062" parentId="52265624">Побілка та замазка</category>
+<category id="158237058" parentId="52632102">Добрива для саду та городу</category>
+<category id="158237057" parentId="52632102">Добрива для кімнатних рослин і квітів</category>
+<category id="158237056" parentId="52632102">Добрива для газону та хвої</category>
+<category id="158237108" parentId="52632102">Біопрепарати та біодеструктори</category>
+<category id="158237059" parentId="52632102">Регулятори та стимулятори росту</category>
 <category id="158237117" parentId="119654261">Техніка для дачі, саду та городу</category>
+<category id="158237129" parentId="119654261">Мотобури</category>
+<category id="158237131" parentId="119654261">Навісне обладнання</category>
+<category id="158237122" parentId="119654261">Двигуни для техніки</category>
 <category id="158237134" parentId="119654261">Подрібнювачі, повітродувки та садові пилососи</category>
+<category id="158237126" parentId="119654261">Кущорізи</category>
 <category id="158237123" parentId="119654261">Дровоколи та дроворізи</category>
+<category id="158237132" parentId="119654261">Насоси</category>
 <category id="158237135" parentId="119654261">Підмітальні машини</category>
+<category id="158237124" parentId="119654261">Компресори</category>
+<category id="158237120" parentId="119654261">Віброплити та віброрейки</category>
+<category id="158237116" parentId="115868135">Садові ножиці та секатори</category>
+<category id="158237115" parentId="115868135">Обприскувачі та лійки</category>
+<category id="158237109" parentId="115868135">Гілкорізи та садові ножівки</category>
+<category id="158237107" parentId="115868135">Агроволокно та шпалерна сітка</category>
+<category id="158237110" parentId="115868135">Декоративна тріска (соснова кора)</category>
 <category id="102313330" parentId="158237112">Корма, комбикорма для животных</category>
+<category id="158962074">Фунгіциди (від хвороб)</category>
+<category id="158962075">Родентициди (від гризунів)</category>
+<category id="158962076">Засоби від кротів та гризунів</category>
+<category id="158962077">Добрива для саду та городу</category>
+<category id="158962078">Господарський інвентар</category>
+<category id="158962079">Побутова хімія та гігієна</category>
+<category id="158962080">Скотч пакувальний</category>
+<category id="158962081">Засоби боротьби з комахами</category>
+<category id="158962082">Агроволокно та шпалерна сітка</category>
+<category id="158962083">Шпагат джутовий</category>
+<category id="158962084">Продукти харчування</category>
+<category id="158962085">Акумулятори</category>
+<category id="158962086">Добрива для газону та хвої</category>
+<category id="158962087">Лампи та ліхтарики</category>
+<category id="158962088">Регулятори та стимулятори росту</category>
+<category id="158962089">Кокосові вироби</category>
+<category id="158962090">Гербіциди (від бур'янів)</category>
+<category id="158962091">Інсектициди (від шкідників)</category>
+<category id="158962092">Добрива для кімнатних рослин і квітів</category>
+<category id="158962093">Прилипачі та ад'юванти</category>
+<category id="158962094">Побілка та замазка</category>
+<category id="158962095">Будівельна хімія</category>
 <category id="158962096">Розмічальний інструмент</category>
 <category id="158962097">Декоративна тріска (соснова кора)</category>
 <category id="158962098">Біопрепарати та біодеструктори</category>
@@ -24693,7 +24693,7 @@
 <offer id="1939329275" available="true">
     <article>482018873</article>
     <url>https://tukva.in.ua/p1939329275-torgovye-vesy-zaryadke.html</url>
-    <price>1439</price>
+    <price>1599</price>
     <currencyId>UAH</currencyId>
     <categoryId>123239543</categoryId>
     <picture>https://images.prom.ua/JdGu_TA0Ay4YUK973lAgDBCM42Pm9IK1wxRJMvhDHds=/4837805026_torgovye-vesy-do.jpg</picture>
@@ -42795,7 +42795,7 @@
 <offer id="2172761474" available="true">
     <article>482019753</article>
     <url>https://tukva.in.ua/p2172761474-udobrenie-yara-mila.html</url>
-    <price>519</price>
+    <price>649</price>
     <currencyId>UAH</currencyId>
     <categoryId>130750695</categoryId>
     <picture>https://images.prom.ua/B6A0gMOA0K978muF01Y1HvsVPB2OO_HOAj8pHWSIFCU=/5757689962_udobrenie-yara-mila.jpg</picture>
@@ -58298,7 +58298,7 @@
 <offer id="2244331378" available="true">
     <article>482019775</article>
     <url>https://tukva.in.ua/p2244331378-gerbitsid-dikamba-forte.html</url>
-    <price>599</price>
+    <price>523</price>
     <currencyId>UAH</currencyId>
     <categoryId>53360526</categoryId>
     <picture>https://images.prom.ua/TUoO233FK8B0athEDIYdBQ5ObyQcfJjGRiqxv0jTKm8=/5942141462_gerbitsid-dikamba-forte.jpg</picture>
@@ -145305,7 +145305,7 @@ Polax - це відомий бренд, відомий своїми високо
 <offer id="2483597333" available="true">
     <article>3130</article>
     <url>https://tukva.in.ua/p2483597333-shpatel-nerzhavejki-dvuhkomponentnaya.html</url>
-    <price>419</price>
+    <price>469</price>
     <currencyId>UAH</currencyId>
     <categoryId>137591152</categoryId>
     <picture>https://images.prom.ua/JgFv3N7NcaTGRLhETCmSGbDMCj42fU8TK6hqvIh-YH8=/6469567090_shpatel-iz-nerzhavejki.jpg</picture>
@@ -203408,7 +203408,7 @@ Bacillus subtilis – живые клетки и споры агрономиче
 <offer id="3131969486" available="true">
     <article>59007</article>
     <url>https://tukva.in.ua/p3131969486-forma-steklyannaya-borcam.html</url>
-    <price>399</price>
+    <price>589</price>
     <currencyId>UAH</currencyId>
     <categoryId>153934155</categoryId>
     <picture>https://images.prom.ua/JDoV1YxhfsAM8yo5wbYEBBA9Di7dsqPmE9qdLa8rBQs=/7577198031_forma-steklyannaya-borcam.jpg</picture>
@@ -204076,7 +204076,7 @@ Bacillus subtilis – живые клетки и споры агрономиче
 <offer id="3131969622" available="true">
     <article>4125</article>
     <url>https://tukva.in.ua/p3131969622-fartuk-fantasticheskaya-zhenschina.html</url>
-    <price>469</price>
+    <price>529</price>
     <currencyId>UAH</currencyId>
     <categoryId>124651348</categoryId>
     <picture>https://images.prom.ua/4-wwyfC9GuUOiI3MvKliB3kGypYJ3pkrbZrZj2-uNmc=/7577198650_fartuk-fantasticheskaya-zhenschina.jpg</picture>
@@ -236667,7 +236667,7 @@ Cu - 5 г/л&lt;br&gt;
 <offer id="3283590868" available="true">
     <article>0183</article>
     <url>https://tukva.in.ua/p3283590868-gerbitsid-uragan-forte.html</url>
-    <price>159</price>
+    <price>229</price>
     <currencyId>UAH</currencyId>
     <categoryId>158962090</categoryId>
     <picture>https://images.prom.ua/KTJezG8fukedE4QdBQJ8ryNO64aHEmvwxU-XN7TBg-U=/7908145290_gerbitsid-uragan-forte.jpg</picture>
@@ -253184,7 +253184,7 @@ Mopква  40 - 60 мл на 10 літрів води - розхід до 5 л 
 <offer id="3283731742" available="true">
     <article>pns-02007277728</article>
     <url>https://tukva.in.ua/p3283731742-semena-ogurtsa-mirabel.html</url>
-    <price>751</price>
+    <price>980</price>
     <currencyId>UAH</currencyId>
     <categoryId>158237097</categoryId>
     <picture>https://images.prom.ua/QHAdLqHkdDdxfDaakBcnk_SiPGvusbsb5pjNpCyKvBg=/7908460361_semena-ogurtsa-mirabel.jpg</picture>
@@ -253217,7 +253217,7 @@ Mopква  40 - 60 мл на 10 літрів води - розхід до 5 л 
 <offer id="3283731744" available="true">
     <article>pns-101955037</article>
     <url>https://tukva.in.ua/p3283731744-semena-ogurtsa-karaoke.html</url>
-    <price>434</price>
+    <price>565</price>
     <currencyId>UAH</currencyId>
     <categoryId>158237097</categoryId>
     <picture>https://images.prom.ua/GQEDRRjE0M8u3hCRo-DQh-vi09cPwPng2rL5jOvcYlQ=/7908460366_semena-ogurtsa-karaoke.jpg</picture>
@@ -253492,7 +253492,7 @@ Mopква  40 - 60 мл на 10 літрів води - розхід до 5 л 
 <offer id="3283731761" available="true">
     <article>pns-4631</article>
     <url>https://tukva.in.ua/p3283731761-semena-ogurtsa-artist.html</url>
-    <price>636</price>
+    <price>830</price>
     <currencyId>UAH</currencyId>
     <categoryId>158237097</categoryId>
     <picture>https://images.prom.ua/psWfv32ZTU0222rYKXz-2AbJYgfEBdJW7KnboLEqblU=/7908461019_semena-ogurtsa-artist.jpg</picture>
@@ -253576,7 +253576,7 @@ Mopква  40 - 60 мл на 10 літрів води - розхід до 5 л 
 <offer id="3283731766" available="true">
     <article>pns-4820176693099</article>
     <url>https://tukva.in.ua/p3283731766-semena-ogurtsa-arktika.html</url>
-    <price>139</price>
+    <price>172</price>
     <currencyId>UAH</currencyId>
     <categoryId>158237097</categoryId>
     <picture>https://images.prom.ua/WbmG81XyE3AUIn_mzx45OPcAdAhIxvUJEI_NPs_6sKY=/7908461031_semena-ogurtsa-arktika.jpg</picture>
@@ -253839,7 +253839,7 @@ Mopква  40 - 60 мл на 10 літрів води - розхід до 5 л 
 <offer id="3283731782" available="true">
     <article>pns-5755</article>
     <url>https://tukva.in.ua/p3283731782-semena-ogurtsa-pasalimo.html</url>
-    <price>880</price>
+    <price>1147</price>
     <currencyId>UAH</currencyId>
     <categoryId>158237097</categoryId>
     <picture>https://images.prom.ua/T92ExlizpjKrmxniK6_5846ASYA3vgICLKdBWVb-cYc=/7908461455_semena-ogurtsa-pasalimo.jpg</picture>
@@ -254162,7 +254162,7 @@ Mopква  40 - 60 мл на 10 літрів води - розхід до 5 л 
 <offer id="3283731802" available="true">
     <article>pns-9769</article>
     <url>https://tukva.in.ua/p3283731802-semena-ogurtsa-spino.html</url>
-    <price>1009</price>
+    <price>1316</price>
     <currencyId>UAH</currencyId>
     <categoryId>158237097</categoryId>
     <picture>https://images.prom.ua/38xjvGBzdEnUqHX-dsgQlDaaVdKU_j1_Van2HJzMMLA=/7908461863_semena-ogurtsa-spino.jpg</picture>
@@ -254359,7 +254359,7 @@ Mopква  40 - 60 мл на 10 літрів води - розхід до 5 л 
 <offer id="3283731814" available="true">
     <article>pns-9979</article>
     <url>https://tukva.in.ua/p3283731814-semena-ogurtsa-shakti.html</url>
-    <price>123</price>
+    <price>156</price>
     <currencyId>UAH</currencyId>
     <categoryId>158237097</categoryId>
     <picture>https://images.prom.ua/hzKDlBXoIzjm6vN0--EdeAQjUucFUuF3Fdfa3HKD7D4=/7908460372_semena-ogurtsa-shakti.jpg</picture>
@@ -256398,7 +256398,7 @@ Mopква  40 - 60 мл на 10 літрів води - розхід до 5 л 
 <offer id="3283731954" available="true">
     <article>pns-9432</article>
     <url>https://tukva.in.ua/p3283731954-semena-tomata-manusa.html</url>
-    <price>737</price>
+    <price>961</price>
     <currencyId>UAH</currencyId>
     <categoryId>158237103</categoryId>
     <picture>https://images.prom.ua/L_GUFJOtTQlzNY9pYN6hkRlTqj1XPOTP_UOhFgAHP1c=/7908466389_semena-tomata-manusa.jpg</picture>
@@ -276255,7 +276255,7 @@ Mopква  40 - 60 мл на 10 літрів води - розхід до 5 л 
 <offer id="3284287853" available="true">
     <article>1656</article>
     <url>https://tukva.in.ua/p3284287853-kavun-charlston-grej.html</url>
-    <price>64</price>
+    <price>189</price>
     <currencyId>UAH</currencyId>
     <categoryId>158962101</categoryId>
     <picture>https://images.prom.ua/SX7SFyi4rQUjh7PnF48X5lxv-jvPW9Vh_uaPHfj7Egk=/7909631879_kavun-charlston-grej.jpg</picture>
@@ -321836,7 +321836,7 @@ CaCO₃ + MgCO₃ - 96%.&lt;/p&gt;
 <price>379</price>
 <currencyId>UAH</currencyId>
 <categoryId>hb796ffeb1</categoryId>
-<picture>https://harbuz.in.ua/content/images/45/44665371222066_+c4942047df.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/45/83130177891367_+7a4dc478da.jpg</picture>
 <picture>https://harbuz.in.ua/content/images/45/74444799563510_+cf1fd2c2e4.jpg</picture>
 <vendor>Pasabahce</vendor>
 <vendorCode>vt-96501</vendorCode>
@@ -351967,7 +351967,7 @@ CaCO₃ + MgCO₃ - 96%.&lt;/p&gt;
 <price>1639</price>
 <currencyId>UAH</currencyId>
 <categoryId>hbff87e100</categoryId>
-<picture>https://harbuz.in.ua/content/images/24/63578672648644_+8f1f131272.jpg</picture>
+<picture>https://harbuz.in.ua/content/images/24/81793482852641_+bb776b3653.jpg</picture>
 <vendor>Kamille</vendor>
 <vendorCode>vt-KM-6737</vendorCode>
 <name>Соковижималка для цитрусових електрична Kamille</name>
