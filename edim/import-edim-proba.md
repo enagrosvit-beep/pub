@@ -6,5 +6,5 @@
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
 | 01-45-003 | Ручка для металопластикових вікон CGZS036-CD | https://edimik.com.ua/ruchka-dlia-metaloplastykovykh-vikon-cgzs036-cd/ | 209 / є | 229 / немає | 2639817174 229.0 |
-| 00001396 | Сікатор для щеплення, RapidE R9004 | https://edimik.com.ua/sikator-dlia-shcheplennia-rapide-r9004/ | 789 / є | 919 / є | PLX-НФ-00001396 919.0 |
-| 00001399 | Дискова пила Basic Series по дереву, 125*22.23*24T | https://edimik.com.ua/dyskova-pyla-basic-series-po-derevu-12522.2324t-saw-blade/ | 189 / є | 269 / є | PLX-НФ-00001399 269.0 |
+| amt-163194 | Пила садова Vitals GS-200-01 | https://edimik.com.ua/pyla-sadova-vitals-gs-200-01/ | 322 / немає | 322 / є | amt-163194 322.0 |
+| amt-184699 | Леза для ножів сегментних 18 мм 10 шт. Vitals | https://edimik.com.ua/leza-dlia-nozhiv-sehmentnykh-18-mm-10-sht.-vitals/ | 39 / немає | 39 / є | amt-184699 39.0 |
