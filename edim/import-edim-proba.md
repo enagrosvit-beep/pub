@@ -6,5 +6,5 @@
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
 | 01-45-003 | Ручка для металопластикових вікон CGZS036-CD | https://edimik.com.ua/ruchka-dlia-metaloplastykovykh-vikon-cgzs036-cd/ | 209 / є | 229 / немає | 2639817174 229.0 |
-| amt-173584 | Сітка абразивна Vitals 105х280 мм з. 120 | https://edimik.com.ua/sitka-abrazyvna-vitals-105kh280-mm-z.-120/ | 72 / немає | 92 / є | amt-173584 92.0 |
-| amt-181795 | Рівень муляра ударний 40 см Vitals Master | https://edimik.com.ua/riven-muliara-udarnyi-40-sm-vitals-master/ | 337 / немає | 337 / є | amt-181795 337.0 |
+| PLX-10-001 | Пензель "Англійский" 1", пластикова ручка, змішани | https://edimik.com.ua/penzel-anhliiskyi-1-plastykova-ruchka-zmishanyi-vors-12-720/ | 69 / немає | 69 / є | PLX-10-001 69.0 |
+| PLX-32-063 | Розморожувач Антилід 200мл | https://edimik.com.ua/rozmorozhuvach-antylid-200ml/ | 159 / немає | 169 / є | PLX-32-063 169.0 |
