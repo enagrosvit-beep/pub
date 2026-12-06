@@ -6,5 +6,5 @@
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
 | 01-45-003 | Ручка для металопластикових вікон CGZS036-CD | https://edimik.com.ua/ruchka-dlia-metaloplastykovykh-vikon-cgzs036-cd/ | 209 / є | 229 / немає | 2639817174 229.0 |
-| amt-168127 | Диск алмазний Vitals Master Турбо-Сегмент 125×22.2 | https://edimik.com.ua/dysk-almaznyi-vitals-master-turbo-sehment-12522.210-mm/ | 234 / немає | 176 / є | amt-168127 176.0 |
-| amt-235297 | Секатор акумуляторний Vitals Master AG 1825ck BL K | https://edimik.com.ua/sekator-akumuliatornyi-vitals-master ag 1825ck-bl-kit/ | 2493 / немає | 2002 / є | amt-235297 2002.0 |
+| amt-174505 | Щітка-чашка Vitals плетена сталь 100 мм М14, 0,5 м | https://edimik.com.ua/shchitka-chashka-vitals-pletena-stal-100-mm-m14-05-mm/ | 200 / немає | 200 / є | amt-174505 200.0 |
+| amt-184685 | Пальник газовий з п'єзопідпалом Ø20 мм Vitals BT-1 | https://edimik.com.ua/palnyk-hazovyi-z-pyezopidpalom-o20-mm-vitals-bt-170/ | 176 / немає | 176 / є | amt-184685 176.0 |

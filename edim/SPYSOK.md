@@ -1,9 +1,8 @@
-# Едім: файли імпорту — 2026-12-05 13:15 UTC
+# Едім: файли імпорту — 2026-12-06 04:32 UTC
 
 Порожні частини (лише заголовок) — не імпортувати. Порядок: спершу import-edim-proba.xls.
 
-- [import-edim-1.xls](https://raw.githubusercontent.com/enagrosvit-beep/pub/main/edim/import-edim-1.xls)
-- [import-edim-2.xls](https://raw.githubusercontent.com/enagrosvit-beep/pub/main/edim/import-edim-2.xls)
+- [import-edim.xls](https://raw.githubusercontent.com/enagrosvit-beep/pub/main/edim/import-edim.xls)
 - [import-edim-lyshe-nayavnist.xls](https://raw.githubusercontent.com/enagrosvit-beep/pub/main/edim/import-edim-lyshe-nayavnist.xls)
 - [import-edim-proba.xls](https://raw.githubusercontent.com/enagrosvit-beep/pub/main/edim/import-edim-proba.xls)
 - [import-edim-proba.md](https://raw.githubusercontent.com/enagrosvit-beep/pub/main/edim/import-edim-proba.md)
