@@ -6,5 +6,5 @@
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
 | 01-45-003 | Ручка для металопластикових вікон CGZS036-CD | https://edimik.com.ua/ruchka-dlia-metaloplastykovykh-vikon-cgzs036-cd/ | 209 / є | 229 / немає | 2639817174 229.0 |
+| 2190 | Стрічка для кутів паперова з металевою вставкою, 3 | https://edimik.com.ua/strichka-dlia-kutiv-paperova-z-metalevoiu-vstavkoiu-30-m/ | 649 / немає | 649 / є | 2190 649.0 |
 | amt-174505 | Щітка-чашка Vitals плетена сталь 100 мм М14, 0,5 м | https://edimik.com.ua/shchitka-chashka-vitals-pletena-stal-100-mm-m14-05-mm/ | 200 / немає | 200 / є | amt-174505 200.0 |
-| amt-184685 | Пальник газовий з п'єзопідпалом Ø20 мм Vitals BT-1 | https://edimik.com.ua/palnyk-hazovyi-z-pyezopidpalom-o20-mm-vitals-bt-170/ | 176 / немає | 176 / є | amt-184685 176.0 |
