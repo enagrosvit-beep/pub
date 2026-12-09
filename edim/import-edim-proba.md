@@ -6,5 +6,5 @@
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
 | 01-45-003 | Ручка для металопластикових вікон CGZS036-CD | https://edimik.com.ua/ruchka-dlia-metaloplastykovykh-vikon-cgzs036-cd/ | 209 / є | 229 / немає | 2639817174 229.0 |
-| 00001396 | Сікатор для щеплення, RapidE R9004 | https://edimik.com.ua/sikator-dlia-shcheplennia-rapide-r9004/ | 789 / є | 919 / є | PLX-НФ-00001396 919.0 |
-| 00001399 | Дискова пила Basic Series по дереву, 125*22.23*24T | https://edimik.com.ua/dyskova-pyla-basic-series-po-derevu-12522.2324t-saw-blade/ | 189 / є | 269 / є | PLX-НФ-00001399 269.0 |
+| amt-125987 | Колун 2 кг фіберглас 92см Vitals A2-92F | https://edimik.com.ua/kolun-2-kh-fiberhlas-92sm-vitals-a2-92f/ | 985 / немає | 985 / є | amt-125987 985.0 |
+| amt-184685 | Пальник газовий з п'єзопідпалом Ø20 мм Vitals BT-1 | https://edimik.com.ua/palnyk-hazovyi-z-pyezopidpalom-o20-mm-vitals-bt-170/ | 176 / немає | 176 / є | amt-184685 176.0 |
