@@ -5,6 +5,6 @@
 
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
-| 01-45-003 | Ручка для металопластикових вікон CGZS036-CD | https://edimik.com.ua/ruchka-dlia-metaloplastykovykh-vikon-cgzs036-cd/ | 209 / є | 229 / немає | 2639817174 229.0 |
-| amt-125987 | Колун 2 кг фіберглас 92см Vitals A2-92F | https://edimik.com.ua/kolun-2-kh-fiberhlas-92sm-vitals-a2-92f/ | 985 / немає | 985 / є | amt-125987 985.0 |
+| 01-01-002 | Упор дверний, високий, сіра резинка, 75 мм, PC | https://edimik.com.ua/upor-dvernyi-vysokyi-sira-rezynka-75-mm-pc/ | 129 / є | 129 / немає | PLX-01-01-002 129.0 |
 | amt-184685 | Пальник газовий з п'єзопідпалом Ø20 мм Vitals BT-1 | https://edimik.com.ua/palnyk-hazovyi-z-pyezopidpalom-o20-mm-vitals-bt-170/ | 176 / немає | 176 / є | amt-184685 176.0 |
+| amt-223815 | Пила ланцюгова акумуляторна Vitals AKZ 1830n | https://edimik.com.ua/pyla-lantsiuhova-akumuliatorna-vitals-akz-1830n/ | 3032 / немає | 3032 / є | amt-223815 3032.0 |
