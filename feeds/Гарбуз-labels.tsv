@@ -16,9 +16,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 00000969	c250	posud0		khvist								
 000023774	c010	posud0		khvist								
 0001	m3_hit		Shopping_ads,Display_ads	ne_v_nayavnosti				689				
-0002	c1000				chempion	prybutok						
-0003	c060	posud0		khvist								
-0004	c200	ads_zero	Shopping_ads	khvist								
+0002	c1000				chempion	prybutok		2988				
+0003	c060	posud0		khvist				2988				
+0004	c200	ads_zero	Shopping_ads	khvist				2988				
 0005	c060				chempion							
 0006	c080				chempion							
 0009	c060	posud0		khvist								
@@ -89,14 +89,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0082	c010	posud0		season_off	chempion	cina						
 0083	c010	posud0	Shopping_ads	season_off								
 0084	c020	posud0		season_off								
-0087	c120	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-29T09:00+0300	
-0088	c150	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-29T09:00+0300	
+0087	c120	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				6381			2026-12-29T09:00+0300	
+0088	c150	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				6381			2026-12-29T09:00+0300	
 0089	c050	posud0			rozvidka			499894				
 0091	c050	posud0		khvist								
 0091-2	c150	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-29T09:00+0300	
-0092	c250			khvist								
-0093	m0_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
-0094	c400				chempion							
+0092	c250			khvist				974				
+0093	m0_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				974				
+0094	c400				chempion			974				
 0096	c060		Shopping_ads	season_off								
 0097	c050			season_off								
 0098	c080	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-29T09:00+0300	
@@ -179,11 +179,11 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0108783	c010	posud0		khvist								
 0108938	c030	posud0		season_off								
 0108951	c030	posud0			rozvidka							
-0109	c120	posud0		khvist								
+0109	c120	posud0		khvist				2277				
 0109082	c030	posud0		khvist								
-0110	c250	ads_zero			chempion	prybutok						
-0111	c500	posud0		khvist								
-0112	c500	dorogi	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-29T09:00+0300	
+0110	c250	ads_zero			chempion	prybutok		2277				
+0111	c500	posud0		khvist				2277				
+0112	c500	dorogi	Shopping_ads,Display_ads	pid_zamovlennya				2277			2026-12-29T09:00+0300	
 0116	c500				chempion	prybutok						
 0117	c250	dorogi	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-29T09:00+0300	
 0118	dup:Тиква		Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -2352,9 +2352,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2341-1	c030	profnasinnya		season_off								
 2342	c120	posud0		season_off								
 2343	c150	posud0		season_off								
-2344	c100	posud0		khvist								
-2345	c120	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-29T09:00+0300	
-2346	c150	posud0		khvist								
+2344	c100	posud0		khvist				974				
+2345	c120	posud0	Shopping_ads,Display_ads	pid_zamovlennya				974			2026-12-29T09:00+0300	
+2346	c150	posud0		khvist				974				
 2347	c120				chempion							
 2348	c020			season_off	chempion							
 2349	c010	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-29T09:00+0300	
@@ -13767,7 +13767,7 @@ hc-HECHT901590	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha
 hc-HECHT902	c150	posud0	Shopping_ads,Display_ads	drop_marzha						HECHT902		
 hc-HECHT9020	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						HECHT9020		
 hc-HECHT902000	c100	posud0	Shopping_ads,Display_ads	drop_marzha						HECHT902000		
-hc-HECHT9025	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_marzha						HECHT9025		
+hc-HECHT9025	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						HECHT9025		
 hc-HECHT902550	c150	posud0	Shopping_ads,Display_ads	drop_marzha						HECHT902550		
 hc-HECHT903400	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						HECHT903400		
 hc-HECHT903480	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						HECHT903480		
@@ -17631,7 +17631,7 @@ lg-D3000L100MWW	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						D3000L10
 lg-D400LED2MW	c120	posud0	Shopping_ads,Display_ads	drop_t5						D400LED2MW		
 lg-D400LED2MY	c120	posud0	Shopping_ads,Display_ads	drop_t5						D400LED2MY		
 lg-D600LED3MW	c120	posud0	Shopping_ads,Display_ads	drop_t5						D600LED3MW		
-lg-D600LED3MY	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_marzha						D600LED3MY		
+lg-D600LED3MY	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						D600LED3MY		
 lg-D640L2MGBL	c120	posud0	Shopping_ads,Display_ads	drop_t5						D640L2MGBL		
 lg-D640L2MGML	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						D640L2MGML		
 lg-D640L2MGW	c120	posud0	Shopping_ads,Display_ads	drop_t5						D640L2MGW		
@@ -20355,7 +20355,7 @@ lg-W50LED6MBY	c040	posud0	Shopping_ads,Display_ads	drop_marzha
 lg-W50LED6MWW	c040	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-W50LED6MWY	c040	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-WDL-2083C	c300	posud0	Shopping_ads,Display_ads	drop_marzha								
-lg-WDL-2103B	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_marzha								
+lg-WDL-2103B	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-WDL-2103C	c200	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-WDL-2103E	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-WDL-23003C	c120	posud0	Shopping_ads,Display_ads	drop_marzha								
@@ -20488,7 +20488,7 @@ lg-ZWM2320LEDBL	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha
 lg-ZWM2320LEDML	c060	posud0	Shopping_ads,Display_ads	drop_t5								
 lg-ZWM32144LEDY	c080	posud0	Shopping_ads,Display_ads	drop_t5								
 lg-ZWM33192LEDW	c080	posud0	Shopping_ads,Display_ads	drop_t5								
-lg-ZWM33192LEDY	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_marzha								
+lg-ZWM33192LEDY	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lp-LP10003	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						LP10003		
 lp-LP10011	c010	posud0	Shopping_ads,Display_ads	drop_marzha						LP10011		
 lp-LP10063	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						LP10063		
@@ -32854,7 +32854,7 @@ vt-AR0706VS	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti
 vt-AR0706VT	c100	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-29T09:00+0300	
 vt-AR0706ZF	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-AR0706ZS	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
-vt-AR0715GB	c100				chempion							
+vt-AR0715GB	c080				chempion							
 vt-AR0718S	c050	posud0		khvist								
 vt-AR0719EBG	c040	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-AR0720BS	c060	posud0		khvist								
