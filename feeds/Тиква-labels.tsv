@@ -15,15 +15,15 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1033466987	c010						
 1033469494	c010					1794	
 1034195296	c010						
-1034448482	c040	prybutok	Shopping_ads,Display_ads	pid_zamovlennya		728	2026-12-28T09:00+0300
+1034448482	c010	ads_zero	Shopping_ads,Display_ads	pid_zamovlennya	min	728	2026-12-29T09:00+0300
 1034450196	c010			season_off		728	
 1034482927	c010			season_off		3103	
 1034484845	c010			season_off		2869	
 1035019806	c010			season_off			
 1110561242	dup:Гарбуз		Shopping_ads,Display_ads			2802	
-1112294813	c1200			season_off		113	
+1112294813	c010			season_off		113	
 1112296005	c010			season_off		113	
-1112297811	c020			season_off		113	
+1112297811	c010			season_off		113	
 1112299103	c010			season_off		113	
 1148563290	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 1150039819	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
@@ -33,7 +33,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1187405341	c010			season_off		2869	
 1187493173	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 1189420848	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
-1195006618	c020			season_off		113	
+1195006618	c010			season_off		113	
 1210843745	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 1233166565	c010			season_off		113	
 1233737797	c010					2802	
@@ -45,18 +45,18 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1295719489	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1794	
 1296834378	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		689	
 1296852926	c010	stop	Shopping_ads,Display_ads	season_off	min	728	
-1296862749	c010		Shopping_ads,Display_ads	pid_zamovlennya		728	2026-12-28T09:00+0300
+1296862749	c010		Shopping_ads,Display_ads	pid_zamovlennya		728	2026-12-29T09:00+0300
 1335736620	c010					689	
 1335754167	c010					1794	
-1336571123	c020			season_off		2869	
+1336571123	c010			season_off		2869	
 1336573443	c010			season_off		113	
-1336575308	c020			season_off		113	
+1336575308	c010			season_off		113	
 1336581744	c010			season_off		113	
 1336583847	c010		Shopping_ads	season_off		113	
 1336584164	c010			season_off		113	
 1336589749	c010			season_off		113	
 1336592887	c010			season_off		113	
-1336597161	c020			season_off		113	
+1336597161	c010			season_off		113	
 1351623011	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 1351635761	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 1351645527	c010		Shopping_ads	season_off		3103	
@@ -100,10 +100,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1469058923	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 1469074175	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 1497584027	m3_hit		Shopping_ads,Display_ads	ne_v_nayavnosti		422	
-1504861183	c030						
+1504861183	c020						
 1543401837	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 1630623883	c030		Shopping_ads	ne_v_rynku		422	
-1635778014	c080						
+1635778014	c060						
 1637840748	dup:Гарбуз		Shopping_ads	ne_v_rynku		422	
 1637842097	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		422	
 1637842312	dup:Гарбуз		Shopping_ads	ne_v_rynku		422	
@@ -113,15 +113,15 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1637875124	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		422	
 1637875762	c030		Shopping_ads	ne_v_rynku		422	
 1637876154	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		422	
-1638464211	c040						
+1638464211	c030						
 1643508045	dup:Гарбуз		Shopping_ads,Display_ads	drop_bez_reklamy		2277	
 1653738695	c040					623	
-1653747443	dup:Гарбуз	ads_zero			min	623	
+1653747443	c030					623	
 1653759943	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		623	
 1653769950	c050					623	
 1653775332	c040					623	
 1653818469	c020		Shopping_ads	ne_v_rynku		623	
-1653832900	dup:Гарбуз					623	
+1653832900	c040					623	
 1654138021	c050					623	
 1671111285	m0_new		Shopping_ads,Display_ads	drop_bez_reklamy		2277	
 1677400361	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		503740	
@@ -130,7 +130,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1689451736	c250					503740	
 1690043722	dup:Гарбуз					222	
 1690045712	dup:Гарбуз					222	
-1690143459	c150					4928	
+1690143459	c120					4928	
 1690167997	c060					728	
 1690226444	c060						
 1690634473	dup:Гарбуз		Shopping_ads,Display_ads			728	
@@ -159,7 +159,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1756246082	c060					630	
 1756288942	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		689	
 1756348913	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1167	
-1757142464	c060			season_off		5927	
+1757142464	c020			season_off		5927	
 1760151732	dup:Гарбуз		Shopping_ads,Display_ads			338	
 1760179866	c100					604	
 1760620137	dup:Гарбуз					594	
@@ -187,7 +187,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1772216022	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 1772929683	c060					594	
 1773833142	dup:Гарбуз					6471	
-1773924050	c020			season_off		1167	
+1773924050	c010			season_off		1167	
 1773945820	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1167	
 1791804112	dup:Гарбуз			season_off		3568	
 1793464577	dup:Гарбуз			season_off		1967	
@@ -204,7 +204,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1804362023	c060	prybutok				2212	
 1804396987	c010						
 1808302071	dup:Гарбуз					338	
-1811493300	c650	prybutok				604	
+1811493300	c800	prybutok				604	
 1811668101	dup:Гарбуз		Shopping_ads,Display_ads			630	
 1811698592	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 1818646278	c150					338	
@@ -213,16 +213,16 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1824126964	c010		Shopping_ads	season_off		2802	
 1824133074	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 1824306317	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		4722	
-1824311920	c080					604	
+1824311920	c060					604	
 1824527085	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		500035	
-1824556800	c100					604	
+1824556800	c080					604	
 1824620220	dup:Гарбуз					338	
 1824638081	dup:Гарбуз						
 1825538871	m0_norm	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 1825560398	c030					630	
 1825651704	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		631	
 1825754924	dup:Гарбуз					222	
-1848026427	c050			cina_vid_4000			
+1848026427	c020			cina_vid_4000			
 1848030574	dup:Гарбуз			cina_vid_4000		338	
 1848056366	c010					4073	
 1848061265	c010					4073	
@@ -234,7 +234,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1848153136	dup:Гарбуз						
 1848722274	dup:Гарбуз	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti		338	
 1848770062	dup:Гарбуз					668	
-1853462939	c050			cina_vid_4000		222	
+1853462939	c040			cina_vid_4000		222	
 1853501779	dup:Гарбуз					604	
 1854883869	c010			season_off		2869	
 1854929846	c010		Shopping_ads	season_off		2869	
@@ -272,7 +272,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1885422871	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		689	
 1885428589	dup:Гарбуз					689	
 1888986147	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2626	
-1889658045	c100						
+1889658045	c080						
 1889668490	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 1889670183	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 1890409581	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
@@ -290,10 +290,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1894468014	c060			cina_vid_4000		604	
 1896502730	dup:Гарбуз					338	
 1924521599	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1632	
-1925171750	c150						
+1925171750	c120						
 1925269476	c150						
 1925314196	dup:Гарбуз					604	
-1925460194	c300			cina_vid_4000		604	
+1925460194	c250			cina_vid_4000		604	
 1925492682	dup:Гарбуз					604	
 1927055134	c120			cina_vid_4000		503730	
 1927091809	dup:Гарбуз			cina_vid_4000		1974	
@@ -364,12 +364,12 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1970529833	dup:Гарбуз					604	
 1971823477	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1167	
 1971825411	dup:Гарбуз					1167	
-1977863237	c080						
+1977863237	c060						
 1978394098	c040						
 1978394746	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 1978402635	c040	stop			min	2277	
-1978406185	c080						
-1978411178	c080						
+1978406185	c060						
+1978411178	c060						
 1978638354	c060					133	
 1978807885	c080					630	
 1978867368	c120					594	
@@ -382,7 +382,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2000635866	c010					3173	
 2000986622	dup:Гарбуз		Shopping_ads,Display_ads			672	
 2005518536	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
-2006589050	c2000					630	
+2006589050	c2000	stop	Shopping_ads,Display_ads		min	630	
 2006595643	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 2006787504	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2713	
 2006857435	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
@@ -399,9 +399,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2019682176	c060					630	
 2020618735	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		594	
 2022792677	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
-2022816973	c040			season_off		2869	
+2022816973	c020			season_off		2869	
 2024624007	dup:Гарбуз			cina_vid_4000		689	
-2024652936	c060					728	
+2024652936	c050					728	
 2030198640	c150					604	
 2031752134	c100					133	
 2031794012	c080					133	
@@ -416,14 +416,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2044964805	c150			cina_vid_4000		133	
 2049301205	dup:Гарбуз			season_off		604	
 2049393893	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		604	
-2049418486	c120						
+2049418486	c100						
 2050719477	c120					2869	
 2053069711	c010					2802	
 2056004095	dup:Гарбуз			cina_vid_4000		604	
 2056011731	dup:Гарбуз					604	
 2056294649	dup:Гарбуз		Shopping_ads,Display_ads			3173	
 2059292251	dup:Гарбуз			cina_vid_4000		604	
-2059318161	c100			cina_vid_4000		604	
+2059318161	c080			cina_vid_4000		604	
 2085263140	c010			season_off		2869	
 2085316514	c010			season_off			
 2086380503	c010			season_off		2869	
@@ -528,7 +528,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2136661282	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2136670180	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2139740354	c010			season_off		3103	
-2139744736	c020			season_off		3103	
+2139744736	c010			season_off		3103	
 2139752897	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2139804823	c010					113	
 2139811023	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
@@ -570,7 +570,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2150830255	c010		Shopping_ads	season_off		113	
 2150854415	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2150862554	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
-2150865988	c020			season_off		3103	
+2150865988	c010			season_off		3103	
 2150869950	c010			season_off		3103	
 2150894067	dup:Гарбуз			season_off		113	
 2152273942	dup:Гарбуз		Shopping_ads	season_off		113	
@@ -606,7 +606,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2172807991	dup:Гарбуз			season_off		113	
 2172846593	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2172953261	dup:Гарбуз			season_off		2869	
-2176578673	c020			season_off		2869	
+2176578673	c010			season_off		2869	
 2176594359	c010			season_off		2869	
 2176606824	c010			season_off		2869	
 2176624173	c010		Shopping_ads	season_off		2869	
@@ -616,7 +616,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2176781755	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2177747670	dup:Гарбуз			season_off		113	
 2177795108	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		113	
-2177858758	c040		Shopping_ads,Display_ads	season_off			
+2177858758	c020		Shopping_ads,Display_ads	season_off			
 2178587164	c010			season_off		113	
 2178686750	dup:Гарбуз	prybutok		season_off		113	
 2178714637	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		113	
@@ -651,8 +651,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2200862712	dup:Гарбуз			season_off		113	
 2201203000	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2201918586	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
-2202009655	c020			season_off			
-2202071370	c060			season_off			
+2202009655	c010			season_off			
+2202071370	c030			season_off			
 2202208599	dup:Гарбуз		Shopping_ads	ne_v_rynku		113	
 2202288417	dup:Гарбуз			season_off		2869	
 2206977828	dup:Гарбуз		Shopping_ads	season_off		113	
@@ -662,7 +662,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2209771103	dup:Гарбуз			season_off		3103	
 2209953177	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2209981738	c010		Shopping_ads	season_off		113	
-2211417066	c020					3568	
+2211417066	c010					3568	
 2214507800	c020			season_off		689	
 2214560194	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
 2214575419	dup:Гарбуз					728	
@@ -671,7 +671,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2215238005	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2215238338	c010						
 2215346789	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
-2215493591	c020						
+2215493591	c010						
 2215512113	c010		Shopping_ads	ne_v_rynku			
 2215537433	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2215551976	c010						
@@ -685,15 +685,15 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2217575246	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2217660207	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2218328870	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
-2218386764	c040			season_off		3103	
+2218386764	c020			season_off		3103	
 2218387633	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
-2218395386	c020			season_off		3103	
+2218395386	c010			season_off		3103	
 2218400931	c010			season_off		3103	
-2218431669	c010		Shopping_ads,Display_ads	pid_zamovlennya		3103	2026-12-28T09:00+0300
+2218431669	c010		Shopping_ads,Display_ads	pid_zamovlennya		3103	2026-12-29T09:00+0300
 2218433839	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
-2218437361	c030			season_off		3103	
+2218437361	c020			season_off		3103	
 2218444628	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
-2218491416	c030			season_off		3103	
+2218491416	c020			season_off		3103	
 2218529596	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2218593537	c010			season_off		3103	
 2218849776	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
@@ -735,7 +735,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2228065138	c010			season_off		3103	
 2228187421	c010			season_off		3103	
 2228837188	c010			season_off		3103	
-2228858422	c020			season_off		3103	
+2228858422	c010			season_off		3103	
 2229282448	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1794	
 2229911329	c010						
 2229926535	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
@@ -824,7 +824,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2243155898	dup:Гарбуз			season_off		113	
 2243187045	c010			season_off		3103	
 2243202761	c010			season_off		3103	
-2243205158	c020			season_off		3103	
+2243205158	c010			season_off		3103	
 2243214492	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2243770168	c010		Shopping_ads	season_off		3103	
 2243771314	c010			season_off		3103	
@@ -873,7 +873,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2248240485	c010			season_off		3103	
 2248244900	dup:Гарбуз			season_off		3103	
 2248252070	dup:Гарбуз			season_off		3103	
-2248254926	c020			season_off		3103	
+2248254926	c010			season_off		3103	
 2248261120	c010			season_off		3103	
 2248268579	dup:Гарбуз			season_off		3103	
 2248271824	dup:Гарбуз			season_off		3103	
@@ -914,7 +914,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2249603433	c010			season_off		2869	
 2249606349	c010		Shopping_ads	season_off		2869	
 2249608374	dup:Гарбуз		Shopping_ads	season_off		2869	
-2249617954	c030			season_off		2869	
+2249617954	c020			season_off		2869	
 2249621897	c010		Shopping_ads	season_off		2869	
 2249623950	c010			season_off		2869	
 2249630661	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
@@ -1040,7 +1040,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2255845962	dup:Гарбуз		Shopping_ads	ne_v_rynku		2869	
 2255847425	dup:Гарбуз		Shopping_ads	ne_v_rynku		2869	
 2255907155	dup:Гарбуз	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
-2255922531	c020					2869	
+2255922531	c010					2869	
 2255924535	dup:Гарбуз		Shopping_ads	ne_v_rynku		2869	
 2255928934	dup:Гарбуз		Shopping_ads	ne_v_rynku		2869	
 2255931658	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
@@ -1077,7 +1077,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2257528941	dup:Гарбуз			season_off		2869	
 2257533860	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2257540070	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
-2257542431	c020			season_off		2869	
+2257542431	c010			season_off		2869	
 2257544216	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2257550004	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2257605075	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
@@ -1086,18 +1086,18 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2257606702	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2257608986	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2257611595	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
-2257645747	c020			season_off		2869	
+2257645747	c010			season_off		2869	
 2257646946	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2257649681	dup:Гарбуз			season_off		2869	
 2257675858	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2257680243	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2257688979	dup:Гарбуз			season_off		2869	
-2257697383	c030			season_off		2869	
+2257697383	c020			season_off		2869	
 2257701021	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2259347347	dup:Гарбуз			season_off		2869	
 2259349538	dup:Гарбуз			season_off		2869	
 2259353475	dup:Гарбуз			season_off		2869	
-2259358248	c030			season_off		3103	
+2259358248	c020			season_off		3103	
 2259363968	c010			season_off		2869	
 2259368612	dup:Гарбуз		Shopping_ads	season_off		2869	
 2259371692	dup:Гарбуз			season_off		2869	
@@ -1124,7 +1124,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2259450457	c010			season_off		2869	
 2265774031	c100			cina_vid_4000		1167	
 2265789052	c060			cina_vid_4000			
-2265974597	c100			cina_vid_4000		689	
+2265974597	c080			cina_vid_4000		689	
 2265994553	dup:Гарбуз			cina_vid_4000		689	
 2269548542	c200					630	
 2269564824	c150					631	
@@ -1136,11 +1136,11 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2289394973	dup:Гарбуз			season_off		113	
 2291438438	c010			season_off			
 2295112955	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2626	
-2296409524	c010					689	
+2296409524	c010	ads_zero			min	689	
 2298233509	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		668	
 2299437686	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 2306835829	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		604	
-2306927821	dup:Гарбуз	ads_zero			min	604	
+2306927821	dup:Гарбуз					604	
 2308771895	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		604	
 2308898546	dup:Гарбуз					630	
 2313781965	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
@@ -1222,7 +1222,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2391652717	c050					1225	
 2391653477	c020		Shopping_ads	ne_v_rynku		3240	
 2391654363	c020		Shopping_ads	ne_v_rynku		3240	
-2391657899	c060					3240	
+2391657899	c050					3240	
 2391658953	c050					1225	
 2391660600	c050					1225	
 2391663213	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		1225	
@@ -1234,7 +1234,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2391677019	c060					3240	
 2391677719	c030		Shopping_ads	ne_v_rynku		1225	
 2391678862	c060					1225	
-2391680484	c040		Shopping_ads	ne_v_rynku		3240	
+2391680484	c030		Shopping_ads	ne_v_rynku		3240	
 2391683519	dup:Гарбуз					499860	
 2391686749	dup:Гарбуз					499860	
 2391689467	dup:Гарбуз					499860	
@@ -1267,19 +1267,19 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2395428411	c040					2047	
 2395439119	dup:Гарбуз					2047	
 2395443230	c080					2047	
-2395445578	c030					6381	
+2395445578	c010					6381	
 2395450284	dup:Гарбуз		Shopping_ads	ne_v_rynku		3173	
 2395475584	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		3173	
 2395483224	dup:Гарбуз					3173	
 2395505697	dup:Гарбуз		Shopping_ads	ne_v_rynku		3173	
 2395511935	dup:Гарбуз		Shopping_ads	ne_v_rynku		3173	
 2395514784	dup:Гарбуз		Shopping_ads	ne_v_rynku		3173	
-2395589707	c030			cina_vid_4000		6381	
+2395589707	c020			cina_vid_4000		6381	
 2395935809	dup:Гарбуз					2212	
 2395951231	dup:Гарбуз		Shopping_ads	ne_v_rynku		2212	
 2395955993	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2395961273	c030		Shopping_ads	ne_v_rynku		2212	
-2395966702	dup:Гарбуз					2212	
+2395966702	c100					2212	
 2395970218	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2878	
 2395974949	dup:Гарбуз	ads_zero	Shopping_ads	ne_v_rynku	min	2212	
 2395979052	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
@@ -1289,7 +1289,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2398426070	c010		Shopping_ads	ne_v_rynku		2212	
 2398427082	c010		Shopping_ads	ne_v_rynku		2878	
 2398427178	c010					2212	
-2398427400	dup:Гарбуз		Shopping_ads	ne_v_rynku		2212	
+2398427400	c010		Shopping_ads	ne_v_rynku		2212	
 2398427540	c050		Shopping_ads	ne_v_rynku		2212	
 2398427894	c010		Shopping_ads	ne_v_rynku		2212	
 2398428670	dup:Едім					2212	
@@ -1298,33 +1298,33 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2398440261	c010		Shopping_ads	ne_v_rynku		2212	
 2398440292	c010		Shopping_ads	ne_v_rynku		2212	
 2398440606	dup:Едім	cina	Shopping_ads,Display_ads			2878	
-2398441136	dup:Гарбуз		Shopping_ads	ne_v_rynku		2212	
+2398441136	c010		Shopping_ads	ne_v_rynku		2212	
 2398441403	c010		Shopping_ads	ne_v_rynku		2212	
 2398452963	c010		Shopping_ads	ne_v_rynku		2212	
-2398453344	dup:Гарбуз					2212	
+2398453344	c010					2212	
 2398453624	c010					2878	
-2398454377	dup:Гарбуз					2212	
+2398454377	c010					2212	
 2398458006	c150					2878	
 2398458509	dup:Едім		Shopping_ads,Display_ads			2212	
 2398462478	c150					2212	
 2398463118	dup:Гарбуз		Shopping_ads	ne_v_rynku		975	
 2398465818	dup:Гарбуз					975	
 2398476391	c150					2878	
-2398477998	dup:Гарбуз					2878	
+2398477998	c200					2878	
 2398478932	dup:Едім					2212	
 2398483293	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2398485387	c060					2212	
 2398489309	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2398505352	c030					2878	
 2398508257	c030					2212	
-2398510431	dup:Гарбуз		Shopping_ads	ne_v_rynku			
-2398511354	dup:Гарбуз						
+2398510431	c010		Shopping_ads	ne_v_rynku			
+2398511354	c040						
 2398511838	c010		Shopping_ads	ne_v_rynku		2212	
-2398511939	dup:Гарбуз		Shopping_ads	ne_v_rynku			
-2398518608	dup:Гарбуз		Shopping_ads	ne_v_rynku		2212	
-2398520422	dup:Гарбуз		Shopping_ads	ne_v_rynku		2212	
-2398521864	dup:Гарбуз						
-2398523973	dup:Гарбуз					2212	
+2398511939	c010		Shopping_ads	ne_v_rynku			
+2398518608	c010		Shopping_ads	ne_v_rynku		2212	
+2398520422	c010		Shopping_ads	ne_v_rynku		2212	
+2398521864	c040						
+2398523973	c030					2212	
 2398525137	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2399102154	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2399102867	c010		Shopping_ads	ne_v_rynku		2212	
@@ -1362,7 +1362,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2400413723	dup:Гарбуз		Shopping_ads	ne_v_rynku		975	
 2400428168	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4988	
 2400432823	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4988	
-2400441965	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		2878	
+2400441965	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2878	
 2400451802	dup:Гарбуз					2878	
 2400473061	dup:Гарбуз					2878	
 2400476735	c010					2212	
@@ -1387,7 +1387,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2400821245	dup:Гарбуз					2212	
 2400829116	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2400832748	c080		Shopping_ads	ne_v_rynku		2878	
-2400850691	dup:Гарбуз		Shopping_ads	ne_v_rynku		2212	
+2400850691	c120		Shopping_ads	ne_v_rynku		2212	
 2400854458	dup:Едім		Shopping_ads	ne_v_rynku		2878	
 2401613564	dup:Едім					2878	
 2401617449	dup:Едім		Shopping_ads	ne_v_rynku		2212	
@@ -1396,22 +1396,22 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2401621529	dup:Гарбуз		Shopping_ads	ne_v_rynku		2212	
 2401622983	dup:Едім					2212	
 2401635830	c010		Shopping_ads	ne_v_rynku		2878	
-2401638698	c030					2878	
-2401640623	c040					2878	
+2401638698	c020					2878	
+2401640623	c030					2878	
 2403310013	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2403314971	c030		Shopping_ads	ne_v_rynku		2212	
 2403317057	c060					2212	
 2403320213	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2403323855	dup:Гарбуз					2212	
-2403324834	c040		Shopping_ads	ne_v_rynku		2212	
+2403324834	c030		Shopping_ads	ne_v_rynku		2212	
 2403326502	m5_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		975	
-2403338371	c040		Shopping_ads	ne_v_rynku		2212	
-2403340158	c040		Shopping_ads	ne_v_rynku		2212	
+2403338371	c030		Shopping_ads	ne_v_rynku		2212	
+2403340158	c030		Shopping_ads	ne_v_rynku		2212	
 2403340411	c040		Shopping_ads	ne_v_rynku		975	
 2403342541	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2403354224	c080					2878	
 2403359018	c010		Shopping_ads	ne_v_rynku		2878	
-2403360238	c060		Shopping_ads	ne_v_rynku		2878	
+2403360238	c050		Shopping_ads	ne_v_rynku		2878	
 2403360863	c050		Shopping_ads	ne_v_rynku		2878	
 2403361837	c060					2878	
 2403369602	c030					133	
@@ -1428,10 +1428,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2404844225	dup:Гарбуз					3594	
 2404845509	dup:Гарбуз					3594	
 2404861843	dup:Гарбуз		Shopping_ads	ne_v_rynku		3594	
-2404863570	dup:Гарбуз		Shopping_ads	ne_v_rynku		3173	
+2404863570	c020		Shopping_ads	ne_v_rynku		3173	
 2404865239	c020		Shopping_ads	ne_v_rynku		1235	
 2404884560	c010		Shopping_ads	ne_v_rynku		1235	
-2404887621	dup:Гарбуз					3594	
+2404887621	c010					3594	
 2404890648	c010		Shopping_ads	ne_v_rynku		1235	
 2404892170	dup:Едім					3594	
 2404895625	c010		Shopping_ads	ne_v_rynku		3594	
@@ -1457,7 +1457,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2411614799	c010		Shopping_ads	ne_v_rynku		3594	
 2411616769	dup:Гарбуз					3594	
 2411627376	dup:Гарбуз					3594	
-2411639699	c050					3594	
+2411639699	c040					3594	
 2411643987	c050					3594	
 2411726137	c010		Shopping_ads	ne_v_rynku		1186	
 2411734683	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2208	
@@ -1487,7 +1487,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2412062081	dup:Гарбуз					503729	
 2412807915	dup:Гарбуз					503729	
 2412810772	c030					503729	
-2412816663	c040					503729	
+2412816663	c030					503729	
 2412824703	dup:Гарбуз					503729	
 2412831372	dup:Гарбуз					503729	
 2412831986	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		503729	
@@ -1527,11 +1527,11 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2413203865	c080					3053	
 2413205305	c040					3053	
 2413208981	c040					3053	
-2413220394	c050					3053	
+2413220394	c040					3053	
 2413221236	c060					3053	
 2413222930	dup:Едім		Shopping_ads,Display_ads			3053	
 2413224301	c100					3053	
-2413225772	c050					3053	
+2413225772	c040					3053	
 2413232611	dup:Гарбуз					3053	
 2413813641	c120					3053	
 2413815445	c120					3053	
@@ -1540,13 +1540,13 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2413822462	c050					3053	
 2413825340	c060					3053	
 2413841150	c040					5927	
-2413848654	c030		Shopping_ads	ne_v_rynku		5927	
+2413848654	c020		Shopping_ads	ne_v_rynku		5927	
 2413852116	dup:Гарбуз		Shopping_ads	ne_v_rynku		5927	
 2413857242	dup:Гарбуз					5927	
-2413860275	c050					5927	
+2413860275	c040					5927	
 2413865334	c020		Shopping_ads	ne_v_rynku		5927	
 2413870307	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		5927	
-2413896697	dup:Гарбуз		Shopping_ads	ne_v_rynku		1167	
+2413896697	dup:Гарбуз					1167	
 2413900908	dup:Едім		Shopping_ads,Display_ads			1167	
 2413909732	dup:Гарбуз		Shopping_ads	ne_v_rynku		2208	
 2413914857	dup:Гарбуз		Shopping_ads	ne_v_rynku		2208	
@@ -1558,7 +1558,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2414194119	c010		Shopping_ads	ne_v_rynku		1774	
 2414196198	c010					1774	
 2414201608	c020					1774	
-2414201609	c020					1774	
+2414201609	c010					1774	
 2414216823	dup:Гарбуз					1774	
 2414223797	c010					1774	
 2414225614	c020					1774	
@@ -1597,7 +1597,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2414667626	c010					1774	
 2414672852	dup:Гарбуз					1774	
 2414678904	dup:Гарбуз					1774	
-2415833233	c020					1774	
+2415833233	c010					1774	
 2415838086	dup:Едім					1774	
 2415841144	c020					1774	
 2415843795	c020					1774	
@@ -1637,9 +1637,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2417575417	dup:Гарбуз					1774	
 2417577227	dup:Гарбуз		Shopping_ads	ne_v_rynku		1774	
 2417580506	c010		Shopping_ads	ne_v_rynku		1774	
-2417582955	c020					1774	
+2417582955	c010					1774	
 2417599518	c010		Shopping_ads	ne_v_rynku		1774	
-2417601443	c030					1774	
+2417601443	c020					1774	
 2417612415	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		1774	
 2417615932	c010		Shopping_ads	ne_v_rynku		1774	
 2417657031	c010		Shopping_ads	ne_v_rynku		1774	
@@ -1689,14 +1689,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2419592263	dup:Гарбуз					1202	
 2419593816	dup:Гарбуз		Shopping_ads	ne_v_rynku		1202	
 2419596580	dup:Гарбуз					1202	
-2419598494	c040					1202	
+2419598494	c030					1202	
 2419604729	dup:Гарбуз		Shopping_ads	ne_v_rynku		1202	
 2419606616	dup:Гарбуз						
 2419608687	dup:Гарбуз						
 2419609986	c030					2202	
 2419638305	c020					2202	
 2419646785	c030					2202	
-2419649509	c040					2202	
+2419649509	c030					2202	
 2419652066	dup:Гарбуз					1202	
 2419655384	dup:Гарбуз					1202	
 2419890411	c030					3764	
@@ -1712,15 +1712,15 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2419935614	dup:Гарбуз					3764	
 2420080398	c030					500054	
 2420083247	c030					500054	
-2420085037	c040					500054	
+2420085037	c030					500054	
 2420087712	c040					500054	
 2420090116	c060					500054	
-2420091832	c060					500054	
+2420091832	c050					500054	
 2420094941	c060					500054	
 2420098731	c030					500054	
 2420110750	c030					500054	
 2420113891	c040					500054	
-2420117113	c050					3764	
+2420117113	c040					3764	
 2420119524	c050					3764	
 2420121370	c040					500054	
 2420131052	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		503729	
@@ -1729,13 +1729,13 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2420148823	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		503729	
 2420790157	c050					503729	
 2420791651	c020					503729	
-2420793629	c060					503729	
+2420793629	c050					503729	
 2420794168	c060					503729	
 2420794760	dup:Гарбуз					500054	
 2420795257	c050					503729	
-2420796477	c060					503729	
+2420796477	c050					503729	
 2420797717	c060					503729	
-2420798374	c060					503729	
+2420798374	c050					503729	
 2420812124	dup:Гарбуз					503729	
 2420813162	dup:Гарбуз					503729	
 2420815810	dup:Гарбуз					3764	
@@ -1746,8 +1746,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2420847335	c030		Shopping_ads	ne_v_rynku		500054	
 2420849663	c060					500054	
 2420851023	c040		Shopping_ads	ne_v_rynku		500054	
-2420851943	c060		Shopping_ads	ne_v_rynku		500054	
-2420852929	c100					500054	
+2420851943	c050		Shopping_ads	ne_v_rynku		500054	
+2420852929	c080					500054	
 2420859258	c080					3764	
 2420862022	c080					3764	
 2420864953	c080					3764	
@@ -1766,14 +1766,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2421685052	m4_new		Shopping_ads,Display_ads	ne_v_nayavnosti		1191	
 2421686459	c030					1191	
 2421688775	c010		Shopping_ads	ne_v_rynku		1191	
-2421691227	c020					4081	
+2421691227	c010					4081	
 2421692197	c010		Shopping_ads	ne_v_rynku		1191	
-2421693746	c010		Shopping_ads	ne_v_rynku		1191	
+2421693746	c030					1191	
 2421694070	m3_new		Shopping_ads,Display_ads	ne_v_nayavnosti		1191	
 2421695108	m3_new		Shopping_ads,Display_ads	ne_v_nayavnosti		1191	
 2421695880	c010		Shopping_ads	ne_v_rynku		1191	
 2421696083	c010		Shopping_ads	ne_v_rynku		1191	
-2421696180	c010		Shopping_ads	ne_v_rynku		1191	
+2421696180	c020					1191	
 2421722426	c040		Shopping_ads	ne_v_rynku		1191	
 2421723328	c040		Shopping_ads	ne_v_rynku		1191	
 2421724396	c030					1191	
@@ -1793,12 +1793,12 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2423822839	c010		Shopping_ads	ne_v_rynku		499887	
 2423824653	c010		Shopping_ads	ne_v_rynku		499887	
 2423847098	c010		Shopping_ads	ne_v_rynku		499887	
-2424423511	c030					499887	
+2424423511	c020					499887	
 2424452802	c030					499887	
 2425871894	c010					499886	
 2425874616	c010					499887	
 2425878853	c010					499887	
-2425880724	c030					499886	
+2425880724	c020					499886	
 2425884006	c020					499886	
 2425885896	c020					499886	
 2425890406	c040					499887	
@@ -1806,7 +1806,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2425897847	c040					499887	
 2425899893	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		499887	
 2425905504	c040					499887	
-2425908026	c030					499887	
+2425908026	c020					499887	
 2425911241	c040					499887	
 2425913048	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		499887	
 2425970820	m5_new		Shopping_ads,Display_ads	ne_v_nayavnosti		499887	
@@ -1814,7 +1814,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2426659820	dup:Гарбуз					1413	
 2426660861	dup:Гарбуз					1413	
 2426661690	dup:Гарбуз		Shopping_ads	ne_v_rynku		1413	
-2426662450	c030					1413	
+2426662450	c020					1413	
 2426663313	dup:Гарбуз					1413	
 2426666078	dup:Гарбуз					1413	
 2426667675	dup:Гарбуз					1413	
@@ -1836,10 +1836,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2426900797	c010					1832	
 2426902739	dup:Гарбуз		Shopping_ads	ne_v_rynku			
 2426904515	c010		Shopping_ads	ne_v_rynku		1832	
-2426979637	c030					2208	
-2426981387	dup:Гарбуз		Shopping_ads	ne_v_rynku		2208	
+2426979637	c020					2208	
+2426981387	c010		Shopping_ads	ne_v_rynku		2208	
 2426982209	c010					2208	
-2426982879	c020					2208	
+2426982879	c010					2208	
 2426983259	c020					2208	
 2426986022	c010		Shopping_ads	ne_v_rynku		1236	
 2426986179	c010					1236	
@@ -1946,8 +1946,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2428820213	dup:Гарбуз		Shopping_ads	ne_v_rynku		1171	
 2428822873	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1171	
 2428825372	dup:Гарбуз		Shopping_ads	ne_v_rynku		1171	
-2428831736	c080					2408	
-2428832718	c080					2408	
+2428831736	c060					2408	
+2428832718	c060					2408	
 2428833737	c080					2408	
 2428835123	c080					2408	
 2428836687	c010		Shopping_ads	ne_v_rynku		1206	
@@ -1958,10 +1958,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2428848971	c250					500054	
 2428850647	c250					500054	
 2428851225	m5_new		Shopping_ads,Display_ads	ne_v_nayavnosti		500054	
-2428853373	c250					500054	
+2428853373	c200					500054	
 2428854838	c250					500054	
 2428855854	c250					500054	
-2428860182	c200					500054	
+2428860182	c150					500054	
 2428925941	c200					500054	
 2428926951	c200					500054	
 2428928585	c200					500054	
@@ -2016,7 +2016,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2430364142	c010		Shopping_ads	ne_v_rynku		1205	
 2430376863	c060					1832	
 2430377442	c060					1832	
-2430381324	c150					1832	
+2430381324	c120					1832	
 2430404064	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2430405895	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2430436356	c010					1832	
@@ -2114,10 +2114,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2431814911	c040					1167	
 2431818820	c030					1167	
 2431821638	c030					1167	
-2432564493	m3_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		1167	
+2432564493	m3_new		Shopping_ads,Display_ads	ne_v_nayavnosti		1167	
 2432565663	c030					1167	
 2432584341	c020					1167	
-2432603411	c040					1167	
+2432603411	c030					1167	
 2432660983	c030					3944	
 2432662391	c030					3944	
 2432668413	c010		Shopping_ads	ne_v_rynku		1167	
@@ -2125,11 +2125,11 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2432680820	c010					2835	
 2432683781	c020					2835	
 2432684453	c030					2835	
-2432685584	c040					2835	
+2432685584	c030					2835	
 2432686626	c010					2835	
 2432687044	c010		Shopping_ads	ne_v_rynku		2835	
 2432687693	c030					2835	
-2432689141	c030					2835	
+2432689141	c020					2835	
 2432696869	dup:Гарбуз		Shopping_ads	ne_v_rynku		2835	
 2432704219	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		2835	
 2432704809	c010		Shopping_ads	ne_v_rynku		2835	
@@ -2165,7 +2165,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2433552673	dup:Гарбуз		Shopping_ads	ne_v_rynku		2181	
 2433554986	dup:Гарбуз						
 2433565662	c010		Shopping_ads	ne_v_rynku		1167	
-2433572616	c020					1167	
+2433572616	c010					1167	
 2433575883	dup:Гарбуз					1167	
 2433584810	c020					1167	
 2433586927	c020					1167	
@@ -2204,7 +2204,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2433990539	c010		Shopping_ads	ne_v_rynku		1632	
 2434023234	c010		Shopping_ads	ne_v_rynku		1632	
 2434030349	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1632	
-2434039875	c020		Shopping_ads	ne_v_rynku		1632	
+2434039875	c010		Shopping_ads	ne_v_rynku		1632	
 2434053055	c010		Shopping_ads	ne_v_rynku		1632	
 2434076391	c030					1632	
 2434079656	c040					1632	
@@ -2250,7 +2250,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2435049628	dup:Гарбуз					2047	
 2435049759	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2047	
 2435050486	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		2047	
-2435051891	c060					2047	
+2435051891	c050					2047	
 2435052391	dup:Гарбуз					2047	
 2435052852	dup:Гарбуз					2047	
 2435053281	c060					2047	
@@ -2261,7 +2261,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2435065786	dup:Гарбуз					2047	
 2435069000	dup:Гарбуз					2047	
 2435072968	dup:Гарбуз					2047	
-2435082352	c080					2047	
+2435082352	c060					2047	
 2435084813	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2047	
 2435096270	c020					1203	
 2435109015	c020					1203	
@@ -2827,7 +2827,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2452003823	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
 2452005570	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 2452007122	dup:Гарбуз					2802	
-2452019134	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
+2452019134	dup:Гарбуз					2802	
 2452023801	dup:Гарбуз					2802	
 2452026475	dup:Гарбуз					2802	
 2452034932	c010						
@@ -2852,7 +2852,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2452477572	dup:Гарбуз					2802	
 2452479913	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
 2452481934	dup:Гарбуз					2802	
-2452490809	c030			season_off			
+2452490809	c020			season_off			
 2452543753	c010						
 2452545788	c010		Shopping_ads	ne_v_rynku			
 2452546981	dup:Гарбуз					2802	
@@ -2965,8 +2965,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2455856320	c010		Shopping_ads	ne_v_rynku		2802	
 2455857518	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
 2455857742	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
-2456204119	c020			season_off		689	
-2456231442	c020			season_off		2313	
+2456204119	c010			season_off		689	
+2456231442	c010			season_off		2313	
 2456282441	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
 2456425803	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 2456426700	c010					2802	
@@ -2978,7 +2978,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2458638256	c010						
 2458639598	c010						
 2458640974	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
-2458644345	c020						
+2458644345	c010						
 2458770066	c010						
 2458780536	dup:Гарбуз					2802	
 2458811450	c010					2802	
@@ -3190,7 +3190,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2465153093	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 2465153706	c010		Shopping_ads	ne_v_rynku		2802	
 2465158086	c010					2802	
-2465160252	c010		Shopping_ads	ne_v_rynku		2802	
+2465160252	c010					2802	
 2465171076	c010		Shopping_ads	ne_v_rynku		2802	
 2465173978	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 2465181358	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
@@ -3409,7 +3409,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2472542316	dup:Гарбуз					4988	
 2472545988	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4988	
 2472549577	c020					4988	
-2472553559	dup:Гарбуз					4988	
+2472553559	c010					4988	
 2472555288	dup:Гарбуз					4988	
 2472559028	dup:Гарбуз					4988	
 2472652644	c010					5136	
@@ -3432,13 +3432,13 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2474010344	dup:Гарбуз					4073	
 2474012571	c030					1206	
 2474465262	dup:Едім		Shopping_ads,Display_ads				
-2474474605	dup:Гарбуз					2212	
-2474477384	dup:Гарбуз					2212	
-2474478058	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
+2474474605	c050					2212	
+2474477384	c080					2212	
+2474478058	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		2212	
 2474486420	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1774	
 2474490153	dup:Гарбуз					1774	
 2474492377	c030					1774	
-2474498359	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		1774	
+2474498359	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1774	
 2474502489	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		1774	
 2474544334	c030					1774	
 2474545702	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1774	
@@ -3456,7 +3456,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2474679846	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2208	
 2474686719	dup:Гарбуз					1167	
 2474698147	c040					1167	
-2474727845	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		4073	
+2474727845	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4073	
 2474729608	dup:Гарбуз					4073	
 2474733815	dup:Гарбуз					1206	
 2474736047	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
@@ -3472,7 +3472,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2475581324	dup:Гарбуз						
 2475585478	c020					1832	
 2475588724	dup:Гарбуз						
-2475590548	c040					1832	
+2475590548	c030					1832	
 2475593613	dup:Гарбуз						
 2475599938	dup:Гарбуз						
 2475656675	c010					1540	
@@ -3492,14 +3492,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2476033645	dup:Гарбуз					2047	
 2476141463	c010					2181	
 2476162966	c040					2181	
-2476175529	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		2181	
+2476175529	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2181	
 2476184027	c020					2181	
-2476792033	dup:Гарбуз					499860	
+2476792033	c010					499860	
 2476915116	c010					499860	
-2476917517	dup:Гарбуз					499860	
+2476917517	c010					499860	
 2476918513	c010					499860	
-2476919392	dup:Гарбуз					499860	
-2476920401	dup:Гарбуз					499860	
+2476919392	c010					499860	
+2476920401	c010					499860	
 2477040434	c010					1540	
 2477044660	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		1540	
 2477124927	c010					1540	
@@ -3507,7 +3507,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2477146633	c010					1225	
 2477211635	c010					1225	
 2477211998	c010					1225	
-2477213115	dup:Гарбуз					1225	
+2477213115	c010					1225	
 2477213823	c010					1225	
 2477230505	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2477230808	dup:Гарбуз						
@@ -3533,7 +3533,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2479313467	dup:Гарбуз					1202	
 2479319853	dup:Гарбуз					1202	
 2479322508	dup:Гарбуз					1202	
-2479323938	c020					1202	
+2479323938	dup:Едім		Shopping_ads,Display_ads			1202	
 2479325593	dup:Гарбуз					1202	
 2479328379	c020						
 2479330032	c020						
@@ -3568,14 +3568,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2480280855	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2796	
 2480283467	dup:Гарбуз					2796	
 2480376750	m5_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2796	
-2480385586	dup:Гарбуз					3240	
+2480385586	c010					3240	
 2480389443	c010					3240	
 2480390721	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		3240	
 2480392828	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		3240	
 2480393422	c010					3240	
 2480394264	c010					3240	
 2480395287	c010					3240	
-2480401463	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		3240	
+2480401463	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		3240	
 2480419691	c030					2212	
 2480430631	c020					2212	
 2480432597	c020					2212	
@@ -3631,12 +3631,12 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2483186335	dup:Гарбуз		Shopping_ads	ne_v_rynku		1202	
 2483190538	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1202	
 2483193131	c010		Shopping_ads	ne_v_rynku		1202	
-2483258963	c040			season_off			
+2483258963	c030			season_off			
 2483298072	dup:Гарбуз					1202	
 2483353922	dup:Гарбуз					1202	
 2483379624	dup:Гарбуз					1202	
 2483592244	c020					1202	
-2483597333	c030					1202	
+2483597333	c020					1202	
 2483606562	c020						
 2483612856	dup:Гарбуз					1202	
 2483652181	c010					1832	
@@ -3659,9 +3659,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2486142182	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1305	
 2489203255	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 2489512755	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
-2489545408	c020					2802	
-2489545889	c020					2802	
-2489546663	c060			cina_vid_4000		2802	
+2489545408	c010					2802	
+2489545889	c010					2802	
+2489546663	c040			cina_vid_4000		2802	
 2490581373	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 2491001410	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 2491056563	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
@@ -3683,7 +3683,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2511798202	dup:Гарбуз					1794	
 2511883863	c010					689	
 2529385480	dup:Гарбуз					1794	
-2529398296	c020					689	
+2529398296	c010					689	
 2537800811	c080					630	
 2537804920	c100					630	
 2545028814	c010			season_off		3103	
@@ -3708,7 +3708,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2572763350	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2572765739	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2572777181	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
-2572808665	dup:Гарбуз	ads_zero		season_off	min	2869	
+2572808665	dup:Гарбуз			season_off		2869	
 2572819635	c010		Shopping_ads	season_off		2869	
 2572825401	c010			season_off		2869	
 2572835586	c010			season_off		2869	
@@ -3719,14 +3719,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2573127661	dup:Гарбуз			season_off		2869	
 2573744093	dup:Гарбуз			season_off		3103	
 2573755020	dup:Гарбуз		Shopping_ads	season_off		113	
-2573844741	dup:Гарбуз			season_off		2869	
-2573847537	dup:Гарбуз		Shopping_ads	season_off		2869	
-2573874528	dup:Гарбуз		Shopping_ads	season_off		2869	
-2573877541	dup:Гарбуз			season_off		2869	
-2573880167	dup:Гарбуз		Shopping_ads	season_off		2869	
+2573844741	c010			season_off		2869	
+2573847537	c010		Shopping_ads	season_off		2869	
+2573874528	c010		Shopping_ads	season_off		2869	
+2573877541	c010			season_off		2869	
+2573880167	c010		Shopping_ads	season_off		2869	
 2573883713	dup:Гарбуз		Shopping_ads	season_off		2869	
-2573886672	dup:Гарбуз		Shopping_ads	season_off		2869	
-2573888474	dup:Гарбуз			season_off		2869	
+2573886672	c010		Shopping_ads	season_off		2869	
+2573888474	c020			season_off		2869	
 2573900820	dup:Гарбуз		Shopping_ads	season_off		2869	
 2573931580	dup:Гарбуз			season_off		2869	
 2574011935	dup:Гарбуз		Shopping_ads	season_off		3103	
@@ -3736,15 +3736,15 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2574067152	dup:Гарбуз					728	
 2574074365	dup:Гарбуз		Shopping_ads	season_off		2869	
 2574086647	dup:Гарбуз		Shopping_ads	season_off		3103	
-2574098904	dup:Гарбуз		Shopping_ads	season_off		2869	
+2574098904	c010		Shopping_ads	season_off		2869	
 2574126184	dup:Гарбуз			season_off		3103	
 2574128520	dup:Гарбуз			season_off		2869	
 2574130032	dup:Гарбуз		Shopping_ads	season_off		2869	
 2574130342	dup:Гарбуз		Shopping_ads	season_off		2869	
 2574131433	dup:Гарбуз		Shopping_ads	season_off		2869	
 2574870469	dup:Гарбуз			season_off		2869	
-2574906509	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
-2574914863	dup:Гарбуз	ads_zero			min	728	
+2574906509	c010		Shopping_ads	ne_v_rynku		728	
+2574914863	c010	ads_zero			min	728	
 2574997331	dup:Гарбуз		Shopping_ads	season_off		113	
 2575014148	dup:Гарбуз		Shopping_ads	season_off		113	
 2575018802	dup:Гарбуз		Shopping_ads	season_off		113	
@@ -3770,8 +3770,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2575379616	dup:Гарбуз		Shopping_ads	season_off		113	
 2575403647	dup:Гарбуз		Shopping_ads	season_off		113	
 2575997604	dup:Гарбуз		Shopping_ads	season_off		113	
-2575999987	dup:Гарбуз		Shopping_ads	season_off		113	
-2576000647	dup:Гарбуз			season_off		113	
+2575999987	c010		Shopping_ads	season_off		113	
+2576000647	c020			season_off		113	
 2576002600	dup:Гарбуз		Shopping_ads	season_off		113	
 2576049995	dup:Гарбуз		Shopping_ads	season_off		113	
 2576065817	dup:Гарбуз		Shopping_ads	season_off		113	
@@ -3783,111 +3783,111 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2576134407	dup:Гарбуз		Shopping_ads	season_off		113	
 2576138078	dup:Гарбуз		Shopping_ads	season_off		113	
 2576224653	dup:Гарбуз			season_off		113	
-2576240956	dup:Гарбуз		Shopping_ads	season_off		113	
-2576244561	dup:Гарбуз			season_off		113	
+2576240956	c010		Shopping_ads	season_off		113	
+2576244561	c010			season_off		113	
 2576246490	dup:Гарбуз		Shopping_ads	season_off		113	
 2576265859	dup:Гарбуз		Shopping_ads	season_off		113	
 2576270767	dup:Гарбуз		Shopping_ads	season_off		113	
 2576289712	dup:Гарбуз		Shopping_ads	season_off		728	
-2576520430	dup:Гарбуз		Shopping_ads	season_off		3103	
-2576528180	dup:Гарбуз		Shopping_ads	season_off		3103	
-2576533026	dup:Гарбуз			season_off		3103	
-2576533889	dup:Гарбуз			season_off		3103	
+2576520430	c010		Shopping_ads	season_off		3103	
+2576528180	c010		Shopping_ads	season_off		3103	
+2576533026	c010			season_off		3103	
+2576533889	c010			season_off		3103	
 2576536564	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
-2576540684	dup:Гарбуз		Shopping_ads	season_off		2869	
-2576542527	dup:Гарбуз					728	
+2576540684	c010		Shopping_ads	season_off		2869	
+2576542527	c010					728	
 2576549417	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		728	
-2576597256	dup:Гарбуз			season_off		3103	
-2576604982	dup:Гарбуз			season_off		3103	
+2576597256	c010			season_off		3103	
+2576604982	c010			season_off		3103	
 2576606952	dup:Гарбуз			season_off		3103	
-2576611907	dup:Гарбуз		Shopping_ads	season_off		2869	
+2576611907	c010		Shopping_ads	season_off		2869	
 2576616887	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2576645492	dup:Гарбуз			season_off		3103	
 2576649573	dup:Гарбуз					728	
 2576669489	dup:Гарбуз		Shopping_ads	ne_v_rynku		2869	
 2576672887	dup:Гарбуз					728	
-2577150189	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
-2577168273	dup:Гарбуз					728	
-2577169942	dup:Гарбуз			season_off		2869	
-2577178239	dup:Гарбуз		Shopping_ads	season_off		2869	
+2577150189	c010		Shopping_ads	ne_v_rynku		728	
+2577168273	c010					728	
+2577169942	c010			season_off		2869	
+2577178239	c010		Shopping_ads	season_off		2869	
 2577189401	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
-2577195282	c800	prybutok				728	
+2577195282	c1000	prybutok				728	
 2577202060	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
-2577282984	dup:Гарбуз			season_off		2869	
-2577285448	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577286072	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577287266	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577287521	dup:Гарбуз			season_off		2869	
-2577289556	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577292366	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577293242	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577335265	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577339011	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577340440	dup:Гарбуз		Shopping_ads	season_off		2869	
+2577282984	c010			season_off		2869	
+2577285448	c010		Shopping_ads	season_off		2869	
+2577286072	c010		Shopping_ads	season_off		2869	
+2577287266	c010		Shopping_ads	season_off		2869	
+2577287521	c010			season_off		2869	
+2577289556	c010		Shopping_ads	season_off		2869	
+2577292366	c010		Shopping_ads	season_off		2869	
+2577293242	c010		Shopping_ads	season_off		2869	
+2577335265	c010		Shopping_ads	season_off		2869	
+2577339011	c010		Shopping_ads	season_off		2869	
+2577340440	c010		Shopping_ads	season_off		2869	
 2577343273	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577374213	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577378840	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577380168	dup:Гарбуз			season_off		2869	
-2577380773	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577385546	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577386298	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577407951	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577411943	dup:Гарбуз			season_off		2869	
-2577414929	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577419173	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577419433	dup:Гарбуз		Shopping_ads	season_off		2869	
-2577484160	dup:Гарбуз					728	
-2577490890	dup:Гарбуз					728	
-2577494634	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
-2577505276	dup:Гарбуз					728	
+2577374213	c010		Shopping_ads	season_off		2869	
+2577378840	c010		Shopping_ads	season_off		2869	
+2577380168	c010			season_off		2869	
+2577380773	c010		Shopping_ads	season_off		2869	
+2577385546	c010		Shopping_ads	season_off		2869	
+2577386298	c010		Shopping_ads	season_off		2869	
+2577407951	c010		Shopping_ads	season_off		2869	
+2577411943	c010			season_off		2869	
+2577414929	c010		Shopping_ads	season_off		2869	
+2577419173	c010		Shopping_ads	season_off		2869	
+2577419433	c010		Shopping_ads	season_off		2869	
+2577484160	c010					728	
+2577490890	c010					728	
+2577494634	c010		Shopping_ads	ne_v_rynku		728	
+2577505276	c010					728	
 2577506452	dup:Гарбуз					728	
-2578065907	dup:Гарбуз			season_off		2869	
+2578065907	c010			season_off		2869	
 2578075105	dup:Гарбуз		Shopping_ads	season_off		2869	
-2578077124	dup:Гарбуз		Shopping_ads	season_off		2869	
-2578080240	dup:Гарбуз			season_off		2869	
-2578081578	dup:Гарбуз			season_off		2869	
+2578077124	c010		Shopping_ads	season_off		2869	
+2578080240	c010			season_off		2869	
+2578081578	c010			season_off		2869	
 2578084019	dup:Гарбуз		Shopping_ads	season_off		2869	
-2578172434	dup:Гарбуз			season_off		2869	
-2578177928	dup:Гарбуз			season_off		2869	
+2578172434	c010			season_off		2869	
+2578177928	c010			season_off		2869	
 2578183171	c010			season_off		2869	
-2578204569	dup:Гарбуз		Shopping_ads	season_off		2869	
-2578420055	dup:Гарбуз			season_off		2869	
+2578204569	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
+2578420055	c010			season_off		2869	
 2578424634	c010			season_off			
 2578434233	dup:Гарбуз		Shopping_ads	season_off		113	
 2578441518	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
-2578451799	dup:Гарбуз		Shopping_ads	season_off		2869	
+2578451799	c010		Shopping_ads	season_off		2869	
 2579237078	dup:Гарбуз		Shopping_ads	ne_v_rynku		113	
 2579241731	dup:Гарбуз		Shopping_ads	season_off		2869	
-2579245835	dup:Гарбуз			season_off		2869	
-2579253054	dup:Гарбуз			season_off		2869	
-2579257504	dup:Гарбуз			season_off		2869	
-2579258916	dup:Гарбуз		Shopping_ads	season_off		2869	
-2579261968	dup:Гарбуз		Shopping_ads	season_off		113	
-2579279072	dup:Гарбуз		Shopping_ads	season_off		2869	
-2579407414	dup:Гарбуз		Shopping_ads	season_off		2869	
-2579421718	dup:Гарбуз			season_off		2869	
+2579245835	c010			season_off		2869	
+2579253054	c010			season_off		2869	
+2579257504	c010			season_off		2869	
+2579258916	c010		Shopping_ads	season_off		2869	
+2579261968	c010		Shopping_ads	season_off		113	
+2579279072	c010		Shopping_ads	season_off		2869	
+2579407414	c010		Shopping_ads	season_off		2869	
+2579421718	c010			season_off		2869	
 2579429003	c010		Shopping_ads	season_off		2869	
-2579438651	dup:Гарбуз			season_off		2869	
-2579440035	dup:Гарбуз			season_off		2869	
-2579445800	dup:Гарбуз		Shopping_ads	season_off		2869	
-2579449446	dup:Гарбуз			season_off		2869	
+2579438651	c010			season_off		2869	
+2579440035	c010			season_off		2869	
+2579445800	c010		Shopping_ads	season_off		2869	
+2579449446	c010			season_off		2869	
 2579451282	dup:Гарбуз		Shopping_ads	season_off		2869	
 2579464304	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
 2579470345	dup:Гарбуз					728	
 2579488470	dup:Гарбуз					728	
-2579497025	dup:Гарбуз		Shopping_ads	season_off		3103	
-2579504366	dup:Гарбуз			season_off		3103	
+2579497025	c010		Shopping_ads	season_off		3103	
+2579504366	c010			season_off		3103	
 2579647264	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2579653353	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
-2579654676	dup:Гарбуз			season_off		2869	
+2579654676	c010			season_off		2869	
 2580476021	dup:Гарбуз		Shopping_ads	season_off		2869	
 2580493489	dup:Гарбуз		Shopping_ads	season_off		2869	
 2580526969	c010					728	
 2580532267	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2580535625	c010			season_off		2869	
-2580539485	dup:Гарбуз		Shopping_ads	season_off		2869	
-2580542488	dup:Гарбуз		Shopping_ads	season_off		2869	
-2580545625	dup:Гарбуз		Shopping_ads	season_off		2869	
+2580539485	c010		Shopping_ads	season_off		2869	
+2580542488	c010		Shopping_ads	season_off		2869	
+2580545625	c010		Shopping_ads	season_off		2869	
 2580548723	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2580549702	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2580553326	dup:Гарбуз		Shopping_ads	ne_v_rynku		2869	
@@ -3902,21 +3902,21 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2581724211	dup:Гарбуз			season_off		3103	
 2581733621	dup:Гарбуз			season_off		2869	
 2581737385	dup:Гарбуз			season_off		2869	
-2581760941	c030			season_off		2869	
+2581760941	c020			season_off		2869	
 2583143574	dup:Гарбуз			season_off		2869	
 2583164897	dup:Гарбуз			season_off		3103	
 2583182838	dup:Гарбуз			season_off		3103	
 2583244624	dup:Гарбуз			season_off		3103	
-2584447901	dup:Гарбуз			season_off		3103	
-2584450726	dup:Гарбуз			season_off		3103	
+2584447901	c010			season_off		3103	
+2584450726	c010			season_off		3103	
 2584464574	dup:Гарбуз			season_off		2869	
 2584469091	dup:Гарбуз			season_off		2869	
 2584491723	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		728	
 2584594546	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		728	
-2584626654	dup:Гарбуз					728	
-2584632045	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
+2584626654	c150					728	
+2584632045	c100		Shopping_ads	ne_v_rynku		728	
 2584633017	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		728	
-2584633351	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
+2584633351	c200		Shopping_ads	ne_v_rynku		728	
 2584635018	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
 2584638976	dup:Гарбуз		Shopping_ads	season_off		2869	
 2587134777	dup:Гарбуз					728	
@@ -3927,19 +3927,19 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2587146492	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
 2587159519	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
 2587319261	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
-2587320781	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
+2587320781	c100		Shopping_ads	ne_v_rynku		728	
 2587322541	c100		Shopping_ads	ne_v_rynku		728	
 2587403915	dup:Гарбуз		Shopping_ads	ne_v_rynku		2869	
-2587406820	c050		Shopping_ads	ne_v_rynku			
+2587406820	c060		Shopping_ads	ne_v_rynku			
 2587409234	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2587409331	m0_norm	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti			
 2587410485	c060		Shopping_ads	ne_v_rynku		2869	
-2587412494	dup:Гарбуз		Shopping_ads	ne_v_rynku		2869	
+2587412494	c040		Shopping_ads	ne_v_rynku		2869	
 2587415637	dup:Гарбуз	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti		2869	
 2587424089	c010		Shopping_ads	season_off		2869	
 2587429415	c010			season_off		2869	
-2587841960	dup:Гарбуз		Shopping_ads	ne_v_rynku		728	
-2587846083	dup:Гарбуз					728	
+2587841960	c060		Shopping_ads	ne_v_rynku		728	
+2587846083	c150					728	
 2588983035	c010		Shopping_ads	ne_v_rynku		1774	
 2589002150	dup:Гарбуз					500054	
 2589187244	c040		Shopping_ads	ne_v_rynku		7112	
@@ -3954,10 +3954,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2594348734	c030					1171	
 2594356364	c030					1171	
 2594359643	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		1171	
-2594362541	c030					1171	
+2594362541	c020					1171	
 2594364724	c030					1171	
 2594371989	c030					1171	
-2594373174	c030					1171	
+2594373174	c020					1171	
 2594386966	c020					2212	
 2594501888	c010					3173	
 2594504355	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		3173	
@@ -3988,7 +3988,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2595207875	m5_new		Shopping_ads,Display_ads	ne_v_nayavnosti		6437	
 2595208908	m4_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		6437	
 2595209385	c020					6437	
-2595210147	c030					6437	
+2595210147	c020					6437	
 2595212058	c020					6437	
 2595216817	c020					6437	
 2595218306	c020					6437	
@@ -4021,7 +4021,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2598075661	c010		Shopping_ads	ne_v_rynku		7170	
 2598079651	dup:Гарбуз					7170	
 2598123545	dup:Гарбуз			season_off		3173	
-2598136348	c100						
+2598136348	c080						
 2598191374	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		694	
 2598357445	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		2878	
 2598359732	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2878	
@@ -4113,7 +4113,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2603978997	c030					2181	
 2604007976	dup:Гарбуз					1202	
 2604018467	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1193	
-2604029388	c040					6557	
+2604029388	c030					6557	
 2604053959	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1202	
 2604074998	c020					2181	
 2604078756	c020					2181	
@@ -4133,9 +4133,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2605236444	c020					1300	
 2605238212	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2605239852	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		7020	
-2605245438	c050					1300	
+2605245438	c040					1300	
 2605247717	c030					1300	
-2605248005	c040					1300	
+2605248005	c030					1300	
 2605254213	c010					1206	
 2605256843	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		7062	
 2605260131	c020					7064	
@@ -4143,7 +4143,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2605265684	c010					1832	
 2605457880	c100					2047	
 2605465097	c080					2047	
-2605469639	c040					1203	
+2605469639	c030					1203	
 2605475595	c010					2212	
 2605477908	c010					2212	
 2605482025	c010					2212	
@@ -4154,11 +4154,11 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2608823706	c060					1361	
 2608872010	c060					1361	
 2608919799	c120					1361	
-2608921145	c080					1361	
-2608924487	c080					1361	
-2608929276	c080					1361	
-2608934532	c080					1361	
-2608934876	c080					1361	
+2608921145	c060					1361	
+2608924487	c060					1361	
+2608929276	c060					1361	
+2608934532	c060					1361	
+2608934876	c060					1361	
 2608975939	c060					1361	
 2608978794	c060					1361	
 2608992514	c060					1361	
@@ -4178,7 +4178,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2609082896	c060					1361	
 2609083726	c060					1361	
 2609084423	dup:Гарбуз					7330	
-2609085228	c080					1361	
+2609085228	c060					1361	
 2610796288	c080					503742	
 2610875221	c100					503742	
 2610881564	c080					503742	
@@ -4195,7 +4195,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2612317126	c060					503742	
 2612376728	c080					503742	
 2612380151	m0_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		503742	
-2613882900	c100					2878	
+2613882900	c080					2878	
 2614114892	c080					1974	
 2614116567	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		1974	
 2614131905	c050					1974	
@@ -4218,20 +4218,20 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2618187665	c060					503730	
 2618189058	c060					503730	
 2618190197	m4_new		Shopping_ads,Display_ads	ne_v_nayavnosti		503730	
-2618253520	c060					503730	
+2618253520	c050					503730	
 2618260601	c050					503730	
 2618264432	c060					503730	
 2618268200	c060					503730	
 2618270507	c060					503730	
 2618314599	c050					503730	
-2618413800	c060					503730	
+2618413800	c050					503730	
 2618416920	c050					503730	
 2618419505	c050					503730	
 2618421307	c050					503730	
 2618421871	c050					503730	
 2618912063	c060					503730	
 2618915098	c060					503730	
-2618916873	c100					503730	
+2618916873	c080					503730	
 2618917382	m5_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		503730	
 2618923838	c050					503730	
 2618928592	c050					503730	
@@ -4254,12 +4254,12 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2620208870	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1974	
 2620209624	dup:Гарбуз					503730	
 2620210021	c040					503730	
-2620211212	c040					503730	
-2620668069	c060	stop			min	1974	
+2620211212	c030					503730	
+2620668069	c050	stop			min	1974	
 2620668500	c050					1974	
 2620668624	c060					1974	
-2620668708	c060					1974	
-2620668789	c060					1974	
+2620668708	c050					1974	
+2620668789	c050					1974	
 2620689500	c060					503730	
 2621800872	dup:Гарбуз					503730	
 2621801664	dup:Гарбуз					503730	
@@ -4272,7 +4272,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2622046158	c050					503730	
 2622048767	c050					503730	
 2623435849	c050					503730	
-2623441760	c060					503730	
+2623441760	c050					503730	
 2623443454	m4_new		Shopping_ads,Display_ads	ne_v_nayavnosti		503730	
 2623452451	c060					4698	
 2623455039	c060					4698	
@@ -4281,7 +4281,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2623717637	c030					4698	
 2623718910	m5_new		Shopping_ads,Display_ads	ne_v_nayavnosti		4698	
 2623719536	c040					503730	
-2623721440	c040					4698	
+2623721440	c030					4698	
 2623726652	c040					4698	
 2623728964	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		4698	
 2623729488	c030					4698	
@@ -4303,7 +4303,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2625385213	c060					503730	
 2625386277	m4_new		Shopping_ads,Display_ads	ne_v_nayavnosti		503730	
 2625387647	m4_new		Shopping_ads,Display_ads	ne_v_nayavnosti		503730	
-2625388716	c080					503730	
+2625388716	c060					503730	
 2625389438	c060					503730	
 2625401408	c060					503730	
 2625402497	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		503730	
@@ -4337,7 +4337,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2626247946	c060					6343	
 2626250770	c060					6343	
 2626261936	c080					6343	
-2626263271	c060					6343	
+2626263271	c050					6343	
 2626264218	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		6343	
 2626310123	c060					6343	
 2626313454	c060					6343	
@@ -4380,7 +4380,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2627674376	c030					503730	
 2627676248	dup:Гарбуз					4698	
 2627677028	c030					503730	
-2627690276	c050					1974	
+2627690276	c040					1974	
 2628250078	c040					1974	
 2628254283	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		1974	
 2628257325	dup:Гарбуз					1974	
@@ -4452,9 +4452,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2634598910	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		6343	
 2634690490	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		6343	
 2634692585	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		6343	
-2634693526	c080					6343	
-2634694080	c080					6343	
-2634695851	c080					6343	
+2634693526	c060					6343	
+2634694080	c060					6343	
+2634695851	c060					6343	
 2634697323	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		6343	
 2634698264	c060					6343	
 2634698350	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		6343	
@@ -4517,7 +4517,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2643712378	dup:Гарбуз					499981	
 2643712702	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		499981	
 2643713999	dup:Гарбуз					499981	
-2643714858	c040					499981	
+2643714858	c030					499981	
 2643716215	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		499981	
 2643727608	c060					499981	
 2643728093	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		499981	
@@ -4573,14 +4573,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2644944550	c030					4700	
 2644945693	dup:Гарбуз					6343	
 2644947095	dup:Гарбуз					6343	
-2644948574	c040					4700	
+2644948574	c030					4700	
 2646962260	c030					4700	
 2646968195	dup:Гарбуз					6343	
 2646972926	dup:Гарбуз					6343	
 2646977279	dup:Гарбуз					6343	
 2646978699	dup:Гарбуз					6343	
 2647028832	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		6343	
-2647033954	c040					6343	
+2647033954	c030					6343	
 2647036097	dup:Гарбуз					6343	
 2647041711	m4_new		Shopping_ads,Display_ads	ne_v_nayavnosti		6343	
 2647043276	dup:Гарбуз					6343	
@@ -4628,9 +4628,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2651841761	dup:Гарбуз					500054	
 2651848423	dup:Едім		Shopping_ads,Display_ads	ne_v_nayavnosti		500054	
 2651868125	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		5707	
-2651873825	c040					500054	
+2651873825	c030					500054	
 2651874795	c030					500054	
-2651880973	c040					500054	
+2651880973	c030					500054	
 2651882293	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		5707	
 2651883611	c040					500054	
 2652035639	dup:Гарбуз					500054	
@@ -4660,7 +4660,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2674092732	dup:Гарбуз			season_off		113	
 2674093515	dup:Гарбуз			season_off		113	
 2674097443	c010			season_off		113	
-2674097947	c020			season_off		113	
+2674097947	c010			season_off		113	
 2680041384	dup:Гарбуз			season_off		113	
 2689445109	dup:Гарбуз					499981	
 2693950091	c030					2212	
@@ -4687,7 +4687,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2817234017	dup:Гарбуз					3173	
 2817234239	dup:Гарбуз					3173	
 2817235013	dup:Гарбуз					3173	
-2817236727	c200	prybutok					
+2817236727	c010	prybutok					
 2817238083	dup:Гарбуз					3173	
 2817239247	dup:Гарбуз		Shopping_ads	ne_v_rynku		3173	
 2817240368	dup:Гарбуз					3173	
@@ -4705,7 +4705,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2893924879	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		3173	
 2893925508	dup:Гарбуз					3173	
 2893929435	c010						
-2893936864	c250	prybutok					
+2893936864	c300	prybutok					
 2893967641	c010						
 2893973465	c010		Shopping_ads	ne_v_rynku			
 2893977639	c010						
@@ -4719,7 +4719,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2899621005	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		3173	
 2899621083	dup:Гарбуз					3173	
 2899621383	dup:Гарбуз					3173	
-2899884694	dup:Гарбуз					3173	
+2899884694	dup:Гарбуз	ads_zero			min	3173	
 2901567130	dup:Гарбуз					3173	
 2902157973	c010						
 2902160080	c010						
@@ -4744,12 +4744,12 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2922145118	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		638	
 2922146298	m0_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		3382	
 2922150706	m0_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		3382	
-2922166091	c120			season_off		3382	
-2922167292	c120			season_off		3382	
-2922168845	c120			season_off		3382	
+2922166091	c050			season_off		3382	
+2922167292	c050			season_off		3382	
+2922168845	c050			season_off		3382	
 2922170730	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		638	
-2922172325	c150			season_off		3382	
-2922174036	c650	prybutok				3382	
+2922172325	c060			season_off		3382	
+2922174036	c020	prybutok	Shopping_ads	season_off		3382	
 2922176325	m0_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		3382	
 2925221186	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2925223033	c650	prybutok					
@@ -4763,12 +4763,12 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2930587185	c010			season_off			
 2930588293	c010			season_off			
 2930644750	dup:Гарбуз					728	
-2930648357	c060			cina_vid_4000			
+2930648357	c050			cina_vid_4000			
 2930948810	dup:Гарбуз					1794	
 2930958959	dup:Гарбуз					1794	
 2932832669	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 2932835555	m0_norm	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti		630	
-2934003489	c080		Shopping_ads	ne_v_rynku		2713	
+2934003489	c2000		Shopping_ads	ne_v_rynku		2713	
 2934005708	c1500		Shopping_ads	ne_v_rynku		2713	
 2934006144	c150					2713	
 2934006621	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2713	
@@ -4788,21 +4788,21 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2934607378	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 2934608496	m0_norm	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti			
 2934609511	dup:Гарбуз					630	
-2934717331	c080			season_off			
+2934717331	c030			season_off			
 2934721202	m0_norm		Shopping_ads,Display_ads	ne_v_nayavnosti			
-2934723344	c100			season_off			
+2934723344	c040			season_off			
 2934740150	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3382	
-2934744640	c120			season_off		3382	
+2934744640	c040			season_off		3382	
 2934745981	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2934762343	c120						
 2934803364	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2934807181	dup:Гарбуз	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 2934815909	dup:Гарбуз					630	
-2934833859	c030						
+2934833859	c020						
 2934834060	c030						
 2934844286	c030						
 2934849058	c040						
-2934904421	c050						
+2934904421	c050	ads_zero			min		
 2934904551	dup:Гарбуз	ads_zero			min	630	
 2934904621	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 2934904697	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
@@ -4820,7 +4820,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2938061942	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 2938066568	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 2938139752	c100					672	
-2938151042	c120					672	
+2938151042	c100					672	
 2938192606	c080	ads_zero			min		
 2939659709	c100					4424	
 2939745805	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
@@ -4828,7 +4828,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2957571079	m0_norm	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti			
 2957571298	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2957573137	c200						
-2957575561	c250						
+2957575561	c200						
 2957587237	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 2957663864	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 2957671449	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
@@ -4850,18 +4850,18 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2960501820	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2960505858	c060						
 2960507725	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
-2960604695	c060					585	
+2960604695	c050					585	
 2960727161	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
-2960739348	c040						
+2960739348	c030						
 2960776579	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 2962880634	dup:Гарбуз					630	
 2964216915	dup:Гарбуз		Shopping_ads	season_off		113	
 2964891189	c200						
-2964912509	c120						
+2964912509	c100						
 2973029849	c100						
 2973808627	c200						
 2973810507	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
-2974718157	m0_norm		Shopping_ads,Display_ads	ne_v_nayavnosti			
+2974718157	m0_norm	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti			
 2974726213	c150						
 2977666880	m0_norm	prybutok	Shopping_ads,Display_ads	ne_v_nayavnosti			
 2977676058	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
@@ -4897,7 +4897,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2995280947	dup:Гарбуз					4424	
 2995281698	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
 2995284273	dup:Гарбуз					4424	
-2996557536	c250					2802	
+2996557536	c200					2802	
 2996727690	dup:Гарбуз					672	
 2996735740	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		672	
 2996758961	dup:Гарбуз					672	
@@ -4909,7 +4909,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3025175948	c060	ads_zero			min	672	
 3025684990	dup:Гарбуз					4424	
 3026154105	c030		Shopping_ads	ne_v_rynku			
-3026156438	c040		Shopping_ads	ne_v_rynku			
+3026156438	c030		Shopping_ads	ne_v_rynku			
 3026325447	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3026331608	dup:Гарбуз					4424	
 3026365876	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
@@ -4923,14 +4923,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3027353078	dup:Гарбуз					672	
 3027353527	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
 3027353665	c020		Shopping_ads	ne_v_rynku			
-3027356549	c250	prybutok				672	
+3027356549	c300	prybutok				672	
 3027358767	c030		Shopping_ads	ne_v_rynku			
 3027359722	c030		Shopping_ads	ne_v_rynku			
 3027360931	c060						
 3027362946	c030		Shopping_ads	ne_v_rynku			
 3027363806	c030		Shopping_ads	ne_v_rynku		640	
 3027364010	c040		Shopping_ads	ne_v_rynku		640	
-3027364364	c030		Shopping_ads	ne_v_rynku			
+3027364364	c020		Shopping_ads	ne_v_rynku			
 3028033694	c030		Shopping_ads	ne_v_rynku		640	
 3028035061	c030		Shopping_ads	ne_v_rynku			
 3028036347	c030		Shopping_ads	ne_v_rynku			
@@ -4949,7 +4949,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3028710548	c030		Shopping_ads	ne_v_rynku			
 3028715104	c080						
 3028722961	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
-3028735575	c040		Shopping_ads	ne_v_rynku		630	
+3028735575	c030		Shopping_ads	ne_v_rynku		630	
 3028742716	dup:Гарбуз		Shopping_ads	ne_v_rynku		630	
 3030660457	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 3030813865	c030		Shopping_ads	ne_v_rynku			
@@ -4970,13 +4970,13 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3031763282	c010		Shopping_ads	ne_v_rynku			
 3031764036	c010		Shopping_ads	ne_v_rynku			
 3031764668	c010	prybutok	Shopping_ads	ne_v_rynku			
-3032319155	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
+3032319155	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		672	
 3032319913	c050					672	
 3032320097	c020		Shopping_ads	ne_v_rynku		672	
 3033058850	m3_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 3033075104	dup:Гарбуз	prybutok				4424	
 3033075272	dup:Гарбуз					630	
-3033128272	c100					3337	
+3033128272	c080					3337	
 3033128345	m3_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		3337	
 3033128433	c060		Shopping_ads	ne_v_rynku		3337	
 3033186924	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
@@ -5003,7 +5003,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3041769486	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
 3041769584	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
 3042493778	c050		Shopping_ads	ne_v_rynku		658	
-3042494938	c150					658	
+3042494938	c120					658	
 3042511787	c120					658	
 3042523478	c060		Shopping_ads	ne_v_rynku		658	
 3042525960	c060		Shopping_ads	ne_v_rynku		654	
@@ -5030,7 +5030,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3044247680	m2_norm		Shopping_ads,Display_ads	ne_v_nayavnosti			
 3044248360	c080						
 3044248532	c080						
-3044248611	c080						
+3044248611	c100						
 3044248737	c080						
 3044257945	dup:Гарбуз					630	
 3044258813	m4_new	stop	Shopping_ads,Display_ads	ne_v_nayavnosti	min		
@@ -5043,7 +5043,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3044296416	c060						
 3044380577	c040						
 3044384003	c030		Shopping_ads	ne_v_rynku			
-3044443859	c060					536	
+3044443859	m4_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		536	
 3044444790	c050					536	
 3044454184	c080						
 3044458140	c050						
@@ -5058,13 +5058,13 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3048974064	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3048988533	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3048989458	c050					668	
-3048989515	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
-3048989546	dup:Гарбуз					4424	
+3048989515	c040		Shopping_ads	ne_v_rynku		4424	
+3048989546	c050					4424	
 3048989618	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3048989632	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3048989941	c060					6388	
 3048989951	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
-3050553723	c030		Shopping_ads	ne_v_rynku		6388	
+3050553723	c020		Shopping_ads	ne_v_rynku		6388	
 3050556953	c030		Shopping_ads	ne_v_rynku		6388	
 3050560731	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3050822077	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
@@ -5079,7 +5079,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3053905051	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
 3053906210	c060					640	
 3053906923	c040		Shopping_ads	ne_v_rynku		640	
-3054930060	c060						
+3054930060	m5_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 3054936400	c030		Shopping_ads	ne_v_rynku		6740	
 3054939088	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		6740	
 3054940993	dup:Гарбуз		Shopping_ads	ne_v_rynku		6740	
@@ -5121,7 +5121,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3092575001	dup:Гарбуз			cina_vid_4000		630	
 3092576699	dup:Гарбуз			cina_vid_4000		630	
 3096404807	c060					975	
-3125474982	c060		Shopping_ads,Display_ads	pid_zamovlennya		5879	2026-12-28T09:00+0300
+3125474982	c060		Shopping_ads,Display_ads	pid_zamovlennya		5879	2026-12-29T09:00+0300
 3125474983	dup:Гарбуз	stop			min	5879	
 3125474984	c030					5879	
 3125474985	dup:Гарбуз		Shopping_ads,Display_ads			5879	
@@ -5148,7 +5148,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969042	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
 3131969045	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
 3131969047	dup:Гарбуз	cina	Shopping_ads,Display_ads			2951	
-3131969049	dup:Гарбуз		Shopping_ads	ne_v_rynku		2951	
+3131969049	dup:Гарбуз					2951	
 3131969050	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
 3131969051	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		654	
 3131969056	dup:Гарбуз					654	
@@ -5169,7 +5169,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969088	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3131969090	dup:Гарбуз					2951	
 3131969091	dup:Гарбуз					672	
-3131969092	dup:Гарбуз					4424	
+3131969092	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
 3131969093	dup:Гарбуз						
 3131969095	dup:Гарбуз					654	
 3131969098	dup:Гарбуз		Shopping_ads	ne_v_rynku		2951	
@@ -5201,7 +5201,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969154	dup:Гарбуз					2951	
 3131969155	dup:Гарбуз					4424	
 3131969157	dup:Гарбуз		Shopping_ads	ne_v_rynku		6740	
-3131969158	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
+3131969158	c040		Shopping_ads	ne_v_rynku		672	
 3131969159	dup:Гарбуз					2951	
 3131969160	dup:Гарбуз					2951	
 3131969163	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2951	
@@ -5213,12 +5213,12 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969175	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
 3131969178	dup:Гарбуз	stop	Shopping_ads,Display_ads		min	6740	
 3131969180	dup:Гарбуз					6740	
-3131969181	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
+3131969181	dup:Гарбуз		Shopping_ads	ne_v_rynku			
 3131969182	dup:Гарбуз		Shopping_ads	ne_v_rynku			
 3131969183	dup:Гарбуз					2951	
 3131969184	dup:Гарбуз	stop	Shopping_ads,Display_ads		min	6740	
 3131969185	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
-3131969186	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2951	
+3131969186	dup:Гарбуз					2951	
 3131969190	dup:Гарбуз					6740	
 3131969191	dup:Гарбуз					672	
 3131969193	dup:Гарбуз					2951	
@@ -5227,7 +5227,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969196	c040		Shopping_ads	ne_v_rynku			
 3131969197	dup:Гарбуз					6740	
 3131969199	dup:Гарбуз					672	
-3131969200	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
+3131969200	dup:Гарбуз		Shopping_ads	ne_v_rynku			
 3131969201	dup:Гарбуз		Shopping_ads	ne_v_rynku		6740	
 3131969202	dup:Гарбуз					6740	
 3131969203	dup:Гарбуз					4424	
@@ -5248,7 +5248,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969229	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3131969232	dup:Гарбуз		Shopping_ads,Display_ads			672	
 3131969233	dup:Гарбуз					654	
-3131969235	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		696	
+3131969235	dup:Гарбуз					696	
 3131969236	dup:Гарбуз					696	
 3131969237	dup:Гарбуз						
 3131969242	dup:Гарбуз					672	
@@ -5269,7 +5269,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969311	c150						
 3131969312	dup:Гарбуз					6740	
 3131969315	dup:Гарбуз					672	
-3131969317	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		696	
+3131969317	dup:Гарбуз					696	
 3131969319	dup:Гарбуз		Shopping_ads	ne_v_rynku		2951	
 3131969320	dup:Гарбуз					6740	
 3131969323	dup:Гарбуз					654	
@@ -5280,9 +5280,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969332	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2951	
 3131969334	dup:Гарбуз					6740	
 3131969335	dup:Гарбуз		Shopping_ads,Display_ads			6740	
-3131969336	c1500	prybutok				6740	
+3131969336	c1200	prybutok				6740	
 3131969339	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		672	
-3131969342	dup:Гарбуз					4424	
+3131969342	c030					4424	
 3131969343	dup:Гарбуз					672	
 3131969345	dup:Гарбуз		Shopping_ads	ne_v_rynku		6740	
 3131969346	dup:Гарбуз					672	
@@ -5314,7 +5314,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969387	dup:Гарбуз					672	
 3131969389	dup:Гарбуз					6740	
 3131969390	dup:Гарбуз					6740	
-3131969391	c1000	prybutok					
+3131969391	c800	prybutok					
 3131969394	dup:Гарбуз					4424	
 3131969395	dup:Гарбуз					4424	
 3131969396	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		6740	
@@ -5326,7 +5326,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969413	dup:Гарбуз					672	
 3131969414	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		6740	
 3131969415	dup:Гарбуз					6740	
-3131969417	dup:Гарбуз					4424	
+3131969417	c020					4424	
 3131969418	dup:Гарбуз		Shopping_ads	ne_v_rynku		2951	
 3131969419	dup:Гарбуз					4424	
 3131969420	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
@@ -5346,7 +5346,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969442	dup:Гарбуз		Shopping_ads	ne_v_rynku			
 3131969443	c040		Shopping_ads	ne_v_rynku		672	
 3131969445	dup:Гарбуз						
-3131969446	dup:Гарбуз		Shopping_ads,Display_ads			6740	
+3131969446	c060					6740	
 3131969447	dup:Гарбуз					640	
 3131969450	dup:Гарбуз					6740	
 3131969453	dup:Гарбуз					2951	
@@ -5379,9 +5379,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969510	dup:Гарбуз	prybutok				640	
 3131969513	dup:Гарбуз					4424	
 3131969514	dup:Гарбуз					6740	
-3131969515	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		2951	
+3131969515	dup:Гарбуз					2951	
 3131969516	dup:Гарбуз					2951	
-3131969520	dup:Гарбуз					672	
+3131969520	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		672	
 3131969521	dup:Гарбуз					672	
 3131969523	c030		Shopping_ads	ne_v_rynku		640	
 3131969527	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		536	
@@ -5394,7 +5394,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969578	dup:Гарбуз					2951	
 3131969582	dup:Гарбуз					672	
 3131969583	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
-3131969584	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
+3131969584	dup:Гарбуз						
 3131969587	dup:Гарбуз					672	
 3131969588	dup:Гарбуз		Shopping_ads	ne_v_rynku			
 3131969591	dup:Гарбуз					672	
@@ -5431,9 +5431,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969658	m5_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2951	
 3131969659	dup:Гарбуз					672	
 3131969661	dup:Гарбуз					6740	
-3131969665	m2_norm		Shopping_ads,Display_ads	ne_v_nayavnosti		6740	
+3131969665	c020		Shopping_ads	ne_v_rynku		6740	
 3131969668	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		672	
-3131969671	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
+3131969671	c080					4424	
 3131969674	c060		Shopping_ads	ne_v_rynku			
 3131969676	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
 3131969678	c100						
@@ -5454,7 +5454,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969706	dup:Гарбуз					672	
 3131969708	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		672	
 3131969711	dup:Гарбуз					672	
-3131969712	dup:Гарбуз		Shopping_ads	ne_v_rynku			
+3131969712	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			
 3131969713	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
 3131969715	dup:Гарбуз	prybutok				4424	
 3131969716	dup:Гарбуз					640	
@@ -5462,8 +5462,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3131969723	dup:Гарбуз		Shopping_ads	ne_v_rynku			
 3131969724	dup:Гарбуз					672	
 3131969726	dup:Гарбуз					2951	
-3131969730	dup:Гарбуз	prybutok	Shopping_ads	ne_v_rynku		6740	
-3131969732	dup:Гарбуз					4424	
+3131969730	dup:Гарбуз		Shopping_ads	ne_v_rynku		6740	
+3131969732	c050					4424	
 3131969733	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
 3131969734	dup:Гарбуз		Shopping_ads	ne_v_rynku		6740	
 3131969736	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
@@ -5513,30 +5513,30 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254508232	c010			season_off		113	
 3254508233	dup:Гарбуз			season_off		113	
 3254508234	c010			season_off		113	
-3254508235	c020			season_off		113	
+3254508235	c010			season_off		113	
 3254508236	c010			season_off		113	
 3254508237	c010			season_off		113	
-3254508238	c030			season_off		113	
-3254508239	c020			season_off		113	
-3254508240	c030			season_off		113	
+3254508238	c020			season_off		113	
+3254508239	c010			season_off		113	
+3254508240	c020			season_off		113	
 3254508241	c010			season_off		113	
-3254508242	c030			season_off		113	
-3254508243	c030			season_off		113	
+3254508242	c020			season_off		113	
+3254508243	c020			season_off		113	
 3254508244	c010			season_off		113	
-3254508245	c020			season_off		113	
-3254508246	c030			season_off		113	
+3254508245	c010			season_off		113	
+3254508246	c010			season_off		113	
 3254508247	c010			season_off		113	
-3254508248	c020			season_off		113	
+3254508248	c010			season_off		113	
 3254508249	c010			season_off		113	
 3254508250	c010			season_off		113	
 3254508251	c010			season_off		113	
-3254508252	c030			season_off		113	
+3254508252	c020			season_off		113	
 3254508253	dup:Гарбуз			season_off		113	
 3254508254	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		113	
 3254508255	c010			season_off		113	
 3254508256	dup:Гарбуз			season_off		113	
 3254508257	c010			season_off		113	
-3254508258	c030			season_off		113	
+3254508258	c020			season_off		113	
 3254508259	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		113	
 3254508260	dup:Гарбуз			season_off		113	
 3254508261	dup:Гарбуз			season_off		113	
@@ -5587,26 +5587,26 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254508306	dup:Гарбуз			season_off		2869	
 3254508307	c010					2802	
 3254508308	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
-3254508309	c030			season_off		2802	
-3254508310	c020			season_off		2802	
+3254508309	c020			season_off		2802	
+3254508310	c010			season_off		2802	
 3254508311	c010			season_off		2802	
-3254508312	c030			season_off		2802	
-3254508313	c050			season_off		2802	
-3254508314	c040			season_off		2802	
+3254508312	c010			season_off		2802	
+3254508313	c030			season_off		2802	
+3254508314	c020			season_off		2802	
 3254508315	c010			season_off		2802	
 3254508316	c010		Shopping_ads	season_off		2802	
-3254508317	c020			season_off		2802	
-3254508318	c040			season_off		2802	
+3254508317	c010			season_off		2802	
+3254508318	c020			season_off		2802	
 3254508319	c010			season_off		2802	
-3254508320	c040			season_off		2802	
-3254508321	c050			season_off		2802	
-3254508322	c020			season_off		2802	
-3254508323	c040			season_off		2802	
+3254508320	c020			season_off		2802	
+3254508321	c030			season_off		2802	
+3254508322	c010			season_off		2802	
+3254508323	c020			season_off		2802	
 3254508324	c010			season_off		2802	
-3254508325	c030			season_off		2802	
-3254508326	c020			season_off		2802	
+3254508325	c010			season_off		2802	
+3254508326	c010			season_off		2802	
 3254508327	c010			season_off		2802	
-3254508328	c030			season_off		2802	
+3254508328	c010			season_off		2802	
 3254508329	c010			season_off		2802	
 3254508330	c010					2802	
 3254508331	c010		Shopping_ads	ne_v_rynku			
@@ -5669,10 +5669,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254508388	c010						
 3254508389	dup:Гарбуз			cina_vid_4000		2802	
 3254508390	c010						
-3254508391	c030			cina_vid_4000			
-3254508392	c030			cina_vid_4000			
+3254508391	c020			cina_vid_4000			
+3254508392	c020			cina_vid_4000			
 3254508393	c010		Shopping_ads	ne_v_rynku			
-3254508394	c020						
+3254508394	c010						
 3254508395	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
 3254508396	dup:Гарбуз					2802	
 3254508397	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
@@ -5853,7 +5853,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254508690	c010		Shopping_ads	ne_v_rynku			
 3254508691	c010		Shopping_ads	ne_v_rynku			
 3254508692	c010						
-3254508693	c010		Shopping_ads	ne_v_rynku			
+3254508693	c010						
 3254508694	c010						
 3254508695	c010						
 3254508696	c010		Shopping_ads	ne_v_rynku			
@@ -5946,16 +5946,16 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254508783	c010			season_off			
 3254508784	c010						
 3254508785	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
-3254508786	c020			season_off		2802	
+3254508786	c010			season_off		2802	
 3254508787	c010			season_off		2802	
-3254508788	c020					2802	
-3254508789	c040			cina_vid_4000		2802	
-3254508790	c020						
+3254508788	c010					2802	
+3254508789	c020			cina_vid_4000		2802	
+3254508790	c010						
 3254508791	c010						
 3254508792	c010		Shopping_ads	ne_v_rynku			
 3254508793	c010						
 3254508794	dup:Гарбуз					3173	
-3254508795	c020					689	
+3254508795	c010					689	
 3254508797	dup:Гарбуз					689	
 3254508798	dup:Гарбуз					728	
 3254508799	dup:Гарбуз					728	
@@ -6021,17 +6021,17 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509009	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
 3254509010	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
 3254509011	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
-3254509012	c030		Shopping_ads	ne_v_rynku			
-3254509013	c030		Shopping_ads	ne_v_rynku			
+3254509012	c020		Shopping_ads	ne_v_rynku			
+3254509013	c020		Shopping_ads	ne_v_rynku			
 3254509014	c030		Shopping_ads	ne_v_rynku			
 3254509015	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
 3254509016	dup:Гарбуз		Shopping_ads	ne_v_rynku		505821	
 3254509017	dup:Гарбуз					505821	
 3254509018	dup:Гарбуз					505821	
 3254509019	dup:Гарбуз					505821	
-3254509020	c060						
+3254509020	c050						
 3254509021	c040						
-3254509022	c060						
+3254509022	c050						
 3254509023	dup:Гарбуз					505821	
 3254509024	dup:Гарбуз					505821	
 3254509025	dup:Гарбуз					505821	
@@ -6087,7 +6087,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509076	dup:Гарбуз					505821	
 3254509077	dup:Гарбуз		Shopping_ads	ne_v_rynku		505821	
 3254509078	dup:Гарбуз		Shopping_ads	ne_v_rynku		505821	
-3254509079	c030		Shopping_ads	ne_v_rynku			
+3254509079	c020		Shopping_ads	ne_v_rynku			
 3254509080	c020		Shopping_ads	ne_v_rynku			
 3254509081	c020		Shopping_ads	ne_v_rynku			
 3254509082	c020		Shopping_ads	ne_v_rynku			
@@ -6097,7 +6097,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509086	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
 3254509087	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
 3254509088	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
-3254509089	c030		Shopping_ads	ne_v_rynku		505821	
+3254509089	c020		Shopping_ads	ne_v_rynku		505821	
 3254509090	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
 3254509091	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
 3254509092	dup:Гарбуз		Shopping_ads	ne_v_rynku		505821	
@@ -6110,7 +6110,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509099	dup:Гарбуз		Shopping_ads	ne_v_rynku		505821	
 3254509100	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
 3254509101	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		422	
-3254509102	c120						
+3254509102	c100						
 3254509103	dup:Гарбуз		Shopping_ads	ne_v_rynku		505821	
 3254509104	dup:Гарбуз					505821	
 3254509105	dup:Гарбуз		Shopping_ads	ne_v_rynku		505821	
@@ -6145,7 +6145,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509134	dup:Гарбуз		Shopping_ads	ne_v_rynku		3173	
 3254509135	dup:Гарбуз		Shopping_ads	ne_v_rynku		3173	
 3254509136	dup:Гарбуз					3173	
-3254509137	c080					974	
+3254509137	c060					974	
 3254509138	dup:Гарбуз		Shopping_ads	season_off		3568	
 3254509139	dup:Гарбуз		Shopping_ads	season_off		3568	
 3254509140	dup:Гарбуз		Shopping_ads	season_off		3568	
@@ -6168,7 +6168,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509157	dup:Гарбуз					3173	
 3254509159	dup:Гарбуз					3173	
 3254509160	c010					3173	
-3254509161	c030			season_off		3568	
+3254509161	c020			season_off		3568	
 3254509163	dup:Гарбуз					689	
 3254509164	dup:Гарбуз					689	
 3254509165	dup:Гарбуз					689	
@@ -6215,7 +6215,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509206	dup:Гарбуз			cina_vid_4000		689	
 3254509207	dup:Гарбуз			cina_vid_4000		689	
 3254509208	dup:Гарбуз			cina_vid_4000		689	
-3254509209	c120			cina_vid_4000			
+3254509209	c100			cina_vid_4000			
 3254509210	c120			cina_vid_4000			
 3254509211	c120			cina_vid_4000			
 3254509213	dup:Гарбуз			cina_vid_4000		689	
@@ -6296,9 +6296,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509402	dup:Гарбуз			cina_vid_4000		689	
 3254509403	dup:Гарбуз					689	
 3254509404	dup:Гарбуз			cina_vid_4000		689	
-3254509405	c020						
-3254509406	c020					2204	
-3254509407	c020					2204	
+3254509405	c010						
+3254509406	c010					2204	
+3254509407	c010					2204	
 3254509408	dup:Гарбуз					689	
 3254509409	dup:Гарбуз					689	
 3254509410	dup:Гарбуз					689	
@@ -6399,7 +6399,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509514	dup:Гарбуз			cina_vid_4000		689	
 3254509515	dup:Гарбуз					689	
 3254509516	c060						
-3254509517	c080						
+3254509517	c060						
 3254509518	c080						
 3254509519	c080						
 3254509521	dup:Гарбуз			cina_vid_4000		689	
@@ -6414,7 +6414,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509532	dup:Гарбуз			cina_vid_4000		689	
 3254509533	dup:Гарбуз					689	
 3254509534	dup:Гарбуз					689	
-3254509535	c020						
+3254509535	c010						
 3254509536	dup:Гарбуз					689	
 3254509537	dup:Гарбуз					689	
 3254509538	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		689	
@@ -6445,7 +6445,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509563	dup:Гарбуз			cina_vid_4000		689	
 3254509565	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		689	
 3254509566	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		689	
-3254509567	dup:Гарбуз					689	
+3254509567	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		689	
 3254509568	dup:Гарбуз					689	
 3254509569	dup:Гарбуз					689	
 3254509570	dup:Гарбуз					689	
@@ -6478,7 +6478,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509756	dup:Гарбуз		Shopping_ads	ne_v_rynku		689	
 3254509757	dup:Гарбуз		Shopping_ads	ne_v_rynku		689	
 3254509758	dup:Гарбуз		Shopping_ads	ne_v_rynku		689	
-3254509759	dup:Гарбуз		Shopping_ads	cina_vid_4000		689	
+3254509759	c010		Shopping_ads	cina_vid_4000		689	
 3254509760	dup:Гарбуз		Shopping_ads	cina_vid_4000		689	
 3254509761	dup:Гарбуз		Shopping_ads	cina_vid_4000		689	
 3254509762	dup:Гарбуз		Shopping_ads	cina_vid_4000		689	
@@ -6661,7 +6661,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254509957	dup:Гарбуз					596	
 3254509958	dup:Гарбуз					596	
 3254509959	dup:Гарбуз					596	
-3254509960	dup:Гарбуз					596	
+3254509960	c080					596	
 3254509961	dup:Гарбуз					596	
 3254509962	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3254509963	dup:Гарбуз					596	
@@ -6718,7 +6718,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254510128	dup:Гарбуз					596	
 3254510129	dup:Гарбуз					596	
 3254510130	dup:Гарбуз					596	
-3254510131	dup:Гарбуз					596	
+3254510131	c060					596	
 3254510132	dup:Гарбуз					596	
 3254510133	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3254510134	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
@@ -7004,7 +7004,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254510834	dup:Гарбуз					596	
 3254510835	dup:Гарбуз					596	
 3254510836	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		672	
-3254510838	dup:Гарбуз					638	
+3254510838	c100					638	
 3254510840	dup:Гарбуз					4424	
 3254510841	dup:Гарбуз	stop	Shopping_ads,Display_ads		min	6740	
 3254510842	dup:Гарбуз					4424	
@@ -7033,23 +7033,23 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254510871	dup:Гарбуз					654	
 3254510872	dup:Гарбуз					654	
 3254510876	c100		Shopping_ads	ne_v_rynku		654	
-3254510877	dup:Гарбуз					654	
+3254510877	c150					654	
 3254510878	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
 3254510879	c120		Shopping_ads	ne_v_rynku		654	
 3254510880	c250					654	
 3254510881	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
 3254510882	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		654	
 3254510883	c150					654	
-3254510884	c100		Shopping_ads	ne_v_rynku		654	
+3254510884	c080		Shopping_ads	ne_v_rynku		654	
 3254510885	c100		Shopping_ads	ne_v_rynku		654	
 3254510886	c200					654	
-3254510887	c080		Shopping_ads	ne_v_rynku		6740	
+3254510887	c060		Shopping_ads	ne_v_rynku		6740	
 3254510888	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 3254510890	dup:Гарбуз					654	
 3254510891	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
-3254510892	dup:Гарбуз			cina_vid_4000		654	
+3254510892	c150			cina_vid_4000		654	
 3254510894	dup:Гарбуз			cina_vid_4000		654	
-3254510895	dup:Гарбуз		Shopping_ads	cina_vid_4000		654	
+3254510895	c120		Shopping_ads	cina_vid_4000		654	
 3254510898	c150					6740	
 3254510900	dup:Гарбуз		Shopping_ads	cina_vid_4000		654	
 3254510901	dup:Гарбуз					654	
@@ -7057,7 +7057,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254510903	dup:Гарбуз					4424	
 3254510904	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3254510906	c120						
-3254510907	c150			season_off			
+3254510907	c060			season_off			
 3254510909	dup:Гарбуз					4424	
 3254510910	dup:Гарбуз					4424	
 3254510911	dup:Гарбуз					4424	
@@ -7082,17 +7082,17 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254510931	c080					672	
 3254510932	c100					672	
 3254510933	c080					672	
-3254510934	c120					672	
+3254510934	c100					672	
 3254510935	c080					672	
 3254510936	c100					672	
 3254510937	c080					672	
 3254510938	c120					672	
-3254510939	dup:Гарбуз					4424	
+3254510939	c200					4424	
 3254510940	dup:Гарбуз					4424	
 3254510941	dup:Гарбуз					4424	
 3254510943	dup:Гарбуз					4424	
 3254510944	dup:Гарбуз					4424	
-3254510945	dup:Гарбуз					4424	
+3254510945	c100					4424	
 3254510946	dup:Гарбуз					4424	
 3254510947	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3254510948	dup:Гарбуз					4424	
@@ -7166,7 +7166,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3254511427	dup:Гарбуз					672	
 3254511428	dup:Гарбуз					672	
 3254511431	dup:Гарбуз					4424	
-3254511432	dup:Гарбуз					4424	
+3254511432	c100					4424	
 3254511434	dup:Гарбуз					4424	
 3254511435	dup:Гарбуз					672	
 3254511436	dup:Гарбуз		Shopping_ads	ne_v_rynku		672	
@@ -7253,7 +7253,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3259667799	c010			season_off			
 3259667800	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		505821	
 3259667801	c020		Shopping_ads	ne_v_rynku			
-3259667802	c030						
+3259667802	c020						
 3259667803	dup:Гарбуз	cina	Shopping_ads,Display_ads			505821	
 3259667804	dup:Гарбуз					505821	
 3259667806	dup:Гарбуз			cina_vid_4000		689	
@@ -7264,7 +7264,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3259667812	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
 3259667813	dup:Гарбуз		Shopping_ads	ne_v_rynku		4424	
 3259667816	dup:Гарбуз	stop	Shopping_ads,Display_ads		min	4424	
-3259667817	dup:Гарбуз					4424	
+3259667817	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
 3259667818	dup:Гарбуз					4424	
 3259667820	dup:Гарбуз	cina	Shopping_ads,Display_ads			4424	
 3259667822	dup:Гарбуз					4424	
@@ -7298,7 +7298,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3260791163	dup:Гарбуз					654	
 3260791164	dup:Гарбуз					654	
 3260791165	dup:Гарбуз					6740	
-3260791166	dup:Гарбуз					638	
+3260791166	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		638	
 3260791167	dup:Гарбуз		Shopping_ads	ne_v_rynku		638	
 3260791168	dup:Гарбуз		Shopping_ads	ne_v_rynku		6740	
 3260791169	dup:Гарбуз		Shopping_ads	ne_v_rynku		6740	
@@ -7360,7 +7360,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283590806	dup:Гарбуз					3568	
 3283590807	dup:Гарбуз					2869	
 3283590808	c200					728	
-3283590809	c020			season_off		113	
+3283590809	c010			season_off		113	
 3283590810	dup:Гарбуз					630	
 3283590811	dup:Гарбуз			season_off		503774	
 3283590812	dup:Гарбуз					630	
@@ -7426,8 +7426,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283590872	dup:Гарбуз					623	
 3283590873	dup:Гарбуз					2878	
 3283590874	dup:Гарбуз		Shopping_ads	ne_v_rynku			
-3283590875	c020					689	
-3283590876	c020					689	
+3283590875	c010					689	
+3283590876	c010					689	
 3283590877	c010			season_off		3103	
 3283590878	dup:Гарбуз					689	
 3283590879	dup:Гарбуз			season_off		2869	
@@ -7494,7 +7494,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283594184	dup:Гарбуз					4081	
 3283594185	dup:Гарбуз					4081	
 3283594186	dup:Гарбуз					499981	
-3283594187	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		503742	2026-12-28T09:00+0300
+3283594187	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		503742	2026-12-29T09:00+0300
 3283594188	c010			season_off		2869	
 3283594189	c010		Shopping_ads	season_off		2869	
 3283594190	dup:Гарбуз					338	
@@ -7514,7 +7514,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283594204	dup:Гарбуз					3173	
 3283594205	dup:Гарбуз					503742	
 3283594206	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		503742	
-3283594207	c020			season_off		2869	
+3283594207	c010			season_off		2869	
 3283594208	c010		Shopping_ads	season_off		2869	
 3283594209	dup:Гарбуз			season_off		3103	
 3283594210	dup:Гарбуз					668	
@@ -7603,7 +7603,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283594293	dup:Гарбуз					338	
 3283594294	dup:Гарбуз					1632	
 3283594295	c200			cina_vid_4000		604	
-3283594296	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		6343	2026-12-28T09:00+0300
+3283594296	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		6343	2026-12-29T09:00+0300
 3283595823	dup:Гарбуз			season_off		3103	
 3283595824	c010			season_off		113	
 3283595825	c010		Shopping_ads	ne_v_rynku		2869	
@@ -7626,9 +7626,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283595842	dup:Гарбуз					604	
 3283595843	dup:Гарбуз					630	
 3283595844	dup:Гарбуз					3173	
-3283595845	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		3173	2026-12-28T09:00+0300
+3283595845	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		3173	2026-12-29T09:00+0300
 3283595846	dup:Гарбуз					3173	
-3283595847	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		3173	2026-12-28T09:00+0300
+3283595847	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		3173	2026-12-29T09:00+0300
 3283595848	c010					113	
 3283595849	dup:Гарбуз			season_off		2869	
 3283595850	c010			season_off		113	
@@ -7641,16 +7641,16 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283595857	dup:Гарбуз			season_off		2869	
 3283595858	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		689	
 3283595859	dup:Гарбуз					7330	
-3283595860	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		6343	2026-12-28T09:00+0300
+3283595860	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		6343	2026-12-29T09:00+0300
 3283595861	dup:Гарбуз					2047	
 3283595862	dup:Гарбуз					2047	
 3283595863	dup:Гарбуз		Shopping_ads	ne_v_rynku		2047	
 3283595864	dup:Гарбуз					2047	
-3283595865	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		2047	2026-12-28T09:00+0300
-3283595866	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		2047	2026-12-28T09:00+0300
+3283595865	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		2047	2026-12-29T09:00+0300
+3283595866	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		2047	2026-12-29T09:00+0300
 3283595867	dup:Гарбуз					2047	
 3283595868	dup:Гарбуз					2047	
-3283595869	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		2047	2026-12-28T09:00+0300
+3283595869	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		2047	2026-12-29T09:00+0300
 3283595870	dup:Гарбуз		Shopping_ads	season_off		113	
 3283595871	c010			season_off		113	
 3283595872	dup:Гарбуз		Shopping_ads	season_off		113	
@@ -7702,7 +7702,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283595918	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		1361	
 3283595920	dup:Гарбуз					7330	
 3283595921	dup:Гарбуз					1974	
-3283595922	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		1974	2026-12-28T09:00+0300
+3283595922	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya		1974	2026-12-29T09:00+0300
 3283595923	dup:Гарбуз			season_off		113	
 3283595924	dup:Гарбуз					2869	
 3283595925	dup:Гарбуз					2869	
@@ -7728,7 +7728,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283595945	dup:Гарбуз					7330	
 3283595946	dup:Гарбуз					7330	
 3283595947	dup:Гарбуз					503742	
-3283598679	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya			2026-12-28T09:00+0300
+3283598679	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya			2026-12-29T09:00+0300
 3283598680	dup:Гарбуз					6343	
 3283598681	dup:Гарбуз					6343	
 3283598682	dup:Едім	cina	Shopping_ads,Display_ads			6343	
@@ -7781,7 +7781,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283598729	dup:Гарбуз					6343	
 3283598730	dup:Гарбуз					694	
 3283598731	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		503742	
-3283598732	c120					2212	
+3283598732	c100					2212	
 3283598733	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		1203	
 3283598734	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		1203	
 3283598735	dup:Гарбуз			season_off		3568	
@@ -7789,7 +7789,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283598737	dup:Гарбуз		Shopping_ads	season_off		113	
 3283598738	dup:Гарбуз			season_off		3103	
 3283598739	c010						
-3283598740	c020						
+3283598740	c010						
 3283598741	dup:Гарбуз			season_off		113	
 3283598742	c010		Shopping_ads	season_off		3103	
 3283598743	c010			season_off		3103	
@@ -7848,16 +7848,16 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283598796	dup:Гарбуз					2802	
 3283598797	dup:Гарбуз					2802	
 3283598798	dup:Гарбуз					2802	
-3283731567	c020			season_off			
+3283731567	c010			season_off			
 3283731568	c010			season_off		2869	
 3283731569	dup:Гарбуз		Shopping_ads	season_off		2869	
 3283731570	dup:Гарбуз			season_off		2869	
 3283731571	dup:Гарбуз					2869	
 3283731572	c010			season_off		2869	
 3283731573	dup:Гарбуз					2802	
-3283731574	c050			season_off		2802	
-3283731575	c020			season_off		2802	
-3283731576	c040			season_off		2802	
+3283731574	c030			season_off		2802	
+3283731575	c010			season_off		2802	
+3283731576	c020			season_off		2802	
 3283731577	c010						
 3283731578	dup:Гарбуз					2802	
 3283731579	dup:Гарбуз					2802	
@@ -7931,12 +7931,12 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283731647	dup:Гарбуз					2802	
 3283731648	c010						
 3283731649	c010						
-3283731650	c020						
+3283731650	c010						
 3283731651	c010		Shopping_ads	ne_v_rynku			
 3283731652	c010		Shopping_ads	ne_v_rynku			
 3283731653	c010		Shopping_ads	ne_v_rynku			
 3283731654	dup:Гарбуз					2802	
-3283731655	c020						
+3283731655	c010						
 3283731656	dup:Гарбуз					2802	
 3283731657	c010					2802	
 3283731658	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
@@ -8404,17 +8404,17 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283732393	dup:Гарбуз					596	
 3283732394	dup:Гарбуз					596	
 3283732395	dup:Гарбуз					596	
-3283732396	dup:Гарбуз					596	
+3283732396	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732397	dup:Гарбуз					596	
-3283732398	dup:Гарбуз					596	
-3283732399	dup:Гарбуз					596	
-3283732400	dup:Гарбуз					596	
-3283732401	dup:Гарбуз					596	
+3283732398	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
+3283732399	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
+3283732400	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
+3283732401	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732402	dup:Гарбуз					596	
 3283732403	dup:Гарбуз					596	
 3283732404	dup:Гарбуз					596	
 3283732405	dup:Гарбуз					596	
-3283732406	dup:Гарбуз					596	
+3283732406	c040					596	
 3283732407	dup:Гарбуз					596	
 3283732408	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732409	dup:Гарбуз					596	
@@ -8440,20 +8440,20 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283732429	dup:Гарбуз					596	
 3283732430	dup:Гарбуз					96	
 3283732431	dup:Гарбуз					596	
-3283732432	dup:Гарбуз					596	
-3283732433	dup:Гарбуз					596	
-3283732434	dup:Гарбуз					596	
-3283732435	dup:Гарбуз					596	
+3283732432	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
+3283732433	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
+3283732434	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
+3283732435	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732436	dup:Гарбуз					596	
-3283732437	dup:Гарбуз					596	
+3283732437	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732438	dup:Гарбуз					596	
 3283732439	dup:Гарбуз					596	
-3283732440	dup:Гарбуз					596	
-3283732441	dup:Гарбуз					596	
+3283732440	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
+3283732441	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732442	dup:Гарбуз					596	
-3283732443	dup:Гарбуз					596	
+3283732443	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732444	dup:Гарбуз					596	
-3283732445	dup:Гарбуз					596	
+3283732445	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732446	dup:Гарбуз					596	
 3283732447	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732448	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
@@ -8467,7 +8467,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283732456	dup:Гарбуз					596	
 3283732457	dup:Гарбуз					596	
 3283732458	dup:Гарбуз					596	
-3283732459	dup:Гарбуз					596	
+3283732459	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732460	dup:Гарбуз					596	
 3283732461	dup:Гарбуз					596	
 3283732462	dup:Гарбуз					596	
@@ -8549,39 +8549,39 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283732538	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732539	dup:Гарбуз					596	
 3283732540	dup:Гарбуз					596	
-3283732541	dup:Гарбуз					596	
+3283732541	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732542	dup:Гарбуз					596	
-3283732543	dup:Гарбуз					596	
+3283732543	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732544	dup:Гарбуз					596	
 3283732545	dup:Гарбуз					596	
 3283732546	dup:Гарбуз					596	
 3283732547	dup:Гарбуз					596	
 3283732548	dup:Гарбуз					596	
-3283732549	dup:Гарбуз					596	
+3283732549	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732550	dup:Гарбуз					596	
 3283732551	dup:Гарбуз					596	
 3283732552	dup:Гарбуз					596	
 3283732553	dup:Гарбуз					596	
 3283732554	dup:Гарбуз					596	
 3283732555	dup:Гарбуз					596	
-3283732556	dup:Гарбуз					596	
+3283732556	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732557	dup:Гарбуз					596	
 3283732558	dup:Гарбуз					596	
 3283732559	dup:Гарбуз					596	
 3283732560	dup:Гарбуз					596	
-3283732561	dup:Гарбуз					596	
-3283732562	dup:Гарбуз					596	
+3283732561	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
+3283732562	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732563	dup:Гарбуз					596	
 3283732564	dup:Гарбуз					596	
 3283732565	dup:Гарбуз					596	
-3283732566	dup:Гарбуз					596	
+3283732566	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732567	dup:Гарбуз					596	
 3283732568	dup:Гарбуз					596	
 3283732569	dup:Гарбуз					596	
-3283732570	dup:Гарбуз					596	
-3283732571	dup:Гарбуз					596	
+3283732570	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
+3283732571	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732572	dup:Гарбуз					596	
-3283732573	dup:Гарбуз					596	
+3283732573	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		596	
 3283732574	dup:Гарбуз					596	
 3283732575	dup:Гарбуз					638	
 3283732576	dup:Гарбуз					630	
@@ -8603,13 +8603,13 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283732605	dup:Гарбуз					4424	
 3283732606	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		630	
 3283732607	dup:Гарбуз		Shopping_ads	ne_v_rynku		6740	
-3283732608	dup:Гарбуз					4424	
+3283732608	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
 3283732609	dup:Гарбуз		Shopping_ads	ne_v_rynku		654	
 3283732610	dup:Гарбуз					4424	
 3283732611	dup:Гарбуз					4424	
 3283732612	dup:Гарбуз					4424	
 3283732613	dup:Гарбуз					4424	
-3283732614	dup:Гарбуз					4424	
+3283732614	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
 3283732615	dup:Гарбуз	stop	Shopping_ads,Display_ads		min	4424	
 3283732616	dup:Гарбуз					4424	
 3283732617	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti		4424	
@@ -8670,7 +8670,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283732672	dup:Гарбуз					604	
 3283732673	dup:Гарбуз		Shopping_ads	ne_v_rynku		604	
 3283732674	dup:Гарбуз					604	
-3283732675	dup:Гарбуз					604	
+3283732675	c080					604	
 3283732676	dup:Гарбуз		Shopping_ads	ne_v_rynku		604	
 3283732677	dup:Гарбуз					604	
 3283732678	dup:Гарбуз					604	
@@ -8753,7 +8753,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283732756	dup:Гарбуз		Shopping_ads,Display_ads			2951	
 3283732757	dup:Гарбуз					2951	
 3283732758	dup:Гарбуз					2951	
-3283732759	dup:Гарбуз					638	
+3283732759	c080					638	
 3283732760	dup:Гарбуз			cina_vid_4000		654	
 3283732761	dup:Гарбуз					654	
 3283732762	dup:Гарбуз			cina_vid_4000		654	
@@ -9004,7 +9004,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283733031	dup:Гарбуз					696	
 3283733032	dup:Гарбуз					696	
 3283733033	dup:Гарбуз					696	
-3283733034	c100					696	
+3283733034	c120					696	
 3283733035	dup:Гарбуз					696	
 3283733036	dup:Гарбуз					696	
 3283733037	dup:Гарбуз					696	
@@ -9075,8 +9075,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3283733102	dup:Гарбуз					696	
 3283733103	dup:Гарбуз					696	
 3283733104	dup:Гарбуз					696	
-3284275628	c020			season_off		2869	
-3284275629	c040			season_off		2869	
+3284275628	c010			season_off		2869	
+3284275629	c020			season_off		2869	
 3284275630	dup:Гарбуз					3568	
 3284275631	c300			cina_vid_4000		689	
 3284275632	dup:Гарбуз			cina_vid_4000		689	
@@ -9157,7 +9157,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3284275707	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
 3284275708	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
 3284275709	c010					2802	
-3284275710	c010		Shopping_ads	ne_v_rynku		2802	
+3284275710	c010					2802	
 3284275711	c010		Shopping_ads	ne_v_rynku			
 3284275712	c010					2802	
 3284275713	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
@@ -9175,7 +9175,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3284275725	dup:Гарбуз					2802	
 3284275726	dup:Гарбуз					2802	
 3284275727	dup:Гарбуз					2802	
-3284275728	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
+3284275728	dup:Гарбуз					2802	
 3284275729	dup:Гарбуз					2802	
 3284275730	c010		Shopping_ads	ne_v_rynku			
 3284275731	c010						
@@ -9343,7 +9343,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3284287842	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
 3284287843	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
 3284287844	c010						
-3284287845	c020						
+3284287845	c010						
 3284287846	dup:Гарбуз					2802	
 3284287847	dup:Гарбуз					2802	
 3284287848	dup:Гарбуз		Shopping_ads	ne_v_rynku		2802	
@@ -9494,7 +9494,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3284290742	c010			season_off			
 3284290743	c010					2802	
 3286880231	c050		Shopping_ads	ne_v_rynku		2869	
-745543216	c120					113	
+745543216	c060					113	
 828025517	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti			
 838872682	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 892272880	c010		Shopping_ads	ne_v_rynku		1794	
@@ -9547,10 +9547,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 908061995	c010			season_off		2869	
 908245678	c010			season_off		3103	
 908251793	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
-908253579	c020			season_off		3103	
+908253579	c010			season_off		3103	
 908861739	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		3103	
 908865202	c010			season_off		3103	
-916802277	c020					689	
+916802277	c010					689	
 917101759	c010			season_off		113	
 917862356	c010			season_off		3103	
 917964099	c010			season_off		113	
@@ -9562,10 +9562,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 939201460	c010			season_off		2802	
 939202989	c010			season_off		2802	
 939275846	c010			season_off		2802	
-958426139	c020					2802	
+958426139	c010					2802	
 958457648	c010					2802	
 959195062	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
-970773300	c020					2802	
+970773300	c010					2802	
 970821452	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti		2802	
 970835000	c010					2802	
 975128497	c010			season_off		3103	
