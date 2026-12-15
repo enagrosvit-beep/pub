@@ -5,6 +5,6 @@
 
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
-| 039-h | Аерозольний балон, DOMEX WHITE LINE, срібло 131, 4 | https://edimik.com.ua/aerozolnyi-balon-domex-white-line-sriblo-131-400-ml/ | 209 / є | 209 / немає | 2609063024 209.0 |
-| 123 | Ручка телескопічна, 0,8 - 1,5 м | https://edimik.com.ua/ruchka-teleskopichna-08-15-m/ | 159 / немає | 239 / є | 2481323242 239.0 |
-| 2238 | Валик структурний гумовий 52х180 мм, 198Т (червони | https://edimik.com.ua/valyk-strukturnyi-humovyi-52kh180-mm-198t-chervonyi-romb/ | 450 / немає | 379 / є | PLX-2238 379.0 |
+| 07-001 | Ручка телескопічна метал 0,85 m - 1,5 m | https://edimik.com.ua/ruchka-teleskopichna-metal-085-m-15-m/ | 299 / є | 339 / немає | 2416302236 339.0 |
+| 002-h | Аерозольний балон, DOMEX WHITE LINE, високотемпера | https://edimik.com.ua/aerozolnyi-balon-domex-white-line-vysokotemperaturna-sribna-121-400-ml/ | 339 / немає | 279 / є | PLX-WL121 279.0 |
+| 003-h | Аерозольний балон, DOMEX WHITE LINE, високотемпера | https://edimik.com.ua/aerozolnyi-balon-domex-white-line-vysokotemperaturna-chervona-124-400-ml/ | 339 / немає | 279 / є | PLX-WL124 279.0 |
