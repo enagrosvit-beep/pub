@@ -164,7 +164,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0213_100l	c120	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 0220	c040				chempion							
 0222	c040				chempion							
-0225	c040				chempion							
+0225	c060				chempion							
 0249	c020	posud0		season_off								
 0253	c030				chempion							
 0254	c010	posud0		season_off								
@@ -172,7 +172,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0256	c040	posud0		khvist								
 0257	c030				chempion							
 0258	c010	posud0		season_off								
-0261	c020				chempion	cina						
+0261	c040				chempion							
 0263	c030	posud0		khvist								
 0264	c010	posud0		season_off								
 0265	c010	posud0		season_off								
@@ -227,7 +227,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0316	c100			khvist				4928				
 0317	c040				chempion			4928				
 0318	c040				chempion			4928				
-0319	dup:Тиква		Shopping_ads,Display_ads	ne_v_nayavnosti								
+0319	dup:Тиква	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 0320	c120	ads_zero	Shopping_ads	khvist								
 0321	c150	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-30T09:00+0300	
 0322	c150	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
@@ -236,7 +236,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0325	c150	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-30T09:00+0300	
 0326	c150	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-30T09:00+0300	
 0327	dup:Тиква	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
-0328	c300					prybutok						
+0328	c300				konv_google	prybutok						
 0329	dup:Тиква	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 0330	c030	posud0		khvist								
 0332	c080			cina_vid_4000		stop						
@@ -471,7 +471,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0639	c250	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				503740			2026-12-30T09:00+0300	
 0640	c250	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				503740			2026-12-30T09:00+0300	
 0641	c250			khvist				503740				
-0642	c250	posud0		khvist				503740				
+0642	c250				chempion			503740				
 0643	c250			khvist				503740				
 0644	c250	ads_zero		khvist				503740				
 0645	c250	posud0		khvist				503740				
@@ -702,7 +702,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1000010186	c150	posud0		khvist								
 1005	c650	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 1007144608	c120	posud0			chempion							
-101-007	c050				chempion							
+101-007	c050											
 101-008	c050	posud0	Shopping_ads	ne_v_rynku								
 101-009	dup:Едім	sklad			chempion							
 101-014	c010			khvist								
@@ -1995,7 +1995,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2420	c060	posud0		khvist								
 2421	dup:Едім	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 2422	c050	posud0		khvist								
-2423	c010	posud0		khvist								
+2423	c010											
 2424	c020	posud0		khvist								
 2425	c030	posud0			rozvidka							
 2426	dup:Тиква	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
@@ -2824,7 +2824,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2667	c020			khvist								
 2668	c030	posud0		khvist								
 2672	c040				chempion	stop						
-2673	c050											
+2673	c050				chempion							
 2674092732	c040	posud0		season_off								
 2674093515	c060	posud0		season_off								
 2675	c010	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-30T09:00+0300	
@@ -2842,7 +2842,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2687	c010	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 2688	c010	posud0		season_off								
 2693	c100		Shopping_ads,Display_ads	ne_v_nayavnosti		stop						
-2694	c500				chempion	cina						
+2694	c500				chempion							
 2695	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 2696	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 27-006	c020	posud0	Shopping_ads	ne_v_rynku								
@@ -2953,7 +2953,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2825	c020			season_off								
 2826	c010	posud0	Shopping_ads	season_off								
 2827	c010	posud0	Shopping_ads	season_off								
-2829	c050	posud0		season_off								
+2829	c050			season_off								
 2830	c010	posud0	Shopping_ads	season_off								
 2831	c010	posud0	Shopping_ads	season_off								
 2833	c010	posud0	Shopping_ads	season_off								
@@ -3094,7 +3094,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2957671449	c030	profnasinnya		pid_zamovlennya							2026-12-30T09:00+0300	
 2957709191	c030	profnasinnya		pid_zamovlennya							2026-12-30T09:00+0300	
 2957746135	c040	profnasinnya		season_off								
-2958	c060											
+2958	c050											
 2959	c010	posud0		season_off								
 2960	c010	posud0		season_off								
 2963	c010	posud0	Shopping_ads	ne_v_nayavnosti							2026-12-30T09:00+0300	
@@ -3415,7 +3415,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 482026651	c010		Shopping_ads	season_off								
 482026652	c010		Shopping_ads	season_off								
 482026709	c020	ads_zero	Shopping_ads,Display_ads	ne_v_rynku		stop						
-482026710	c060				chempion						2026-12-30T09:00+0300	
+482026710	c060										2026-12-30T09:00+0300	
 482026721	c020	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 482026722	c020			season_off								
 482026723	c060			khvist								
@@ -3538,14 +3538,14 @@ IT-50306	c030	posud0	Shopping_ads	ne_v_rynku
 K-703 КОРИЧНЕВИЙ	c200	posud0		khvist								
 K12	c120	posud0		khvist								
 KRS-612-2	c300	ads_zero	Shopping_ads	khvist								
-ML-60 вулична	c050			khvist								
+ML-60 вулична	c050	posud0		khvist		stop						
 N521-1	c200	posud0		khvist								
 N522	c200	posud0		khvist								
 OZER-B-013	c120				konv_google							
 OZER-CZ-019-1	m0_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 OZER-D-026 129	c060	posud0		khvist								
 OZER-N-008	c200	posud0		khvist								
-PB50-05-100	c100	posud0		khvist								
+PB50-05-100	c100											
 PB50-05-20	c060	posud0		khvist								
 PB50-10-100	c150	posud0		khvist								
 PB50-10-20	c080	posud0		khvist								
@@ -3796,7 +3796,7 @@ PLX-0619-L-PB	c020	posud0		khvist
 PLX-0640-Б	c030	posud0		khvist								
 PLX-07-001	c050	posud0		khvist						07-001		
 PLX-07-002	c050	posud0		khvist						07-002		
-PLX-07-003	c030		Shopping_ads	ne_v_rynku						07-003		
+PLX-07-003	c030		Shopping_ads	ne_v_rynku		cina				07-003		
 PLX-07-004	c050	posud0		khvist						07-004		
 PLX-07-005	c040	posud0		khvist						07-005		
 PLX-07-006	c050	posud0		khvist						07-006		
@@ -4243,7 +4243,7 @@ PLX-101-099	c010	sklad			chempion					101-099
 PLX-101-100	c050	posud0	Shopping_ads	ne_v_rynku						101-100		
 PLX-101-101	c120				chempion					101-101		
 PLX-101-102	dup:Едім		Shopping_ads,Display_ads							101-102		
-PLX-101-103	c030	posud0		khvist								
+PLX-101-103	c030			khvist								
 PLX-101-104	dup:Едім				chempion	prybutok				101-104		
 PLX-101-106	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-101-107	m4_hit		Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -4495,7 +4495,7 @@ PLX-11-464	c060	posud0		khvist
 PLX-11-465	c080	posud0		khvist								
 PLX-11-466	m4_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-11-467	c060	posud0		khvist								
-PLX-11-468	c060	posud0		khvist								
+PLX-11-468	c060											
 PLX-11-470	c060	posud0		khvist								
 PLX-11-471	c060	posud0		khvist								
 PLX-11-472	c060	posud0		khvist								
@@ -4675,7 +4675,7 @@ PLX-14-35	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T
 PLX-14-36	c300				konv_google	prybutok						
 PLX-14-37	c080	posud0		khvist								
 PLX-14-40	c080	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
-PLX-14-47	c010	posud0	Shopping_ads	ne_v_rynku		stop						
+PLX-14-47	c010	posud0	Shopping_ads	ne_v_rynku								
 PLX-14-48	c050	posud0		khvist								
 PLX-14-49	c060	posud0		khvist								
 PLX-14-50	c060	posud0		khvist								
@@ -4969,7 +4969,7 @@ PLX-17-004	c010	posud0	Shopping_ads	ne_v_rynku						17-004
 PLX-17-005	c010	posud0		khvist						17-005		
 PLX-17-006	dup:Едім				chempion					17-006		
 PLX-17-007	c020	posud0		khvist						17-007		
-PLX-17-008	c020									17-008		
+PLX-17-008	c020				chempion					17-008		
 PLX-17-019	c020	posud0	Shopping_ads	ne_v_rynku						17-019		
 PLX-17937	c100	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-17938	c050	posud0	Shopping_ads	pid_zamovlennya							2026-12-30T09:00+0300	
@@ -5507,7 +5507,7 @@ PLX-30495	c010	posud0	Shopping_ads	ne_v_rynku
 PLX-3050	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-3051	c060	posud0		khvist								
 PLX-3052	dup:Едім				chempion							
-PLX-3053	dup:Едім				chempion	cina						
+PLX-3053	dup:Едім				chempion							
 PLX-30547	c040	posud0		khvist								
 PLX-3055	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 PLX-30557	c060	posud0		khvist								
@@ -5689,7 +5689,7 @@ PLX-3222	c080	posud0		khvist
 PLX-323	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 PLX-3238	c060	posud0		khvist								
 PLX-3239	c040	posud0		khvist								
-PLX-3242	c040	posud0		khvist								
+PLX-3242	c040											
 PLX-3243	c060				chempion						2026-12-30T09:00+0300	
 PLX-3244	c050	posud0		khvist								
 PLX-3245	c050				chempion							
@@ -5927,7 +5927,7 @@ PLX-36-004	c060				chempion
 PLX-36-005	c040	posud0		khvist								
 PLX-36-006	c060				chempion							
 PLX-36-007	dup:Едім				chempion							
-PLX-36-008	c030				chempion							
+PLX-36-008	c030			khvist								
 PLX-36-010	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-36-011	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-36-012	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -6073,8 +6073,8 @@ PLX-37-116	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30
 PLX-37-117	c050	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-37-118	c050	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-37-119	m5_new	posud0	Shopping_ads	ne_v_nayavnosti								
-PLX-37-121	c080	posud0	Shopping_ads	deshevyi								
-PLX-37-122	c100											
+PLX-37-121	c080				chempion							
+PLX-37-122	c100				chempion							
 PLX-37-123	dup:Едім	posud0	Shopping_ads	ne_v_nayavnosti								
 PLX-37-124	dup:Едім	posud0	Shopping_ads	ne_v_nayavnosti								
 PLX-37-127	c100	posud0		khvist								
@@ -6087,7 +6087,7 @@ PLX-37-133	c040	posud0	Shopping_ads	ne_v_rynku
 PLX-37-134	c040	posud0	Shopping_ads	deshevyi								
 PLX-37-135	c030				chempion							
 PLX-37-137	c020	posud0	Shopping_ads	ne_v_rynku								
-PLX-37-138	dup:Едім		Shopping_ads,Display_ads			stop						
+PLX-37-138	dup:Едім		Shopping_ads,Display_ads			cina						
 PLX-37-139	c060				chempion							
 PLX-37-140	c020	posud0	Shopping_ads	ne_v_rynku								
 PLX-37-141	c060	sklad			chempion							
@@ -6825,7 +6825,7 @@ PLX-70-011	c010	posud0	Shopping_ads	ne_v_rynku
 PLX-70-012	c030				chempion							
 PLX-70-015	c020	posud0	Shopping_ads	ne_v_rynku								
 PLX-70-017	c040	posud0		khvist								
-PLX-70-018	c080			khvist								
+PLX-70-018	c080	posud0		khvist								
 PLX-70-019	c020	posud0	Shopping_ads	ne_v_rynku								
 PLX-70-020	c010	posud0	Shopping_ads	ne_v_rynku								
 PLX-70-021	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
@@ -7652,7 +7652,7 @@ PLX-R-0273	c050	ads_zero		khvist
 PLX-R-0280	c050	posud0	Shopping_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 PLX-R-0305	c060	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-30T09:00+0300	
 PLX-R-0318	c060	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
-PLX-R-0362	c040	posud0		khvist								
+PLX-R-0362	c040			khvist								
 PLX-R-0363	c030	ads_zero			rozvidka							
 PLX-R-0393	c050	posud0	Shopping_ads	deshevyi								
 PLX-R-0395	c060	posud0		khvist								
@@ -9370,7 +9370,7 @@ PLX-СК-03-Ш-12	c030	posud0		khvist
 PLX-СК-03-Ш-13	c030	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 PLX-СК-03-Ш-14	c010	posud0		khvist								
 PLX-СК-03-Ш-15	c030	posud0		khvist								
-PLX-СК-03-Ш-16	c020											
+PLX-СК-03-Ш-16	c020	posud0		khvist								
 PLX-СК-03-Ш-17	c020	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 PLX-СК-03-Ш-18	c030	posud0		khvist								
 PLX-СК-03-Ш-19	c030	posud0		khvist								
@@ -11305,7 +11305,7 @@ amt-248013	c150	dorogi	Shopping_ads,Display_ads	drop_marzha
 amt-248237	c200	posud0	Shopping_ads,Display_ads	drop_marzha								
 amt-248240	c200	posud0	Shopping_ads,Display_ads	drop_t8								
 amt-248241	c200	dorogi	Shopping_ads,Display_ads	drop_t8								
-amt-248242	c150		Shopping_ads,Display_ads	drop_t8								
+amt-248242	c150	posud0	Shopping_ads,Display_ads	drop_t8								
 amt-248243	c200	posud0	Shopping_ads,Display_ads	drop_t8								
 amt-248244	c200	posud0	Shopping_ads,Display_ads	drop_t8								
 amt-248245	c200	posud0	Shopping_ads,Display_ads	drop_t8								
@@ -16009,7 +16009,7 @@ kk-0044	c300	posud0		khvist
 kk-0045	m0_norm	ads_zero	Shopping_ads,Display_ads	ne_v_nayavnosti								
 kk-0046	m0_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 kk-0047	m0_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
-kk-0048	c800				konv_google	prybutok						
+kk-0048	c800				chempion	prybutok						
 kk-0049	c150	ads_zero		khvist								
 kk-0050	c100	ads_zero			rozvidka							
 km-29390	c100	posud0	Shopping_ads	pid_zamovlennya							2026-12-30T09:00+0300	
@@ -19205,7 +19205,7 @@ lg-HP-S-5NDY	c250	posud0	Shopping_ads,Display_ads	drop_marzha
 lg-HP-SC-002-white	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-HP-SD-10	c200	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-HP-SD-3	c080	posud0	Shopping_ads,Display_ads	drop_marzha								
-lg-HP-SD-4	c150	posud0	Shopping_ads,Display_ads	drop_marzha								
+lg-HP-SD-4	c150		Shopping_ads,Display_ads	drop_marzha								
 lg-HP-SDHK-1	c150	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-HP-SDHK-11	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-HP-SDHK-12	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
@@ -20302,7 +20302,7 @@ lp-LP19469	c200	posud0	Shopping_ads,Display_ads	drop_marzha
 lp-LP19470	c250	posud0	Shopping_ads,Display_ads	drop_t5								
 lp-LP19472	c250		Shopping_ads,Display_ads	drop_t5								
 lp-LP19474	c080	posud0	Shopping_ads,Display_ads	drop_t5								
-lp-LP19481	c100	posud0	Shopping_ads,Display_ads	drop_marzha								
+lp-LP19481	c120		Shopping_ads,Display_ads	drop_marzha								
 lp-LP19482	c120	posud0	Shopping_ads,Display_ads	drop_marzha								
 lp-LP19483	c250	posud0	Shopping_ads,Display_ads	drop_t5								
 lp-LP19523	c060	posud0	Shopping_ads,Display_ads	drop_t5						LP19523		
@@ -20602,7 +20602,7 @@ lp-LP30698	m0_new	dorogi	Shopping_ads,Display_ads	drop_marzha						LP30698
 lp-LP30941	c050	posud0	Shopping_ads,Display_ads	drop_marzha								
 lp-LP31170	m0_new	dorogi	Shopping_ads,Display_ads	drop_marzha						LP31170		
 lp-LP31172	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						LP31172		
-lp-LP31173	c050	posud0	Shopping_ads,Display_ads	drop_t5						LP31173		
+lp-LP31173	c050	posud0	Shopping_ads,Display_ads	drop_marzha						LP31173		
 lp-LP31203	c250	posud0	Shopping_ads,Display_ads	drop_t5								
 lp-LP31204	c120	posud0	Shopping_ads,Display_ads	drop_t5								
 lp-LP31338	c080	posud0	Shopping_ads,Display_ads	drop_marzha						LP31338		
@@ -20982,7 +20982,7 @@ pm-39795	c150	posud0		khvist
 pm-39796	c150	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 pm-39797	c080	posud0	Shopping_ads	ne_v_rynku								
 pm-39798	c200	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
-pm-39800	c150				chempion							
+pm-39800	c150				chempion	cina						
 pm-39802	c080		Shopping_ads,Display_ads	khvist		stop						
 pm-39803	c100	ads_zero			rozvidka							
 pm-41196	c150	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
@@ -21055,7 +21055,7 @@ pns-4820176690463	c010	prof-no-ads	Shopping_ads,Display_ads	khvist			NongWoo Bio
 pns-4820176690500	c010	prof-no-ads	Shopping_ads,Display_ads	khvist			United Genetics					Насіння > Цибуля > Гібрид F1
 pns-4820176690517	m2_new	prof-no-ads	Shopping_ads,Display_ads	ne_v_nayavnosti			United Genetics					Насіння > Цибуля > Гібрид F1
 pns-4820176690555	m2_new	prof-no-ads	Shopping_ads,Display_ads	ne_v_nayavnosti			NongWoo Bio					Насіння > Перець > Гібрид F1
-pns-4820176690654	c010	prof-no-ads	Shopping_ads,Display_ads	khvist			NongWoo Bio					Насіння > Перець > Гібрид F1
+pns-4820176690654	c010	prof-no-ads	Shopping_ads,Display_ads		chempion		NongWoo Bio					Насіння > Перець > Гібрид F1
 pns-4820176690678	c010	prof-no-ads	Shopping_ads,Display_ads	khvist			United Genetics					Насіння > Огірок > Гібрид F1
 pns-4820176690685	c010	prof-no-ads	Shopping_ads,Display_ads	khvist			United Genetics					Насіння > Огірок > Гібрид F1
 pns-4820176690692	c010	prof-no-ads	Shopping_ads,Display_ads	khvist			Anseme					Насіння > Петрушка > Сорт
@@ -21474,7 +21474,7 @@ set-2680041384	c050	posud0		season_off
 set-482026594	c150				chempion							
 set-482027319	c150	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 set10-482019277	c080	ads_zero		khvist								
-set10-482027303	c300				chempion	prybutok						
+set10-482027303	c500				chempion	prybutok						
 set10-PLX-400-138	c040	posud0		khvist								
 set10-PLX-53-049	c080	posud0		khvist								
 set12-PLX-101372	c060	posud0		khvist								
@@ -30633,7 +30633,7 @@ vt-100209	c030	posud0	Shopping_ads	ne_v_rynku
 vt-100211	c040	posud0		khvist								
 vt-100213	c060	posud0		khvist								
 vt-100214	c060	posud0		khvist								
-vt-100300	c060	posud0	Shopping_ads	ne_v_rynku								
+vt-100300	c150											
 vt-100301BL	c080	posud0	Shopping_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 vt-100301WH	c120	posud0		khvist								
 vt-100302	m2_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -31387,7 +31387,7 @@ vt-26-242-057	m4_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti
 vt-26-247-013	m2_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-26-247-014	c040	posud0	Shopping_ads	ne_v_rynku								
 vt-26-247-029	c040	posud0	Shopping_ads	ne_v_rynku								
-vt-26-247-030	c060				chempion							
+vt-26-247-030	c030	posud0	Shopping_ads	ne_v_rynku								
 vt-26-247-031	c040	posud0	Shopping_ads	ne_v_rynku								
 vt-26-283-002	c050	posud0		khvist								
 vt-26-283-003	c040	ads_zero		khvist								
@@ -32777,7 +32777,7 @@ vt-AR0964	m2_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				3498
 vt-AR0967	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-AR0968	c050	posud0		khvist								
 vt-AR0969	c020	posud0	Shopping_ads	ne_v_rynku								
-vt-AR1009WL	c080	ads_zero	Shopping_ads,Display_ads	khvist								
+vt-AR1009WL	c080		Shopping_ads,Display_ads									
 vt-AR1015LB	c060	posud0		khvist								
 vt-AR1015LG	c120	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-30T09:00+0300	
 vt-AR1019LB	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -32793,7 +32793,7 @@ vt-AR1119SP	c030	posud0	Shopping_ads	ne_v_rynku
 vt-AR1121SP	c100	posud0		khvist								
 vt-AR1127SP	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-AR1136SP	c100	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-30T09:00+0300	
-vt-AR1143B	c150				chempion	prybutok						
+vt-AR1143B	c200				chempion	prybutok						
 vt-AR1210BRC	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-AR1210BRS	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-AR1212BRD	m5_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -32835,7 +32835,7 @@ vt-AR1375LP	c100	posud0	Shopping_ads	deshevyi
 vt-AR1403BB	m3_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				666				
 vt-AR1403DB	c060				chempion							
 vt-AR1403GB	c500				chempion	prybutok						
-vt-AR1403GR	c040							666				
+vt-AR1403GR	c040	posud0		khvist				666				
 vt-AR1403GRB	m2_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				666				
 vt-AR1403KB	c080	posud0		khvist								
 vt-AR1404GB	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				666				
@@ -33684,7 +33684,7 @@ vt-ARHB3503DB	m2_norm	ads_zero	Shopping_ads,Display_ads	ne_v_nayavnosti
 vt-ARHB3503EB	m2_norm	ads_zero	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-ARHB3503GB	m3_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-ARHB3503WB	m3_norm	ads_zero	Shopping_ads,Display_ads	ne_v_nayavnosti								
-vt-ARHB3601WB	c100	posud0			chempion			637				
+vt-ARHB3601WB	c060	posud0			chempion			637				
 vt-ARHB3605TB	m3_norm	ads_zero	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-ARHB3605WB	c120	posud0		khvist					0767637189156	ARHB3605WB		
 vt-ARHC2101BB	m2_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -34203,7 +34203,7 @@ vt-KM-0552	c500	posud0		khvist
 vt-KM-0553	c080	posud0	Shopping_ads	ne_v_rynku				1647				
 vt-KM-0560 IND	c080	posud0	Shopping_ads	ne_v_rynku				1647				
 vt-KM-0561 IND	m3_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
-vt-KM-0562 IND	c100			khvist				1647				
+vt-KM-0562 IND	c100				chempion			1647				
 vt-KM-0563	m2_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				659				
 vt-KM-0564	c060	posud0	Shopping_ads	ne_v_rynku				659				
 vt-KM-0565 IND	c080	posud0	Shopping_ads	ne_v_rynku				1647				
@@ -34403,7 +34403,7 @@ vt-KM-2038	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti					5903148928
 vt-KM-2039	c200	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-30T09:00+0300	
 vt-KM-2047	c120	posud0		khvist								
 vt-KM-2048	c060	posud0	Shopping_ads	ne_v_rynku								
-vt-KM-2049	c120				chempion							
+vt-KM-2049	c120				konv_google	cina						
 vt-KM-2049A	c060	posud0	Shopping_ads	ne_v_rynku								
 vt-KM-2051	c200	posud0		khvist								
 vt-KM-2052	c060	posud0	Shopping_ads	ne_v_rynku								
@@ -34749,7 +34749,7 @@ vt-KM-5085	c020	posud0	Shopping_ads	ne_v_rynku				3427
 vt-KM-5088	c010	posud0	Shopping_ads	ne_v_rynku								
 vt-KM-5089	c040	posud0		khvist				3685				
 vt-KM-5091	c020	posud0	Shopping_ads	ne_v_rynku								
-vt-KM-5092	c050	posud0			chempion			3156				
+vt-KM-5092	c020	ads_zero	Shopping_ads	ne_v_rynku				3156				
 vt-KM-5093	c040	posud0		khvist				6723				
 vt-KM-5094	c020	posud0	Shopping_ads	ne_v_rynku								
 vt-KM-5096	c040				chempion			3156				
@@ -35185,7 +35185,7 @@ vt-KM-9162	c030	posud0		khvist				661
 vt-KM-9163	c040	posud0		khvist				661				
 vt-KM-9170	c080	posud0		khvist				667				
 vt-KM-9171	c100	posud0		khvist				667				
-vt-KM-9172	c060				chempion							
+vt-KM-9172	c030	posud0	Shopping_ads	ne_v_rynku								
 vt-KM-9176	c060	posud0		khvist				3475				
 vt-KM-9177	c300	posud0		khvist				3475				
 vt-KM-9182	c080	posud0		khvist				3498				
@@ -35375,7 +35375,7 @@ vt-RB-2598-RD АКЦІЯ	c080	posud0		khvist
 vt-RB-4540-MT	c800				chempion	prybutok						
 vt-RG-5120/2	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-RG-5120/3	c010	posud0	Shopping_ads	ne_v_rynku								
-vt-RG-5120/4	c020											
+vt-RG-5120/4	c020				chempion							
 vt-RG-5120/6	m2_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-RG-5129	c030	posud0	Shopping_ads	ne_v_rynku								
 vt-RHOMBS  ZSP80	m0_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				6457				
@@ -35795,7 +35795,7 @@ xt-1485034645	c150	dorogi	Shopping_ads,Display_ads	drop_bez_reklamy
 xt-1485034647	c100	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485034653	m0_new	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485034654	m0_new	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
-xt-1485034655	c200	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
+xt-1485034655	c150		Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485034657	c200	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485034658	c200	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485034660	m0_new	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
