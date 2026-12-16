@@ -5,6 +5,6 @@
 
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
-| 07-001 | Ручка телескопічна метал 0,85 m - 1,5 m | https://edimik.com.ua/ruchka-teleskopichna-metal-085-m-15-m/ | 299 / є | 339 / немає | 2416302236 339.0 |
+| 0570 | Електрорулетка та лазерний далекомір 2 в 1 DT10 60 | https://edimik.com.ua/elektroruletka-ta-lazernyi-dalekomir-2-v-1-dt10-60-m/ | 3419 / є | 3590 / немає | 93566268 3590.0 |
 | 002-h | Аерозольний балон, DOMEX WHITE LINE, високотемпера | https://edimik.com.ua/aerozolnyi-balon-domex-white-line-vysokotemperaturna-sribna-121-400-ml/ | 339 / немає | 279 / є | PLX-WL121 279.0 |
 | 003-h | Аерозольний балон, DOMEX WHITE LINE, високотемпера | https://edimik.com.ua/aerozolnyi-balon-domex-white-line-vysokotemperaturna-chervona-124-400-ml/ | 339 / немає | 279 / є | PLX-WL124 279.0 |
