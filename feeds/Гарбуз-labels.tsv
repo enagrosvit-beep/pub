@@ -16,9 +16,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 00000969	c300	posud0		khvist								
 000023774	c010	posud0		khvist								
 0001	m3_hit		Shopping_ads,Display_ads	ne_v_nayavnosti				689				
-0002	c1200				chempion	prybutok						
-0003	c080	posud0		khvist								
-0004	c250	ads_zero	Shopping_ads	khvist								
+0002	c1200				chempion	prybutok		2988				
+0003	c080	posud0		khvist				2988				
+0004	c250	ads_zero	Shopping_ads	khvist				2988				
 0005	c080				chempion							
 0006	c080				chempion							
 0009	c080	posud0		khvist								
@@ -89,14 +89,14 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0082	c020			season_off	chempion							
 0083	c020	posud0		season_off								
 0084	c030	posud0		season_off								
-0087	c150	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-31T09:00+0300	
-0088	c200	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-31T09:00+0300	
+0087	c150	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				6381			2026-12-31T09:00+0300	
+0088	c200	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				6381			2026-12-31T09:00+0300	
 0089	c060	posud0		khvist				499894				
 0091	c060	posud0		khvist								
 0091-2	c150	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-31T09:00+0300	
-0092	c250			khvist								
-0093	m0_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
-0094	dup:Едім				chempion							
+0092	c250			khvist				974				
+0093	m0_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				974				
+0094	dup:Едім				chempion			974				
 0096	c060		Shopping_ads	season_off								
 0097	c060			season_off								
 0098	c100	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-31T09:00+0300	
@@ -179,11 +179,11 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0108783	c010	posud0			rozvidka							
 0108938	c030	posud0		season_off								
 0108951	c030	posud0			rozvidka							
-0109	c120	posud0		khvist								
+0109	c120	posud0		khvist				2277				
 0109082	c030	posud0		khvist								
-0110	c200	ads_zero			chempion	prybutok						
-0111	c500	posud0		khvist								
-0112	c500	dorogi	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-31T09:00+0300	
+0110	c200	ads_zero			chempion	prybutok		2277				
+0111	c500	posud0		khvist				2277				
+0112	c500	dorogi	Shopping_ads,Display_ads	pid_zamovlennya				2277			2026-12-31T09:00+0300	
 0116	c500				chempion	prybutok						
 0117	c300	dorogi	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-31T09:00+0300	
 0118	dup:Тиква		Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -212,7 +212,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0165	c030	profnasinnya		season_off								
 0168	dup:Тиква	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 0176	c040	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
-0177	c040	profnasinnya										
+0177	c040	profnasinnya		season_off								
 0178	c040	profnasinnya		season_off								
 0179	c030	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti							2026-12-31T09:00+0300	
 0179-1	c060	profnasinnya		pid_zamovlennya							2026-12-31T09:00+0300	
@@ -2352,9 +2352,9 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2341-1	c040	profnasinnya		season_off								
 2342	c150	posud0		season_off								
 2343	c200	posud0		season_off								
-2344	c120	posud0		khvist								
-2345	c120	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-31T09:00+0300	
-2346	c150	posud0		khvist								
+2344	c120	posud0		khvist				974				
+2345	c120	posud0	Shopping_ads,Display_ads	pid_zamovlennya				974			2026-12-31T09:00+0300	
+2346	c150	posud0		khvist				974				
 2347	c150				chempion							
 2348	c020			season_off	chempion							
 2349	c010	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2026-12-31T09:00+0300	
@@ -3713,7 +3713,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 482019699	c050	posud0		season_off								
 482019709	c030			season_off								
 482019737	c010		Shopping_ads	season_off								
-482019753	c010	ads_zero										
+482019753	c010	ads_zero	Shopping_ads	season_off								
 482019754	c080	sklad		khvist								
 482019755	c060	sklad		khvist								
 482019756	c060	sklad		khvist								
@@ -11494,7 +11494,7 @@ amt-243537	c150	dorogi	Shopping_ads,Display_ads	drop_marzha
 amt-243539	c200	dorogi	Shopping_ads,Display_ads	drop_marzha								
 amt-243541	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						243541		
 amt-243545	c200	posud0	Shopping_ads,Display_ads	drop_marzha						243545		
-amt-243548	c200	posud0	Shopping_ads,Display_ads	drop_marzha						243548		
+amt-243548	c200	posud0	Shopping_ads,Display_ads	drop_marzha								
 amt-243550	c200	posud0	Shopping_ads,Display_ads	drop_marzha								
 amt-243551	c200	posud0	Shopping_ads,Display_ads	drop_marzha								
 amt-243552	c250	dorogi	Shopping_ads,Display_ads	drop_marzha								
@@ -21298,7 +21298,7 @@ lp-LP43750	m0_new	dorogi	Shopping_ads,Display_ads	drop_marzha						LP43750
 lp-LP43751	c150	dorogi	Shopping_ads,Display_ads	drop_t5						LP43751		
 lp-LP43752	c150	dorogi	Shopping_ads,Display_ads	drop_t5						LP43752		
 lp-LP43853	c030	posud0	Shopping_ads,Display_ads	drop_marzha						LP43853		
-lp-LP43950	c150	dorogi	Shopping_ads,Display_ads	drop_marzha								
+lp-LP43950	c150	dorogi	Shopping_ads,Display_ads	drop_marzha						LP43950		
 lp-LP44035	c250	dorogi	Shopping_ads,Display_ads	drop_t5								
 lp-LP4420	c030		Shopping_ads,Display_ads	drop_marzha								
 lp-LP4428	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
