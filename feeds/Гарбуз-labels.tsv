@@ -330,7 +330,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 0299	c020	posud0		khvist								
 03-009	c030	posud0	Shopping_ads	ne_v_rynku								
 03-010	c060	posud0		khvist								
-03-012	c050		Shopping_ads,Display_ads	ne_v_prajsi								
+03-012	c050	sklad			chempion							
 0300	c030		Shopping_ads,Display_ads	pid_zamovlennya				505295			2027-01-03T09:00+0300	
 0302	m0_new		Shopping_ads,Display_ads	ne_v_nayavnosti				4928				
 0303	c150	ads_zero	Shopping_ads	khvist		stop		4714				
@@ -5438,7 +5438,7 @@ PLX-15-147-02	c060	posud0		khvist
 PLX-15-148-AB-L	c060	posud0		khvist								
 PLX-15-148-AB-R	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-15-148-SN-L	c060	posud0		khvist								
-PLX-15-148-SN-R	c060	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
+PLX-15-148-SN-R	c060	posud0		khvist								
 PLX-15-15-003	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-15-15-004	c060	posud0		khvist								
 PLX-15-15-008	c060	posud0	Shopping_ads,Display_ads	khvist		stop						
@@ -5452,7 +5452,7 @@ PLX-15-161-001	c060	posud0		khvist
 PLX-15-161-002	c080				chempion						2027-01-03T09:00+0300	
 PLX-15-161-003	c050	posud0		khvist								
 PLX-15-162-001	c060	posud0		khvist								
-PLX-15-164-001	c060	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
+PLX-15-164-001	c060	posud0		khvist								
 PLX-15-164-002	c060	posud0		khvist								
 PLX-15-164-003	c060	posud0		khvist								
 PLX-15-164-004	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -5476,13 +5476,13 @@ PLX-15-180-002	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-0
 PLX-15-180-003	dup:Едім	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-15-180-004	c060		Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-15-180-006	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
-PLX-15-181-001	c060	posud0		khvist								
+PLX-15-181-001	c060	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-15-181-002	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-15-181-003	c050		Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-15-181-004	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-15-181-006	dup:Едім	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-15-182-002	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
-PLX-15-182-003	c060	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
+PLX-15-182-003	c060	posud0		khvist								
 PLX-15-182-004	c060	posud0		khvist								
 PLX-15-182-006	c060	posud0		khvist								
 PLX-15-182-SN/PB	m4_norm	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -5666,7 +5666,7 @@ PLX-17-006	dup:Едім				chempion					17-006
 PLX-17-007	c020	posud0		khvist						17-007		
 PLX-17-008	dup:Едім				chempion					17-008		
 PLX-17-019	c020	posud0	Shopping_ads	ne_v_rynku						17-019		
-PLX-17937	c060	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
+PLX-17937	c060	posud0		khvist								
 PLX-17938	c030	posud0	Shopping_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-17984	c030	posud0		khvist								
 PLX-17996	c030	posud0		khvist								
@@ -5787,7 +5787,7 @@ PLX-201236	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti
 PLX-20157	c010	posud0		khvist								
 PLX-20158	c010	posud0		khvist								
 PLX-20159	c030	posud0		khvist								
-PLX-20160	c020	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
+PLX-20160	c020	posud0		khvist								
 PLX-20161	c010	posud0		khvist								
 PLX-20162	c010	posud0		khvist								
 PLX-20163	c010	posud0		khvist								
@@ -5796,7 +5796,7 @@ PLX-20165	c020	posud0		khvist
 PLX-20166	c010	posud0		khvist								
 PLX-20167	c010	posud0		khvist								
 PLX-20168	c030	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
-PLX-20169	c020	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
+PLX-20169	c010	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-20170	c020	posud0		khvist								
 PLX-20171	c020	posud0		khvist								
 PLX-20172	c030	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
@@ -5831,7 +5831,7 @@ PLX-20278	c020	posud0	Shopping_ads	ne_v_rynku
 PLX-20279	c030	posud0		khvist								
 PLX-20280	c040	posud0		khvist								
 PLX-20288	c010	posud0	Shopping_ads	ne_v_rynku								
-PLX-20293	c030	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
+PLX-20293	c030	posud0		khvist								
 PLX-204-160	c030	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-20437	c030	posud0	Shopping_ads	ne_v_rynku				1027				
 PLX-20445	c040	posud0		khvist								
@@ -5846,9 +5846,9 @@ PLX-20515	c010	posud0		khvist
 PLX-20516	c010	posud0		khvist								
 PLX-20518	c010	sklad		khvist								
 PLX-20519	c010	posud0		khvist								
-PLX-20521	c010	posud0	Shopping_ads	ne_v_rynku								
+PLX-20521	c010	posud0	Shopping_ads	ne_v_prajsi								
 PLX-20523	c010	posud0		khvist								
-PLX-20524	c010	posud0		khvist								
+PLX-20524	c010	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-20526	c010	posud0		khvist								
 PLX-20563	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-206-310	c050	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
@@ -6120,7 +6120,7 @@ PLX-29-014	c030	posud0		khvist
 PLX-29-015	c020	posud0	Shopping_ads	ne_v_rynku								
 PLX-29-016	c040	posud0		khvist								
 PLX-29-017	c050	posud0		khvist								
-PLX-29125	c030	posud0	Shopping_ads	pid_zamovlennya							2027-01-03T09:00+0300	
+PLX-29125	c020	posud0	Shopping_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-2957	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-2962	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-299	c040	posud0		khvist								
@@ -6363,7 +6363,7 @@ PLX-32-023	c010	posud0	Shopping_ads	ne_v_rynku				1753
 PLX-32-024	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-32-025	c020	ads_zero	Shopping_ads	ne_v_rynku								
 PLX-32-026	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti				1753				
-PLX-32-028	c030	posud0	Shopping_ads	ne_v_rynku								
+PLX-32-028	c030	posud0	Shopping_ads	ne_v_prajsi								
 PLX-32-030	c030		Shopping_ads	ne_v_rynku								
 PLX-32-031	c030	posud0	Shopping_ads	ne_v_rynku								
 PLX-32-034	c020	posud0	Shopping_ads	ne_v_rynku								
@@ -6453,7 +6453,7 @@ PLX-33187	c060	posud0	Shopping_ads,Display_ads	khvist		stop
 PLX-33188	c050	posud0		khvist								
 PLX-33191	c050	posud0		khvist								
 PLX-33195	c030	posud0		khvist								
-PLX-33196	c020	posud0	Shopping_ads	pid_zamovlennya							2027-01-03T09:00+0300	
+PLX-33196	c010	posud0	Shopping_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-33197	c030	posud0	Shopping_ads	ne_v_rynku								
 PLX-33198	c030	posud0	Shopping_ads	ne_v_rynku								
 PLX-33199	c020	posud0	Shopping_ads	ne_v_rynku								
@@ -6464,7 +6464,7 @@ PLX-33266	c010	posud0		khvist
 PLX-33267	c010	posud0	Shopping_ads	ne_v_rynku								
 PLX-33269	c010	ads_zero	Shopping_ads,Display_ads	khvist		stop						
 PLX-33271	c010	posud0		khvist								
-PLX-33273	c030	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
+PLX-33273	c020	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-33274	c010	posud0	Shopping_ads	ne_v_rynku								
 PLX-33275	c010	posud0		khvist								
 PLX-33277	c010	posud0		khvist								
@@ -6637,7 +6637,7 @@ PLX-35638	c020	posud0		khvist
 PLX-35649	c020	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-35650	c030	posud0		khvist								
 PLX-35651	c020	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
-PLX-35652	c020	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
+PLX-35652	c020	posud0		khvist								
 PLX-35653	c020	posud0		khvist								
 PLX-35654	c030	posud0		khvist								
 PLX-3567	c040	posud0		khvist								
@@ -6792,9 +6792,9 @@ PLX-37-105	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03
 PLX-37-106	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-37-107	c030	posud0	Shopping_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-37-108	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
-PLX-37-109	c080	posud0		khvist								
+PLX-37-109	c060	posud0		khvist								
 PLX-37-110	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
-PLX-37-111	c030	posud0	Shopping_ads	ne_v_rynku								
+PLX-37-111	c020	posud0	Shopping_ads	ne_v_rynku								
 PLX-37-112	c030	posud0	Shopping_ads	ne_v_rynku								
 PLX-37-113	c060	posud0		khvist								
 PLX-37-114	c060	posud0		khvist								
@@ -7197,7 +7197,7 @@ PLX-51-059	c020	posud0	Shopping_ads	ne_v_rynku
 PLX-51-060	c010				chempion							
 PLX-51-061	c020	posud0	Shopping_ads	ne_v_rynku								
 PLX-51-062	c030	posud0		khvist								
-PLX-51-063	c030	posud0	Shopping_ads	ne_v_rynku								
+PLX-51-063	c030	posud0	Shopping_ads	ne_v_prajsi								
 PLX-51-064	c030	posud0		khvist								
 PLX-51-065	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-51-066	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -7812,7 +7812,7 @@ PLX-90025801	c050	posud0		khvist
 PLX-90025802	c060	posud0		khvist								
 PLX-90025803	c030	posud0	Shopping_ads	ne_v_rynku								
 PLX-90025929	c060	posud0		khvist								
-PLX-90025931	c050	posud0		khvist								
+PLX-90025931	c050	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-90025932	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-90025934	c050	posud0			chempion							
 PLX-90025949	c030	posud0		khvist								
@@ -8027,8 +8027,8 @@ PLX-CL100200	c080	posud0		khvist
 PLX-CL150200	c080	posud0		khvist								
 PLX-CL200200	c080	posud0		khvist								
 PLX-D-0030	c050	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
-PLX-D-0031	c050	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
-PLX-D-0032	m3_norm	ads_zero	Shopping_ads,Display_ads	ne_v_nayavnosti		stop						
+PLX-D-0031	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
+PLX-D-0032	m2_norm	ads_zero	Shopping_ads,Display_ads	ne_v_nayavnosti		stop						
 PLX-D-03-101	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-D-03-102	c060		Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-D-03-103	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
@@ -8441,7 +8441,7 @@ PLX-R-0910	c020	posud0		khvist
 PLX-R-0911	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-R-0912	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-R-0913	c040	posud0		khvist								
-PLX-R-0914	c040	posud0		khvist								
+PLX-R-0914	c030	posud0		khvist								
 PLX-R-0915	c040	posud0		khvist								
 PLX-R-0948	c060	posud0	Shopping_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-R-0949	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -8917,7 +8917,7 @@ PLX-НФ-00000628	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti
 PLX-НФ-00000629	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-НФ-00000630	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-НФ-00000631	m3_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
-PLX-НФ-00000648	c080	posud0		khvist								
+PLX-НФ-00000648	c080	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-НФ-00000649	c080	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-НФ-00000650	c100	posud0		khvist								
 PLX-НФ-00000651	c100	posud0		khvist								
@@ -8925,8 +8925,8 @@ PLX-НФ-00000652	c120	posud0	Shopping_ads,Display_ads	pid_zamovlennya							202
 PLX-НФ-00000653	c100	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-НФ-00000654	c100	posud0		khvist								
 PLX-НФ-00000656	c100	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
-PLX-НФ-00000657	c120	posud0		khvist								
-PLX-НФ-00000658	c120	posud0		khvist								
+PLX-НФ-00000657	c120	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
+PLX-НФ-00000658	c120	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-НФ-00000659	c120	posud0		khvist								
 PLX-НФ-00000660	c030	posud0		khvist								
 PLX-НФ-00000661	c020	posud0		khvist								
@@ -9174,7 +9174,7 @@ PLX-НФ-00001133	c050	posud0		khvist
 PLX-НФ-00001134	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-НФ-00001135	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-НФ-00001137	c080	posud0		khvist								
-PLX-НФ-00001138	c060	posud0		khvist								
+PLX-НФ-00001138	c060	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-НФ-00001139	c060	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-НФ-00001141	c010	posud0		khvist								
 PLX-НФ-00001142	c010	posud0		khvist								
@@ -9743,7 +9743,7 @@ PLX-НФ-00002520	c080	posud0		khvist
 PLX-НФ-00002521	c080	posud0		khvist								
 PLX-НФ-00002522	c080	posud0		khvist								
 PLX-НФ-00002523	c080	posud0		khvist								
-PLX-НФ-00002526	c100	posud0		khvist								
+PLX-НФ-00002526	c100	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-НФ-00002527	c100	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 PLX-НФ-00002528	c050	posud0		khvist								
 PLX-НФ-00002529	c120	posud0		khvist								
@@ -19543,7 +19543,7 @@ lg-12MBML	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						12MBML
 lg-12MBW	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						12MBW		
 lg-12MBY	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						12MBY		
 lg-12MWBL	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						12MWBL		
-lg-12MWML	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_marzha						12MWML		
+lg-12MWML	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						12MWML		
 lg-12MWW	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						12MWW		
 lg-12MWY	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						12MWY		
 lg-14190301	c150	posud0	Shopping_ads,Display_ads	drop_marzha								
@@ -19630,7 +19630,7 @@ lg-2026-CR-3-2	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha
 lg-2026-CR-3-3	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-2026-CR-3-5	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-2026-CR-3-6	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
-lg-2026-CR-3-7	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_marzha								
+lg-2026-CR-3-7	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-2026-CR-3-8	c200	posud0	Shopping_ads,Display_ads	drop_t5								
 lg-2026-CR-3-9	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-20MBBL	c250	posud0	Shopping_ads,Display_ads	drop_t5						20MBBL		
@@ -19672,7 +19672,7 @@ lg-281233001	c100	posud0	Shopping_ads,Display_ads	drop_marzha
 lg-28124201	c100	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-28124203			Shopping_ads,Display_ads	drop_bez_reklamy								
 lg-28124303	c100	posud0	Shopping_ads,Display_ads	drop_marzha								
-lg-28124400	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_marzha								
+lg-28124400	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-28124499	c100	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-28124500	c100	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-290043	c100	posud0	Shopping_ads,Display_ads	drop_marzha								
@@ -19747,7 +19747,7 @@ lg-50MBBL	c300	posud0	Shopping_ads,Display_ads	drop_t5						50MBBL
 lg-50MBML	c300	posud0	Shopping_ads,Display_ads	drop_t5						50MBML		
 lg-50MBW	c300	posud0	Shopping_ads,Display_ads	drop_t5						50MBW		
 lg-50MBY	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						50MBY		
-lg-50MWBL	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_marzha						50MWBL		
+lg-50MWBL	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha						50MWBL		
 lg-50MWML	c300	posud0	Shopping_ads,Display_ads	drop_t5						50MWML		
 lg-50MWW	c300	posud0	Shopping_ads,Display_ads	drop_t5						50MWW		
 lg-50MWY	c300	posud0	Shopping_ads,Display_ads	drop_t5						50MWY		
@@ -21334,7 +21334,7 @@ lg-HP-4-32S	c060	posud0	Shopping_ads,Display_ads	drop_marzha
 lg-HP-4-33M	c060	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-HP-4-34L	c060	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-HP-4-37S	c050	posud0	Shopping_ads,Display_ads	drop_marzha								
-lg-HP-4-38M	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_marzha								
+lg-HP-4-38M	m0_new	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-HP-4-39L	c060	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-HP-4-3L	c100	posud0	Shopping_ads,Display_ads	drop_marzha								
 lg-HP-4-401B	c250	dorogi	Shopping_ads,Display_ads	drop_marzha								
@@ -38879,7 +38879,7 @@ vt-V-220D	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti
 vt-V-230B	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-03T09:00+0300	
 vt-V1097	m2_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 vt-V12CPGr	c300	posud0		season_off					4823082536740	V12CPGr		
-vt-V12СР	c250	posud0		season_off					4823082534395	V12СР		
+vt-V12СР	c250	posud0							4823082534395	V12СР		
 vt-V15	c300	posud0	Shopping_ads,Display_ads	pid_zamovlennya				657			2027-01-03T09:00+0300	
 vt-V15СР	c150	posud0		season_off				657				
 vt-V15СРGr	c120	posud0		cina_vid_4000					4823082540907			
@@ -39139,7 +39139,7 @@ xt-1485033604	c080	posud0	Shopping_ads,Display_ads	drop_bez_reklamy
 xt-1485033625	m0_new	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485033626	m0_new	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485033627	m0_new	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
-xt-1485033630	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
+xt-1485033630	m0_new	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485033631	m0_new	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485033632	c060	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
 xt-1485033634	dup:Тиква	posud0	Shopping_ads,Display_ads	drop_bez_reklamy								
