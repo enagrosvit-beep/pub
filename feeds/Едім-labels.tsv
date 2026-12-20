@@ -121,10 +121,10 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 03-007	dup:Тиква	posud0		khvist			1300	
 03-008	dup:Тиква	posud0	Shopping_ads	ne_v_rynku			1300	
 03-01-002	c100	stop	Shopping_ads,Display_ads	khvist			5707	
-03-01-005	c400	prybutok			konv_google		5707	
+03-01-005	c400	prybutok					5707	
 03-010	dup:Гарбуз	posud0		khvist			1300	
 03-011	dup:Тиква				chempion		1300	
-03-012	dup:Гарбуз				chempion		1300	
+03-012	dup:Гарбуз			khvist			1300	
 03-03-001	dup:Гарбуз	posud0		khvist			5707	
 03-03-002	dup:Гарбуз	posud0		khvist			5707	
 03-03-006	dup:Гарбуз	posud0			rozvidka		5707	
@@ -535,7 +535,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 101-085	dup:Тиква	posud0		khvist			2212	
 101-086	dup:Гарбуз	posud0		khvist			2212	
 101-087	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya			2212	2027-01-03T09:00+0300
-101-088	dup:Гарбуз				chempion		2212	
+101-088	dup:Гарбуз			khvist			2212	
 101-090	c120			khvist			2212	
 101-091	c120	posud0		khvist			2212	
 101-092	dup:Гарбуз	posud0		khvist			2212	
@@ -719,8 +719,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 1490	dup:Тиква	posud0	Shopping_ads,Display_ads	pid_zamovlennya			2802	2027-01-03T09:00+0300
 1491	c060	posud0			rozvidka		1450	
 1492	dup:Гарбуз	posud0		khvist			2181	
-15-001	dup:Гарбуз				chempion		1774	
-15-002	dup:Гарбуз				chempion		1774	
+15-001	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
+15-002	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
 15-003	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
 15-004	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
 15-01-002	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			4698	2027-01-03T09:00+0300
@@ -894,7 +894,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 17-003	dup:Гарбуз	posud0		khvist			1774	
 17-004	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
 17-005	dup:Гарбуз			khvist			1774	
-17-006	c020				chempion		1774	
+17-006	c030			khvist			1774	
 17-007	dup:Гарбуз	posud0			rozvidka		1774	
 17-008	c030	stop	Shopping_ads,Display_ads		chempion		1774	
 1724	dup:Гарбуз	prybutok	Shopping_ads,Display_ads	pid_zamovlennya			2802	2027-01-03T09:00+0300
@@ -924,7 +924,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 18-08-010	dup:Гарбуз				chempion			2027-01-03T09:00+0300
 18-08-011	dup:Гарбуз		Shopping_ads,Display_ads				8470	
 18-08-012	dup:Гарбуз		Shopping_ads,Display_ads	pid_zamovlennya			8470	2027-01-03T09:00+0300
-18-08-013	dup:Гарбуз		Shopping_ads,Display_ads				8470	
+18-08-013	dup:Гарбуз	cina	Shopping_ads,Display_ads				8470	
 18-08-014	dup:Гарбуз	posud0		khvist			8470	
 1841	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			3240	2027-01-03T09:00+0300
 1842	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			2802	2027-01-03T09:00+0300
@@ -975,7 +975,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2017	dup:Тиква	posud0	Shopping_ads	ne_v_rynku			2802	
 2019	dup:Тиква	posud0		khvist			2802	
 2020	dup:Тиква	posud0		khvist			2802	
-2023	c040				chempion		2802	
+2023	c060	posud0		khvist			2802	
 2024	dup:Гарбуз	ads_zero		khvist			2802	
 2031	dup:Гарбуз	posud0		khvist			2802	
 2032	dup:Гарбуз	posud0		khvist			1202	
@@ -1015,7 +1015,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2123	dup:Гарбуз	posud0		khvist			1193	
 2124	dup:Гарбуз			khvist			1193	
 2133	dup:Гарбуз	ads_zero	Shopping_ads,Display_ads	pid_zamovlennya			1469	2027-01-03T09:00+0300
-2134	dup:Гарбуз				chempion		1202	
+2134	dup:Гарбуз			khvist			1202	
 214-160	dup:Гарбуз	posud0		khvist			1367	
 214-260	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1367	2027-01-03T09:00+0300
 2149	dup:Гарбуз		Shopping_ads	ne_v_rynku			2181	
@@ -1108,7 +1108,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 24-010	c030	posud0		khvist			502992	
 24-011	c030	posud0		khvist			502992	
 240	dup:Гарбуз	posud0		khvist			7020	
-2400	c100	prybutok			chempion		2181	
+2400	c050	prybutok			chempion		2181	
 2401	c060	posud0		khvist			1774	
 2402	dup:Тиква	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1774	2027-01-03T09:00+0300
 2404	dup:Тиква			khvist			1300	
@@ -1146,7 +1146,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 25-019	c030				chempion		1632	
 25-020	dup:Тиква				chempion		1632	
 25-084	dup:Гарбуз			khvist			1632	
-25-114	dup:Тиква				chempion		1632	
+25-114	dup:Тиква	posud0		khvist			1632	
 25-116	dup:Тиква	posud0		khvist			1632	
 25-117	dup:Тиква	posud0		khvist			1632	
 2505	dup:Тиква	posud0		khvist			1202	
@@ -1303,7 +1303,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3-020-001	c040	cina			chempion		499981	
 3-020-002	c400	prybutok			chempion		499981	
 3-022-001	dup:Гарбуз	ads_zero			rozvidka		499981	
-3-022-002	c060	cina			chempion		499981	
+3-022-002	c060	stop			chempion		499981	
 3-046-001	dup:Гарбуз	posud0		khvist			4696	
 3-046-007	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			4696	2027-01-03T09:00+0300
 3-046-008	c120		Shopping_ads,Display_ads	pid_zamovlennya			4696	2027-01-03T09:00+0300
@@ -1415,7 +1415,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 3156	dup:Гарбуз			khvist			1832	
 3157	dup:Гарбуз	posud0		khvist			1832	
 3158	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1832	2027-01-03T09:00+0300
-32-001	dup:Гарбуз	stop	Shopping_ads,Display_ads		chempion		4073	
+32-001	dup:Гарбуз	stop	Shopping_ads,Display_ads	khvist			4073	
 32-002	dup:Гарбуз	posud0	Shopping_ads	pid_zamovlennya			4073	2027-01-03T09:00+0300
 32-003	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			4073	
 32-004	dup:Гарбуз	posud0		khvist			4073	
@@ -1882,7 +1882,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 482018908	dup:Тиква			cina_vid_4000				
 482018916	dup:Гарбуз			khvist				
 482018918	dup:Тиква			khvist				
-482018920	dup:Гарбуз				chempion			
+482018920	dup:Гарбуз			khvist				
 482018922	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			2713	2027-01-03T09:00+0300
 482018924	dup:Гарбуз				rozvidka		2713	
 482018928	dup:Тиква		Shopping_ads,Display_ads	ne_v_nayavnosti			3086	
@@ -1907,7 +1907,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 482019271	c100		Shopping_ads,Display_ads	pid_zamovlennya			503740	2027-01-03T09:00+0300
 482019277	c650	prybutok			chempion		630	
 482019278	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			2713	
-482019320	dup:Гарбуз	stop			chempion		4975	
+482019320	dup:Гарбуз			khvist			4975	
 482019323	dup:Тиква		Shopping_ads,Display_ads	ne_v_nayavnosti			4975	
 482019325	dup:Тиква	stop		cina_vid_4000				
 482019326	dup:Тиква	ads_zero		cina_vid_4000				
@@ -1969,7 +1969,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 5074	dup:Гарбуз	posud0		khvist			2181	
 51-001	dup:Тиква	posud0	Shopping_ads	ne_v_rynku			1203	
 51-002	dup:Тиква	posud0		khvist			1203	
-51-003	dup:Тиква		Shopping_ads,Display_ads	ne_v_nayavnosti			1203	
+51-003	dup:Тиква	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti			1203	
 51-004	dup:Тиква	posud0	Shopping_ads	ne_v_rynku			1203	
 51-005	dup:Тиква	posud0	Shopping_ads	ne_v_rynku			1203	
 51-006	dup:Тиква	posud0		khvist			1203	
@@ -2007,7 +2007,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 51-051	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1203	2027-01-03T09:00+0300
 51-052	dup:Тиква	posud0		khvist			1203	
 51-054	c150	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1203	2027-01-03T09:00+0300
-51-055	dup:Гарбуз				chempion		1203	
+51-055	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1203	
 51-056	dup:Гарбуз	posud0		khvist			1203	
 51-057	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1203	
 51-058	dup:Тиква			khvist			1203	
@@ -2031,8 +2031,8 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 5301-6130	dup:Гарбуз			khvist			7020	
 5301-650	dup:Гарбуз	posud0		khvist			7020	
 5301-690	dup:Гарбуз	posud0		khvist			7020	
-5301-8160	dup:Гарбуз				chempion		7020	
-5301-8230	dup:Гарбуз				chempion		7020	
+5301-8160	dup:Гарбуз	posud0		khvist			7020	
+5301-8230	dup:Гарбуз	posud0		khvist			7020	
 5399	dup:Гарбуз			khvist			2181	
 54-001	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			499860	
 54-002	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			499860	
@@ -2323,7 +2323,7 @@ PLX-03-009	c100	posud0		khvist			1300
 PLX-03-01-001	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			500054	2027-01-03T09:00+0300
 PLX-03-010	c080	posud0			rozvidka		1300	
 PLX-03-011	dup:Гарбуз				chempion		1300	
-PLX-03-012	c100				chempion		1300	
+PLX-03-012	c100	posud0		khvist			1300	
 PLX-03-03-001	dup:Гарбуз	posud0		khvist			500054	
 PLX-03-03-002	dup:Гарбуз	posud0		khvist			500054	
 PLX-03-03-006	dup:Гарбуз	posud0		khvist			500054	
@@ -2659,7 +2659,7 @@ PLX-10-697	dup:Гарбуз	posud0		khvist			499947
 PLX-100-004	dup:Гарбуз				chempion		1774	
 PLX-100-005	c060	posud0		khvist			1774	
 PLX-100-005с	dup:Гарбуз	posud0		khvist			3944	
-PLX-100-006	c050				chempion		1774	
+PLX-100-006	c050	posud0		khvist			1774	
 PLX-100-007	c030	posud0	Shopping_ads	ne_v_rynku			1774	
 PLX-100-008	c060	posud0		khvist			1774	
 PLX-100-008с	dup:Гарбуз	posud0		khvist			3944	
@@ -2854,7 +2854,7 @@ PLX-101-084	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			2878
 PLX-101-085	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			2878	
 PLX-101-086	dup:Гарбуз	posud0		khvist			2878	
 PLX-101-087	dup:Гарбуз	posud0	Shopping_ads	pid_zamovlennya		Polax	2878	2027-01-03T09:00+0300
-PLX-101-088	dup:Гарбуз	prybutok			chempion		2878	
+PLX-101-088	dup:Гарбуз	prybutok		khvist			2878	
 PLX-101-090	dup:Гарбуз	posud0		khvist			2878	
 PLX-101-091	dup:Гарбуз	ads_zero		khvist			2878	
 PLX-101-092	dup:Гарбуз	posud0		khvist			2878	
@@ -3023,7 +3023,7 @@ PLX-1018	c060	posud0		khvist			1356
 PLX-101824	dup:Гарбуз	posud0		khvist			503777	
 PLX-101829	dup:Гарбуз	posud0		khvist			503777	
 PLX-101849	dup:Гарбуз	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti		DroGO	6928	
-PLX-101850	dup:Гарбуз	ads_zero		khvist			6928	
+PLX-101850	dup:Гарбуз	posud0		khvist			6928	
 PLX-101851	dup:Гарбуз	posud0		khvist			6928	
 PLX-101852	dup:Гарбуз	stop	Shopping_ads	khvist			6928	
 PLX-101857	dup:Гарбуз	posud0		khvist			3944	
@@ -3204,7 +3204,7 @@ PLX-12-949	dup:Гарбуз	posud0		khvist			630
 PLX-12-950	dup:Гарбуз	posud0			rozvidka		630	
 PLX-12-951	dup:Гарбуз	posud0		khvist			630	
 PLX-12-952	dup:Гарбуз	stop	Shopping_ads,Display_ads	ne_v_rynku			4988	
-PLX-120	c050	stop	Shopping_ads,Display_ads		chempion		1774	2027-01-03T09:00+0300
+PLX-120	c050	stop	Shopping_ads,Display_ads	pid_zamovlennya			1774	2027-01-03T09:00+0300
 PLX-120-020	dup:Гарбуз	posud0		khvist			3944	
 PLX-120-025	dup:Гарбуз	posud0		khvist			3944	
 PLX-120-028	dup:Гарбуз	posud0		khvist			3944	
@@ -3315,7 +3315,7 @@ PLX-1457	c040	posud0		khvist			7020
 PLX-1460	c020	posud0	Shopping_ads,Display_ads	pid_zamovlennya			3240	2027-01-03T09:00+0300
 PLX-1462	c030	posud0		khvist			1832	
 PLX-1464	c040	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1832	2027-01-03T09:00+0300
-PLX-1469	c050	prybutok			chempion		1205	2027-01-03T09:00+0300
+PLX-1469	c050	prybutok	Shopping_ads,Display_ads	pid_zamovlennya			1205	2027-01-03T09:00+0300
 PLX-1473	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti			2198	
 PLX-148	dup:Гарбуз	posud0		khvist			1974	
 PLX-14878	dup:Гарбуз	posud0		khvist			1171	
@@ -3324,8 +3324,8 @@ PLX-148925	dup:Гарбуз	posud0		khvist			6343
 PLX-149190	dup:Гарбуз	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti			500054	
 PLX-149191	dup:Гарбуз	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti			500054	
 PLX-149199	dup:Гарбуз	posud0		khvist			500054	
-PLX-15-001	dup:Гарбуз				chempion		1774	
-PLX-15-002	dup:Гарбуз				chempion		1774	
+PLX-15-001	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
+PLX-15-002	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
 PLX-15-003	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
 PLX-15-004	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
 PLX-15-01-001	c100	posud0		khvist			6343	
@@ -3590,7 +3590,7 @@ PLX-17-002	dup:Гарбуз	posud0		khvist			1774
 PLX-17-003	dup:Гарбуз	stop	Shopping_ads,Display_ads	khvist			1774	
 PLX-17-004	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
 PLX-17-005	dup:Гарбуз	posud0		khvist			1774	
-PLX-17-006	c020				chempion		1774	
+PLX-17-006	c020	ads_zero	Shopping_ads	khvist			1774	
 PLX-17-007	dup:Гарбуз	posud0		khvist			1774	
 PLX-17-008	c030				chempion		1774	
 PLX-17-019	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1774	
@@ -3620,7 +3620,7 @@ PLX-18-08-009	c050	ads_zero	Shopping_ads	khvist			6343
 PLX-18-08-010	c050	posud0			chempion		6343	
 PLX-18-08-011	c080				chempion		6343	
 PLX-18-08-012	c060		Shopping_ads,Display_ads	pid_zamovlennya			6343	2027-01-03T09:00+0300
-PLX-18-08-013	c080	posud0			chempion		6343	
+PLX-18-08-013	c080	cina			chempion		6343	
 PLX-18-08-014	c060	posud0		khvist			6343	
 PLX-18000	dup:Гарбуз	ads_zero		khvist			6343	
 PLX-18003	dup:Гарбуз	posud0		khvist			6343	
@@ -3991,7 +3991,7 @@ PLX-25-013	dup:Гарбуз	posud0		khvist			1958
 PLX-25-017	c030	posud0	Shopping_ads	ne_v_rynku			1632	
 PLX-25-018	dup:Гарбуз	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti			1632	
 PLX-25-020	c100				chempion		1632	
-PLX-25-114	c060				chempion		1632	
+PLX-25-114	c060	posud0		khvist			1632	
 PLX-25-115	dup:Гарбуз	posud0		khvist			1632	
 PLX-25-116	c120	posud0		khvist			1632	
 PLX-25-117	c080	posud0		khvist			1632	
@@ -4177,7 +4177,7 @@ PLX-3-012	dup:Гарбуз	posud0		khvist			503730
 PLX-3-012-002	dup:Гарбуз	posud0		khvist			503730	
 PLX-3-013-001	dup:Гарбуз	ads_zero		khvist			503730	
 PLX-3-013-002	dup:Гарбуз	ads_zero		khvist			503730	
-PLX-3-016-001	c080	cina			chempion		499981	
+PLX-3-016-001	c080	stop			chempion		499981	
 PLX-3-016-002	c060	ads_zero		khvist			499981	
 PLX-3-018-001	c080	posud0		khvist			499981	
 PLX-3-018-002	dup:Гарбуз	posud0		khvist			503730	
@@ -4380,7 +4380,7 @@ PLX-3192	dup:Гарбуз	posud0		khvist			4073
 PLX-3193	c060				chempion		503742	
 PLX-3194	dup:Гарбуз	posud0		khvist			1167	
 PLX-3195	dup:Гарбуз	posud0		khvist			1206	
-PLX-32-001	dup:Гарбуз				chempion		4073	
+PLX-32-001	dup:Гарбуз	posud0		khvist			4073	
 PLX-32-002	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			4073	2027-01-03T09:00+0300
 PLX-32-003	dup:Гарбуз	posud0		khvist			4073	
 PLX-32-006	dup:Гарбуз	posud0		khvist			4073	
@@ -5138,7 +5138,7 @@ PLX-509	dup:Гарбуз	posud0		khvist			1974
 PLX-51	dup:Гарбуз	posud0		khvist			1974	
 PLX-51-001	dup:Гарбуз	posud0		khvist			1203	
 PLX-51-002	dup:Гарбуз	posud0		khvist			1203	
-PLX-51-003	dup:Гарбуз		Shopping_ads,Display_ads	ne_v_nayavnosti			1203	
+PLX-51-003	dup:Гарбуз	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti			1203	
 PLX-51-004	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1203	
 PLX-51-005	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1203	
 PLX-51-006	dup:Гарбуз	posud0		khvist			1203	
@@ -5174,7 +5174,7 @@ PLX-51-050	c100	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1203	2027-01-0
 PLX-51-051	c100	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1167	2027-01-03T09:00+0300
 PLX-51-052	c150	posud0		khvist			1167	
 PLX-51-054	c100	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1203	2027-01-03T09:00+0300
-PLX-51-055	dup:Гарбуз				chempion		1203	
+PLX-51-055	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1203	
 PLX-51-057	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1203	
 PLX-51-058	c040	stop	Shopping_ads,Display_ads	khvist			1203	
 PLX-51-059	c020	posud0	Shopping_ads	ne_v_rynku			1203	
@@ -5237,8 +5237,8 @@ PLX-530	dup:Гарбуз	prybutok			chempion		1974
 PLX-5301-6130	dup:Гарбуз	posud0		khvist			1774	
 PLX-5301-650	dup:Гарбуз	posud0		khvist			1774	
 PLX-5301-690	dup:Гарбуз	posud0		khvist			1774	
-PLX-5301-8160	dup:Гарбуз				chempion		1774	
-PLX-5301-8230	dup:Гарбуз				chempion		1774	
+PLX-5301-8160	dup:Гарбуз	posud0		khvist			1774	
+PLX-5301-8230	dup:Гарбуз	posud0		khvist			1774	
 PLX-531	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1974	2027-01-03T09:00+0300
 PLX-532	dup:Гарбуз			khvist			1974	
 PLX-533	dup:Гарбуз	posud0		khvist			1974	
@@ -5690,7 +5690,7 @@ PLX-90016302	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1167
 PLX-90016303	dup:Гарбуз	ads_zero		khvist			1974	
 PLX-90016552	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1974	2027-01-03T09:00+0300
 PLX-90016554	c100	posud0	Shopping_ads,Display_ads	pid_zamovlennya			503730	2027-01-03T09:00+0300
-PLX-90016555	dup:Гарбуз				chempion		1974	
+PLX-90016555	dup:Гарбуз	ads_zero	Shopping_ads	khvist			1974	
 PLX-90016556	dup:Гарбуз	posud0		khvist			1974	
 PLX-90016560	dup:Гарбуз	ads_zero		khvist			6343	
 PLX-90016561	dup:Гарбуз	posud0		khvist			6343	
@@ -5701,7 +5701,7 @@ PLX-90016566	dup:Гарбуз	ads_zero		khvist			1974
 PLX-90016567	dup:Гарбуз	posud0		khvist			1974	
 PLX-90016568	dup:Гарбуз	ads_zero	Shopping_ads	khvist			1974	
 PLX-90016578	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1974	
-PLX-90016581	dup:Гарбуз				chempion		1974	
+PLX-90016581	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1974	
 PLX-90016582	dup:Гарбуз	posud0		khvist			1974	
 PLX-90016583	dup:Гарбуз	posud0		khvist			1974	
 PLX-90016584	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1974	2027-01-03T09:00+0300
@@ -5825,7 +5825,7 @@ PLX-924	dup:Гарбуз	posud0		khvist			1974
 PLX-929	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			1974	2027-01-03T09:00+0300
 PLX-93641	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			6343	2027-01-03T09:00+0300
 PLX-940004	dup:Гарбуз	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti			503742	
-PLX-940006	dup:Гарбуз	cina			chempion		503742	
+PLX-940006	dup:Гарбуз				chempion		503742	
 PLX-940008	dup:Гарбуз	stop	Shopping_ads,Display_ads	khvist			503742	
 PLX-940022	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			503742	2027-01-03T09:00+0300
 PLX-940024	m0_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti		UNIFIX	503742	
@@ -5848,7 +5848,7 @@ PLX-951437	dup:Гарбуз	stop	Shopping_ads,Display_ads	khvist			503742
 PLX-951439	dup:Гарбуз	posud0		khvist			503742	
 PLX-951452	c500	prybutok			chempion		503742	
 PLX-951456	dup:Гарбуз	stop	Shopping_ads,Display_ads	khvist			503742	
-PLX-951457	dup:Гарбуз	cina			chempion		503742	
+PLX-951457	dup:Гарбуз	ads_zero		khvist			503742	
 PLX-951459	dup:Гарбуз	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti			503742	
 PLX-951483	dup:Гарбуз	posud0	Shopping_ads,Display_ads	pid_zamovlennya			7330	2027-01-03T09:00+0300
 PLX-951484	dup:Гарбуз	posud0	Shopping_ads	ne_v_rynku			1753	
@@ -6303,7 +6303,7 @@ PLX-SS-0425	dup:Гарбуз			khvist			503742
 PLX-SS-0602	dup:Гарбуз	posud0		khvist		Smartech	503742	
 PLX-SS-0603	dup:Гарбуз	posud0		khvist			503742	
 PLX-SS-0617	dup:Гарбуз	posud0		khvist			503742	
-PLX-SS-0619	dup:Гарбуз	prybutok			chempion		503742	
+PLX-SS-0619	dup:Гарбуз	prybutok			konv_google		503742	
 PLX-SS-0620	dup:Гарбуз	posud0		khvist			503742	
 PLX-ST9250	dup:Гарбуз	posud0		khvist			1974	
 PLX-ST9260	dup:Гарбуз	posud0		khvist			1974	
