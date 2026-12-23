@@ -2379,7 +2379,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2248	dup:Тиква	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
 2248216421	c010	posud0	Shopping_ads	season_off								
 2249	dup:Едім	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
-2250	c100	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
+2250	dup:Едім	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
 2250673750	c030	posud0	Shopping_ads	pid_zamovlennya							2027-01-06T09:00+0300	
 2250677368	c080	posud0	Shopping_ads	pid_zamovlennya							2027-01-06T09:00+0300	
 2250714408	c040	posud0	Shopping_ads	ne_v_rynku								
@@ -3244,7 +3244,7 @@ id	custom_label_3	custom_label_4	excluded_destination	custom_label_1	custom_labe
 2518	c050	posud0		khvist								
 2519	c060	posud0		khvist								
 2520	c060			khvist								
-2521	dup:Едім	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
+2521	c080	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
 2522	c040	posud0		khvist								
 2523	dup:Тиква	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
 2524	c050	posud0		khvist								
@@ -4603,7 +4603,7 @@ PLX-10-111	dup:Едім		Shopping_ads,Display_ads			prybutok
 PLX-10-112	c030		Shopping_ads,Display_ads		chempion							
 PLX-10-113	c030		Shopping_ads,Display_ads		chempion	prybutok						
 PLX-10-114	c030		Shopping_ads,Display_ads		chempion	prybutok						
-PLX-10-115	c020	posud0	Shopping_ads	deshevyi		prybutok						
+PLX-10-115	c020	posud0	Shopping_ads	ne_v_prajsi		prybutok						
 PLX-10-116	c010	posud0	Shopping_ads	deshevyi								
 PLX-10-117	c010	posud0	Shopping_ads	deshevyi		prybutok						
 PLX-10-118	c010	posud0	Shopping_ads	deshevyi								
@@ -4811,7 +4811,7 @@ PLX-100-398	c030	posud0	Shopping_ads	ne_v_rynku						100-398
 PLX-100-428	c020	posud0	Shopping_ads	deshevyi						100-428		
 PLX-100-429	c040				chempion	prybutok				100-429		
 PLX-100-430	c010	posud0	Shopping_ads	ne_v_rynku						100-430		
-PLX-100-431	dup:Едім	posud0	Shopping_ads	ne_v_nayavnosti								
+PLX-100-431	m4_new	posud0	Shopping_ads	ne_v_nayavnosti								
 PLX-100-433	c010	posud0	Shopping_ads	ne_v_rynku						100-433		
 PLX-100-434	c010	posud0	Shopping_ads	ne_v_rynku						100-434		
 PLX-100-435	c020	posud0	Shopping_ads	deshevyi		prybutok						
@@ -5145,7 +5145,7 @@ PLX-11-411	c010	posud0	Shopping_ads	season_off
 PLX-11-412	c020	posud0	Shopping_ads	season_off								
 PLX-11-415	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-11-416	c020	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
-PLX-11-418	c020	posud0	Shopping_ads	season_off								
+PLX-11-418	c020	posud0	Shopping_ads	ne_v_prajsi								
 PLX-11-419	c020	posud0	Shopping_ads	deshevyi								
 PLX-11-420	c020	posud0		khvist								
 PLX-11-421	c020	posud0		khvist								
@@ -5668,7 +5668,7 @@ PLX-18-006	c030	posud0	Shopping_ads	deshevyi						18-006
 PLX-18-02-012	c080	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
 PLX-18-03-001	c050	posud0	Shopping_ads	deshevyi								
 PLX-18-03-002	c060	posud0	Shopping_ads	deshevyi								
-PLX-18-03-003	c050	ads_zero	Shopping_ads	deshevyi		prybutok						
+PLX-18-03-003	dup:Едім	ads_zero	Shopping_ads	deshevyi		prybutok						
 PLX-18-03-004	c060	posud0	Shopping_ads	deshevyi		prybutok						
 PLX-18-03-005	c060	posud0		khvist								
 PLX-18-03-006	c060	ads_zero		khvist								
@@ -6829,7 +6829,7 @@ PLX-37-159	m5_new	posud0	Shopping_ads	ne_v_nayavnosti
 PLX-37-160	c060	posud0		khvist								
 PLX-37-161	c060	posud0	Shopping_ads,Display_ads	pid_zamovlennya							2027-01-06T09:00+0300	
 PLX-37-162	c060	posud0		khvist								
-PLX-37-163	dup:Едім	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
+PLX-37-163	m5_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-37-164	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-37-165	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
 PLX-37-167	m4_new	posud0	Shopping_ads,Display_ads	ne_v_nayavnosti								
@@ -7542,7 +7542,7 @@ PLX-7-021	c060	posud0	Shopping_ads	pid_zamovlennya				1027			2027-01-06T09:00+03
 PLX-70-001	c010	posud0	Shopping_ads	ne_v_rynku								
 PLX-70-002	c030	posud0		khvist								
 PLX-70-003	c020	posud0	Shopping_ads	ne_v_rynku								
-PLX-70-004	c030	posud0		khvist								
+PLX-70-004	c030	posud0	Shopping_ads,Display_ads	ne_v_prajsi								
 PLX-70-011	c030	posud0		khvist								
 PLX-70-012	c030				chempion							
 PLX-70-015	c020	posud0	Shopping_ads	ne_v_rynku								
