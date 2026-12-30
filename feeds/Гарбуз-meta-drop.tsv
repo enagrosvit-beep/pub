@@ -328,7 +328,7 @@ amt-14766	drop
 amt-148117	drop		
 amt-148118	drop		
 amt-148184	drop		
-amt-148185	drop		
+amt-148185	drop	drop_plus	
 amt-148187	drop		
 amt-148188	drop		
 amt-148189	drop		
@@ -1908,8 +1908,8 @@ amt-235290	drop
 amt-235291	drop		
 amt-235292	drop		
 amt-235293	drop		
-amt-235294	drop		
-amt-235295	drop		
+amt-235294	drop	drop_plus	
+amt-235295	drop	drop_plus	
 amt-235296	drop		
 amt-235297	drop		
 amt-235298	drop		
@@ -1982,9 +1982,9 @@ amt-237011	drop	drop_plus
 amt-237144	drop		
 amt-237149	drop		
 amt-237444	drop		
-amt-237445	drop		
+amt-237445	drop	drop_plus	
 amt-237592	drop	drop_plus	
-amt-237593	drop		
+amt-237593	drop	drop_plus	
 amt-237594	drop		
 amt-237651	drop		
 amt-237652	drop		
@@ -2213,8 +2213,8 @@ amt-241079	drop
 amt-241080	drop		
 amt-241129	drop		
 amt-241130	drop	drop_plus	
-amt-241131	drop		
-amt-241132	drop		
+amt-241131	drop	drop_plus	
+amt-241132	drop	drop_plus	
 amt-241150	drop		
 amt-241152	drop		
 amt-241154	drop		
@@ -2587,12 +2587,12 @@ amt-249760	drop
 amt-249783	drop		
 amt-249785	drop		
 amt-249956	drop		
-amt-250206	drop		
-amt-250207	drop		
+amt-250206	drop	drop_plus	
+amt-250207	drop	drop_plus	
 amt-250208	drop		
 amt-250209	drop		
-amt-250210	drop		
-amt-250211	drop		
+amt-250210	drop	drop_plus	
+amt-250211	drop	drop_plus	
 amt-250577	drop		
 amt-250578	drop		
 amt-250579	drop		
@@ -2705,7 +2705,7 @@ amt-254551	drop
 amt-254552	drop		
 amt-254553	drop		
 amt-254554	drop	drop_plus	
-amt-254555	drop		
+amt-254555	drop	drop_plus	
 amt-254556	drop		
 amt-254611	drop		
 amt-254772	drop		
@@ -2721,7 +2721,7 @@ amt-255753	drop	drop_plus
 amt-255754	drop	drop_plus	
 amt-255755	drop	drop_plus	
 amt-255756	drop	drop_plus	
-amt-255757	drop		
+amt-255757	drop	drop_plus	
 amt-255857	drop		
 amt-255859	drop		
 amt-255860	drop		
@@ -13659,7 +13659,7 @@ lp-LP43139	drop
 lp-LP43140	drop		
 lp-LP43141	drop		
 lp-LP43142	drop		
-lp-LP43177	drop		
+lp-LP43177	drop	drop_plus	
 lp-LP4324	drop	drop_plus	
 lp-LP4325	drop	drop_plus	
 lp-LP43326	drop		
@@ -14613,7 +14613,7 @@ ts-156816	drop
 ts-156817	drop		
 ts-156818	drop		igrashky
 ts-156948	drop		
-ts-157006	drop		igrashky
+ts-157006	drop		
 ts-157031	drop		igrashky
 ts-157173	drop		igrashky
 ts-157174	drop		
@@ -15213,7 +15213,7 @@ ts-183112	drop
 ts-183113	drop		
 ts-183143	drop		igrashky
 ts-183202	drop		
-ts-183203	drop		igrashky
+ts-183203	drop		
 ts-183241	drop		
 ts-183244	drop		igrashky
 ts-183259	drop		
@@ -15610,7 +15610,7 @@ ts-195912	drop		igrashky
 ts-195956	drop		
 ts-196184	drop		igrashky
 ts-196298	drop		igrashky
-ts-196301	drop		igrashky
+ts-196301	drop		
 ts-196302	drop		
 ts-196304	drop		igrashky
 ts-196313	drop		
@@ -15868,7 +15868,7 @@ ts-205158	drop
 ts-205159	drop		
 ts-205161	drop		
 ts-205234	drop		
-ts-205432	drop		igrashky
+ts-205432	drop		
 ts-205435	drop		
 ts-205436	drop		
 ts-205493	drop		igrashky
@@ -16790,7 +16790,7 @@ ts-238288	drop		igrashky
 ts-238289	drop		igrashky
 ts-238290	drop		igrashky
 ts-238335	drop		
-ts-238336	drop		igrashky
+ts-238336	drop		
 ts-238397	drop		
 ts-238419	drop		igrashky
 ts-238512	drop		
@@ -17441,7 +17441,7 @@ ts-253268	drop
 ts-253284	drop		
 ts-253288	drop		
 ts-253365	drop		igrashky
-ts-253384	drop		igrashky
+ts-253384	drop		
 ts-253476	drop		igrashky
 ts-253511	drop		
 ts-253547	drop		igrashky
@@ -17464,7 +17464,7 @@ ts-253735	drop
 ts-253756	drop		igrashky
 ts-253758	drop		igrashky
 ts-253929	drop		
-ts-253939	drop		igrashky
+ts-253939	drop		
 ts-253940	drop		igrashky
 ts-253941	drop		
 ts-253942	drop		igrashky
@@ -17682,9 +17682,9 @@ ts-259776	drop
 ts-259777	drop		
 ts-259796	drop		igrashky
 ts-259797	drop		igrashky
-ts-259837	drop		igrashky
+ts-259837	drop		
 ts-259838	drop		igrashky
-ts-259840	drop		igrashky
+ts-259840	drop		
 ts-259940	drop		
 ts-259947	drop		
 ts-259948	drop		
@@ -17795,7 +17795,7 @@ ts-262255	drop
 ts-262260	drop		
 ts-262272	drop		
 ts-262275	drop		igrashky
-ts-262277	drop		igrashky
+ts-262277	drop		
 ts-262313	drop		
 ts-262315	drop		
 ts-262316	drop		igrashky
@@ -18049,8 +18049,8 @@ ts-267813	drop		igrashky
 ts-267868	drop		
 ts-267876	drop		
 ts-267877	drop		
-ts-267923	drop		
-ts-267924	drop		
+ts-267923	drop		igrashky
+ts-267924	drop		igrashky
 ts-267940	drop		igrashky
 ts-267941	drop		
 ts-267945	drop		
@@ -18391,7 +18391,7 @@ ts-275296	drop
 ts-275307	drop		
 ts-275314	drop		igrashky
 ts-275325	drop		igrashky
-ts-275403	drop		igrashky
+ts-275403	drop		
 ts-275444	drop		
 ts-275459	drop		igrashky
 ts-275461	drop		igrashky
@@ -18500,7 +18500,7 @@ ts-278359	drop		igrashky
 ts-278360	drop		igrashky
 ts-278364	drop		
 ts-278369	drop		
-ts-278392	drop		
+ts-278392	drop		igrashky
 ts-278442	drop		
 ts-278443	drop		
 ts-278444	drop		igrashky
@@ -18759,7 +18759,7 @@ ts-282685	drop
 ts-282686	drop		
 ts-282689	drop		
 ts-282701	drop		igrashky
-ts-282705	drop		
+ts-282705	drop		igrashky
 ts-282733	drop		igrashky
 ts-282753	drop		igrashky
 ts-282818	drop		
@@ -19295,7 +19295,7 @@ ts-289563	drop		igrashky
 ts-289565	drop		igrashky
 ts-289576	drop		
 ts-289582	drop		
-ts-289613	drop		igrashky
+ts-289613	drop		
 ts-289648	drop		
 ts-289650	drop		
 ts-289652	drop		
@@ -19351,7 +19351,7 @@ ts-290053	drop
 ts-290054	drop		
 ts-290055	drop		
 ts-290056	drop		
-ts-290057	drop		
+ts-290057	drop		igrashky
 ts-290064	drop		
 ts-290065	drop		igrashky
 ts-290141	drop		
@@ -19969,7 +19969,7 @@ ts-297054	drop		igrashky
 ts-297057	drop		
 ts-297058	drop		
 ts-297102	drop		igrashky
-ts-297172	drop		
+ts-297172	drop		igrashky
 ts-297190	drop		
 ts-297192	drop		igrashky
 ts-297193	drop		igrashky
@@ -20259,7 +20259,7 @@ ts-299230	drop
 ts-299231	drop		
 ts-299232	drop		igrashky
 ts-299233	drop		
-ts-299234	drop		igrashky
+ts-299234	drop		
 ts-299235	drop		igrashky
 ts-299236	drop		igrashky
 ts-299237	drop		igrashky
@@ -20431,7 +20431,7 @@ ts-300187	drop		igrashky
 ts-300188	drop		
 ts-300189	drop		
 ts-300190	drop		
-ts-300191	drop		igrashky
+ts-300191	drop		
 ts-300192	drop		
 ts-300193	drop		
 ts-300195	drop		
@@ -20688,7 +20688,7 @@ ts-302295	drop
 ts-302300	drop		
 ts-302301	drop		
 ts-302303	drop		igrashky
-ts-302304	drop		
+ts-302304	drop		igrashky
 ts-302306	drop		igrashky
 ts-302307	drop		
 ts-302311	drop		igrashky
@@ -21129,7 +21129,7 @@ ts-305194	drop
 ts-305195	drop		
 ts-305206	drop		
 ts-305207	drop		igrashky
-ts-305210	drop		igrashky
+ts-305210	drop		
 ts-305218	drop		igrashky
 ts-305229	drop		
 ts-305230	drop		igrashky
@@ -21181,7 +21181,7 @@ ts-305783	drop
 ts-305784	drop		
 ts-305786	drop		igrashky
 ts-305788	drop		igrashky
-ts-305793	drop		
+ts-305793	drop		igrashky
 ts-305794	drop		
 ts-305796	drop		
 ts-305797	drop		
@@ -21315,7 +21315,7 @@ ts-307004	drop
 ts-307020	drop		igrashky
 ts-307030	drop		
 ts-307031	drop		
-ts-307033	drop		igrashky
+ts-307033	drop		
 ts-307035	drop		igrashky
 ts-307037	drop		
 ts-307043	drop		igrashky
@@ -21335,7 +21335,7 @@ ts-307069	drop		igrashky
 ts-307071	drop		
 ts-307072	drop		
 ts-307077	drop		
-ts-307081	drop		
+ts-307081	drop		igrashky
 ts-307085	drop		igrashky
 ts-307086	drop		igrashky
 ts-307092	drop		
@@ -21489,7 +21489,7 @@ ts-307764	drop		igrashky
 ts-307772	drop		
 ts-307776	drop		
 ts-307777	drop		
-ts-307780	drop		
+ts-307780	drop		igrashky
 ts-307787	drop		
 ts-307802	drop		
 ts-307803	drop		igrashky
@@ -21955,7 +21955,7 @@ ts-310425	drop
 ts-310444	drop		igrashky
 ts-310445	drop		igrashky
 ts-310446	drop		
-ts-310447	drop		igrashky
+ts-310447	drop		
 ts-310449	drop		
 ts-310475	drop		
 ts-310538	drop		igrashky
@@ -22097,7 +22097,7 @@ ts-311051	drop
 ts-311054	drop		
 ts-311056	drop		
 ts-311059	drop		igrashky
-ts-311060	drop		
+ts-311060	drop		igrashky
 ts-311061	drop		igrashky
 ts-311062	drop		
 ts-311069	drop		
@@ -22573,7 +22573,7 @@ ts-44429	drop
 ts-44430	drop		
 ts-44445	drop		
 ts-44624	drop		igrashky
-ts-44631	drop		
+ts-44631	drop		igrashky
 ts-44822	drop		igrashky
 ts-44829	drop		igrashky
 ts-44985	drop		
@@ -23066,7 +23066,6 @@ xt-3304677020	drop
 1181	profnasinnya		
 1183	profnasinnya		
 1189	profnasinnya		
-1194	profnasinnya		
 1217	profnasinnya		
 1225	profnasinnya		
 1226	profnasinnya		
@@ -23092,7 +23091,6 @@ xt-3304677020	drop
 1330	profnasinnya		
 1333	profnasinnya		
 1341	profnasinnya		
-1344	profnasinnya		
 1346	profnasinnya		
 1349	profnasinnya		
 1354	profnasinnya		
@@ -23257,17 +23255,10 @@ xt-3304677020	drop
 2339	profnasinnya		
 2339-1	profnasinnya		
 2341-1	profnasinnya		
-2439937268	profnasinnya		
 2441734727	profnasinnya		
-2444658466	profnasinnya		
 2444670338	profnasinnya		
-2449197983	profnasinnya		
-2449265397	profnasinnya		
 2449266678	profnasinnya		
-2449269938	profnasinnya		
 2450017682	profnasinnya		
-2450019288	profnasinnya		
-2450978671	profnasinnya		
 2455580166	profnasinnya		
 2455582022	profnasinnya		
 2455582365	profnasinnya		
@@ -23276,9 +23267,7 @@ xt-3304677020	drop
 2455585481	profnasinnya		
 2455586333	profnasinnya		
 2455586440	profnasinnya		
-2458502519	profnasinnya		
 2458644996	profnasinnya		
-2458712590	profnasinnya		
 2458860103	profnasinnya		
 2458862759	profnasinnya		
 2458874385	profnasinnya		
@@ -23553,6 +23542,7 @@ PLX-21-007	sklad
 PLX-3-010-003	sklad		
 PLX-3112	sklad		
 PLX-3155	sklad		
+PLX-32-025	sklad		
 PLX-3206	sklad		
 PLX-35-004	sklad		
 PLX-37-081	sklad		
