@@ -5,6 +5,6 @@
 
 | артикул Едіму | назва | сторінка | зараз (ціна / наявність) | очікувано після імпорту | Гарбуз |
 |---|---|---|---|---|---|
-| 039-h | Аерозольний балон, DOMEX WHITE LINE, срібло 131, 4 | https://edimik.com.ua/aerozolnyi-balon-domex-white-line-sriblo-131-400-ml/ | 209 / є | 209 / немає | 2609063024 209.0 |
+| 0110 | Сода кальцинована, 5 кг | https://edimik.com.ua/soda-kaltsynovana-5-kh/ | 259 / є | 259 / немає | 1689429218 259.0 |
+| 1-08 | Валик малярний "Поролон" 6 х 50 х 180 мм | https://edimik.com.ua/valyk-porolon-8-x-50-x-180-mm/ | 129 / немає | 129 / є | PLX-1-08 129.0 |
 | 15-182-004 | Комплект дверних ручок з защіпкою, FZB, 50 мм, Gra | https://edimik.com.ua/komplekt-ruchok-z-zashchipkoiu-fzb-50-mm-grafit/ | 629 / немає | 649 / є | 15-180-004 649.0 |
-| 15-184-003 | Комплект дверних ручок з замком, FZB ET, 50 мм, AB | https://edimik.com.ua/komplekt-ruchok-z-zamkom-fzb-et-50-mm-ab/ | 709 / немає | 709 / є | PLX-15-185-003 709.0 |
